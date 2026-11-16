@@ -46,9 +46,11 @@ public class MorphHuntStory : MonoBehaviour
     [SerializeField] private PlayableFrame finalPanel;
     [Tooltip("Snow that starts falling once every morph is unlocked (starts switched off).")]
     [SerializeField] private ParticleSystem snow;
+    [Tooltip("Celebration confetti played with the final panel (start switched off).")]
+    [SerializeField] private ParticleSystem[] confetti = new ParticleSystem[0];
 
     [Header("Texts")]
-    [SerializeField] private string introText = "2 HIDDEN MORPHS! FIND THEM ALL!";
+    [SerializeField] private string introText = "Unlock Morph !";
     [Tooltip("{0} = morphs unlocked, {1} = total")]
     [SerializeField] private string unlockedFormat = "MORPH UNLOCKED! {0}/{1}";
     [SerializeField] private string oneMoreText = "ONE MORE TO FIND!";
@@ -76,6 +78,7 @@ public class MorphHuntStory : MonoBehaviour
         if (unlockText) unlockText.gameObject.SetActive(false);
         if (finalPanel) finalPanel.gameObject.SetActive(false);
         if (snow) snow.gameObject.SetActive(false);
+        for (int i = 0; i < confetti.Length; i++) if (confetti[i]) confetti[i].gameObject.SetActive(false);
         ApplyMorphTypes();
     }
 
@@ -199,9 +202,11 @@ public class MorphHuntStory : MonoBehaviour
             yield break;
         }
 
-        // Both found: show them together, then the end card (CTA)
+        // Both found: confetti + both morphs on screen, then the end card (CTA)
         step = Step.Final;
         if (snow) { snow.gameObject.SetActive(true); snow.Play(); }
+        for (int i = 0; i < confetti.Length; i++)
+            if (confetti[i]) { confetti[i].gameObject.SetActive(true); confetti[i].Play(); }
         if (player) player.InputEnabled = false;
         if (finalPanel) finalPanel.Show();
         yield return new WaitForSeconds(finalDuration);

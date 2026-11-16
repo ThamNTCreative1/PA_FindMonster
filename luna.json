@@ -2,7 +2,7 @@
     "version": "7.2.0",
     "projectId": "615cdf55e9a014a459946a20d8336191",
     "applicationID": 41535,
-    "creativeName": "C1_2611_TamNTM_SBFM_V10_HoaiTT",
+    "creativeName": "C1_2611_TamNTM_SBFM_V11_HoaiTT",
     "pgServer": "EU",
     "window": {
         "‐⁘": true
@@ -30925,7 +30925,7 @@
                     },
                     {
                         "name": "GetPositionRespawn",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -31185,7 +31185,7 @@
                     },
                     {
                         "name": "SetPosition",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "SetRotation",
@@ -31861,11 +31861,11 @@
                     },
                     {
                         "name": "Awake",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "OnEnable",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "OnDisable",
@@ -31873,7 +31873,7 @@
                     },
                     {
                         "name": "Penetration",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },

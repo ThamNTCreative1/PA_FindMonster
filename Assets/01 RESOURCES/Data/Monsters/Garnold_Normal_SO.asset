@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9442a2e468b14244af521ef82f72c8d8, type: 3}
+  m_Name: Garnold_Normal_SO
+  m_EditorClassIdentifier: 
+  id: Garnold_Normal
+  displayName: Garnold
+  icon: {fileID: 21300000, guid: b3ac6ac0da938534fa5ade9f21bb9991, type: 3}
+  prefab: {fileID: 1709254077376921, guid: 93e6554205e0625489b2a6876f229ed4, type: 3}

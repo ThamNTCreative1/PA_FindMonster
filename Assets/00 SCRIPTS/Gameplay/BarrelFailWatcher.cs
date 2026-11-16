@@ -1,7 +1,7 @@
 using UnityEngine;
 
-// Barrel climb fail: while the morph on top of the barrels is not found yet, a jump or climb inside the barrel zone
-// that ends back on the floor (a missed jump or a fall off the barrels) shows "FAIL! TRY AGAIN!".
+// Climb fail: while the morph on top of the climb (barrels, vehicle...) is not found yet, a jump or climb inside the
+// zone that ends back on the ground (a missed jump or a fall off the top) shows "FAIL! TRY AGAIN!".
 public class BarrelFailWatcher : MonoBehaviour
 {
     [SerializeField] private FMCharacter player;
@@ -10,12 +10,14 @@ public class BarrelFailWatcher : MonoBehaviour
     [Tooltip("Area around the barrels (world box) where jumps and climbs are watched.")]
     [SerializeField] private Vector3 zoneCenter = new Vector3(-356f, -35f, -131f);
     [SerializeField] private Vector3 zoneSize = new Vector3(12f, 20f, 26f);
-    [Tooltip("Height of the walkway floor around the barrels.")]
+    [Tooltip("Height of the ground around the climb (the highest ground spot if it is uneven).")]
     [SerializeField] private float floorY = -41.3f;
-    [Tooltip("Landing below floorY + this counts as back on the floor.")]
+    [Tooltip("Landing below floorY + this counts as back on the ground.")]
     [SerializeField] private float floorTolerance = 0.8f;
-    [Tooltip("The attempt counts only once the player rose at least this much above the floor.")]
+    [Tooltip("The attempt counts only once the player rose at least this much above where the jump started.")]
     [SerializeField] private float minRise = 1.5f;
+    [Tooltip("Falling below this height (off the edge into the void) fails right away.")]
+    [SerializeField] private float voidY = -46.3f;
     [SerializeField] private StoryTextView failText;
     [SerializeField] private string message = "FAIL! TRY AGAIN!";
     [SerializeField] private float showDuration = 1.6f;
@@ -23,6 +25,8 @@ public class BarrelFailWatcher : MonoBehaviour
 
     private bool attempt;
     private float peakY;
+    private float takeoffY;
+    private float lastFloorY;
     private float hideClock = -1;
 
     private void Awake()
@@ -46,20 +50,21 @@ public class BarrelFailWatcher : MonoBehaviour
 
         if (!attempt)
         {
-            // starts when the player leaves the floor inside the zone (jump) or is already up on a barrel
-            if (inZone && (!player.IsGrounded() || !onFloor)) { attempt = true; peakY = p.y; }
+            if (player.IsGrounded() && onFloor) { lastFloorY = p.y; return; }
+            // starts when the player leaves the ground inside the zone (jump) or is already up on the climb
+            if (inZone) { attempt = true; peakY = p.y; takeoffY = onFloor ? lastFloorY : floorY; }
             return;
         }
 
         peakY = Mathf.Max(peakY, p.y);
         // fell off the walkway edge into the void (the respawn takes the player back afterwards)
-        if (p.y < floorY - 5f) { attempt = false; Fail(); return; }
+        if (p.y < voidY) { attempt = false; Fail(); return; }
         if (!player.IsGrounded()) return;
         if (!onFloor) return; // standing on a barrel: still climbing
 
         // back on the floor
         attempt = false;
-        if (peakY - floorY >= minRise) Fail();
+        if (peakY - takeoffY >= minRise) Fail();
     }
 
     private void Fail()
