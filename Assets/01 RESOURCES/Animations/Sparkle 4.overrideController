@@ -1,0 +1,15 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Sparkle 4
+  m_Controller: {fileID: 9100000, guid: f3d113669e138744792f474755fe2cbe, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 4866e643a58186f459705edc6cb0332d, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 4866e643a58186f459705edc6cb0332d, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: dad78ea980848554dae07b81d040a2c5, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: bab47a99b6e19c64e887e1133a387412, type: 2}

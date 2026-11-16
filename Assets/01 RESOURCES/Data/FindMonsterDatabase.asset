@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21836b9399e0472197848a209ebfebda, type: 3}
+  m_Name: FindMonsterDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::MiniGames.FindMonster.Scripts.Manager.FindMonsterDatabase
+  database:
+  - {fileID: 11400000, guid: 940fb0ac75004ab40a6bf9088e3a2a60, type: 2}
+  - {fileID: 11400000, guid: e0809ae6a4b5b854eab7375ef6fb6bf4, type: 2}
+  - {fileID: 11400000, guid: 7a3c6ecfa7a6f4c4a82df668d156bba4, type: 2}
+  - {fileID: 11400000, guid: a1759d930ad59e44dafd000a816b8023, type: 2}
+  - {fileID: 11400000, guid: bbe7b63c33b71f74895ea19f73bf1a95, type: 2}
+  - {fileID: 11400000, guid: f6fffa6e66927cb43b7d2682cb7bf7e7, type: 2}
+  - {fileID: 11400000, guid: 90946ce4cb8b32248b7e35fd31c5fd92, type: 2}
+  - {fileID: 11400000, guid: c6619e514742a034286e196bab251e20, type: 2}
+  - {fileID: 11400000, guid: ebfff9d951a99334caecb3d9b6545c91, type: 2}
+  - {fileID: 11400000, guid: f1753fbdd7073744da01f97025885ed9, type: 2}

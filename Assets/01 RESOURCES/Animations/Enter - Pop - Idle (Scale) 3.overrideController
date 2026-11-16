@@ -1,0 +1,15 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Enter - Pop - Idle (Scale) 3
+  m_Controller: {fileID: 9100000, guid: 664ab76b3420ba34f8d11f97b972966d, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 046486c188c1e6940a4be1e89f1527f6, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 7051327348366ac45a5df3cb2900aa3b, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 47c29822608d6444db2a9287612f39f3, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 47c29822608d6444db2a9287612f39f3, type: 2}

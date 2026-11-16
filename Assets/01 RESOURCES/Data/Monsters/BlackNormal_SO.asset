@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9442a2e468b14244af521ef82f72c8d8, type: 3}
+  m_Name: BlackNormal_SO
+  m_EditorClassIdentifier: 
+  id: BlackNormal
+  displayName: Black
+  icon: {fileID: 21300000, guid: 14a9d1e55ba09fa449b9b9db030ee329, type: 3}
+  prefab: {fileID: 1709254077376921, guid: add738e58271afc448052936fdb8ad08, type: 3}

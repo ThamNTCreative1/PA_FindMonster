@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Button - Idle (Pulse)
+  m_Controller: {fileID: 9100000, guid: 7ea8e88432d9f2e40a4e23bc8b217d66, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: bc4bb0a74ed1cee4dbb789470dc663a9, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: bc4bb0a74ed1cee4dbb789470dc663a9, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 959bf6db3e48a54429e853f9da27203b, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 959bf6db3e48a54429e853f9da27203b, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 93ed3ee16ff7c7e4f9e301958894052b, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 93ed3ee16ff7c7e4f9e301958894052b, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 55d746fdc3a0c5e43ba4a4c831ebf7d8, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 55d746fdc3a0c5e43ba4a4c831ebf7d8, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 1b0de545316d1b446b9cf65dcd91b43f, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 0f851fd2c28e7384ba9724746e98c500, type: 2}
