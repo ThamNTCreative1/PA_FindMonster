@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9442a2e468b14244af521ef82f72c8d8, type: 3}
+  m_Name: BombardiroCrocodilo_SO
+  m_EditorClassIdentifier: 
+  id: BombardiroCrocodilo
+  displayName: Bombordiro Crocodilo
+  icon: {fileID: 21300000, guid: 34f294ae95203a4409550b3a8155cb4a, type: 3}
+  prefab: {fileID: 1709254077376921, guid: 04d7762488cb5494583e6a555f0f0332, type: 3}
+  rarity: Epic
+  rarityColor: {r: 0.95, g: 0.15, b: 0.95, a: 1}

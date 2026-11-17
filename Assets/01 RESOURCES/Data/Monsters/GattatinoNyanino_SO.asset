@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9442a2e468b14244af521ef82f72c8d8, type: 3}
+  m_Name: GattatinoNyanino_SO
+  m_EditorClassIdentifier: 
+  id: GattatinoNyanino
+  displayName: Gattatino Nyanino
+  icon: {fileID: 21300000, guid: c28ebe9054fb47b4b9935781d10d87a8, type: 3}
+  prefab: {fileID: 1709254077376921, guid: 13445f5a186ed4548b92afefb439f96b, type: 3}
+  rarity: Epic
+  rarityColor: {r: 0.95, g: 0.15, b: 0.95, a: 1}
