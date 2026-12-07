@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21836b9399e0472197848a209ebfebda, type: 3}
+  m_Name: CastleLakeMonsters
+  m_EditorClassIdentifier: 
+  database:
+  - {fileID: 11400000, guid: 338775dc0733d5e479d4ec2743033da0, type: 2}
+  - {fileID: 11400000, guid: c776e0e291c6062428e400dfb00be93c, type: 2}
+  - {fileID: 11400000, guid: bc79853bcb36a6743b1bed8134278366, type: 2}
+  - {fileID: 11400000, guid: d4f58058cb3408047a6434b8e9937bc8, type: 2}
+  - {fileID: 11400000, guid: 3069044016575134b8004c1afb170c0e, type: 2}
+  - {fileID: 11400000, guid: d69e1aa633222b74a9f671a3e3e9a972, type: 2}
+  - {fileID: 11400000, guid: 6fb989f228216c04bbe73ef2b8b59fa2, type: 2}
+  - {fileID: 11400000, guid: b6981383490bbe242bc3a7f2b8cc76d2, type: 2}
+  - {fileID: 11400000, guid: 55fd29a16b67245458bef75e9ec7a210, type: 2}
+  - {fileID: 11400000, guid: 98e16387d419faf44b4163e7cebeebcc, type: 2}

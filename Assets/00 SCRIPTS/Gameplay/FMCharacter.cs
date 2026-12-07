@@ -194,7 +194,7 @@ public class FMCharacter : MonoBehaviour
             // (moved down less than half the expected step) = grounded; rising less than half = hit a ceiling.
             bool wasGrounded = grounded;
             Vector3 start = transform.position;
-            Vector3 step = horizontalVelocity * dt;
+            Vector3 step = ClipWallMovement(horizontalVelocity * dt);
             float expected = verticalSpeed * dt;
             controller.Move(step + Vector3.up * expected);
             float moved = transform.position.y - start.y;
@@ -220,6 +220,45 @@ public class FMCharacter : MonoBehaviour
     }
 
     private static Vector3 Flat(Vector3 v) { v.y = 0; return v; }
+
+    // Luna can move the capsule through a mesh even when its raycasts see the wall.
+    private Vector3 ClipWallMovement(Vector3 step)
+    {
+        Vector3 feet = transform.position + controller.center - Vector3.up * (controller.height * 0.5f);
+        Vector3 moved = Vector3.zero;
+        float clearance = controller.radius + 0.02f;
+        for (int pass = 0; pass < 2 && step.sqrMagnitude > 0.00000001f; pass++)
+        {
+            float length = step.magnitude;
+            Vector3 direction = step / length;
+            float free = length;
+            Vector3 wall = Vector3.zero;
+            for (int level = 0; level < 3; level++)
+            {
+                // Leave low steps to StepUp and walkable slopes to the controller.
+                float height = level == 0 ? stepHeight + 0.1f :
+                    (level == 1 ? controller.height * 0.5f : controller.height - 0.3f);
+                Vector3 origin = feet + moved + Vector3.up * height;
+                RaycastHit[] hits = Physics.RaycastAll(origin, direction, length + clearance);
+                foreach (RaycastHit hit in hits)
+                {
+                    if (!hit.collider || hit.collider.isTrigger || hit.collider.transform.IsChildOf(transform)) continue;
+                    if (Mathf.Abs(hit.normal.y) > 0.7f) continue;
+                    Vector3 normal = Flat(hit.normal).normalized;
+                    if (Vector3.Dot(direction, normal) >= -0.001f) continue;
+                    float distance = Mathf.Max(0, hit.distance - clearance);
+                    if (distance >= free) continue;
+                    free = distance;
+                    wall = normal;
+                }
+            }
+            moved += direction * free;
+            if (free >= length) break;
+            Vector3 remaining = direction * (length - free);
+            step = remaining - wall * Vector3.Dot(remaining, wall);
+        }
+        return moved;
+    }
 
     // Up by at most stepOffset, across, back down onto the step. Kept only if it got further than the blocked move
     // and ended on something (not hanging in the air); otherwise the character goes back where it was.

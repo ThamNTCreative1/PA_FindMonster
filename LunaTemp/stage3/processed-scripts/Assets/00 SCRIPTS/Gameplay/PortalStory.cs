@@ -80,9 +80,7 @@ public class PortalStory : MonoBehaviour
                 // the portal guide starts only after the controls tutorial (view -> move -> jump)
                 if (ControlsTutorial.Instance && !ControlsTutorial.Instance.Done) { clock = 0; return; }
                 if (clock < introDelay) return;
-                // The pointing hand can be switched off from the Luna playground (LunaController.UseHand)
-                bool useHand = LunaController.Instance == null || LunaController.Instance.UseHand;
-                if (useHand && hand && portalAnchor) hand.Point(portalAnchor, portalHandOffset);
+                if (hand && portalAnchor) hand.Point(portalAnchor, portalHandOffset);
                 if (storyText) storyText.Show(awaitText);
                 if (TurtorialArrow.Instance && portalAnchor && player && !TurtorialArrow.Instance.Active)
                     TurtorialArrow.Instance.StartDraw(portalAnchor, player.transform);
@@ -197,6 +195,6 @@ public class PortalStory : MonoBehaviour
         if (unlockTextView) unlockTextView.Hide();
         yield return new WaitForSeconds(endCardDelay);
         if (player) player.InputEnabled = false;
-        if (LunaController.Instance) LunaController.Instance.ShowEndCard();
+        if (LunaController.Instance) LunaController.Instance.ShowEndUI();
     }
 }

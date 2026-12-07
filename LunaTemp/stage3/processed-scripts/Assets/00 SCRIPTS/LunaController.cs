@@ -9,9 +9,11 @@ public class LunaController : MonoBehaviour
 {
     public static LunaController Instance { get; private set; }
 
+    public enum MorphChoice { HiddenCharacter34, HiddenCharacter7, HiddenCharacter8, HiddenCharacter9, HiddenCharacter10, HiddenCharacter11, HiddenCharacter12, HiddenCharacter28, HiddenCharacter29, HiddenCharacter30 }
+    [LunaPlaygroundField("Secret Morph")] public MorphChoice SecretMorph = MorphChoice.HiddenCharacter34;
+
     [LunaPlaygroundField("Limit Time Play?")] public bool LimitTimePlay;
     [LunaPlaygroundField("Time Play")] public float TimePlay = 60;
-    [LunaPlaygroundField("Use Hand")] public bool UseHand = true;
     //[LunaPlaygroundField("Limit Monsters Found?")] public bool LimitMonsterFound = true;
     //[LunaPlaygroundField("Monsters Found To End")] public int MonstersToEnd = 3;
     [LunaPlaygroundAsset("BGM")] public AudioClip BGM;
@@ -20,6 +22,7 @@ public class LunaController : MonoBehaviour
     [SerializeField, Range(0, 1)] private float musicVolume = 0.68f;
     [SerializeField] private List<Button> CTA = new List<Button>();
     [SerializeField] private GameObject endCard;
+    [SerializeField] private GameObject endUI;
 
     private bool ended;
     public bool Ended { get { return ended; } }
@@ -61,6 +64,7 @@ public class LunaController : MonoBehaviour
         if (BGM && musicSource) { musicSource.clip = BGM; musicSource.loop = true; musicSource.volume = musicVolume; musicSource.Play(); }
         foreach (Button b in CTA) if (b) b.onClick.AddListener(ClickCTA);
         if (endCard) endCard.SetActive(false);
+        if (endUI) endUI.SetActive(false);
         StartCoroutine(EndAfterTime());
     }
 
@@ -82,6 +86,11 @@ public class LunaController : MonoBehaviour
         if (endCard) endCard.SetActive(true);
     }
 
+    public void ShowEndUI()
+    {
+        if (endUI) endUI.SetActive(true);
+    }
+
     public void ClickCTA()
     {
         Luna.Unity.Playable.InstallFullGame();
@@ -90,7 +99,7 @@ public class LunaController : MonoBehaviour
     private IEnumerator EndAfterTime()
     {
         yield return new WaitForSeconds(TimePlay);
-        Luna.Unity.LifeCycle.GameEnded();
         if (LimitTimePlay) ShowEndCard();
+        Luna.Unity.LifeCycle.GameEnded();
     }
 }
