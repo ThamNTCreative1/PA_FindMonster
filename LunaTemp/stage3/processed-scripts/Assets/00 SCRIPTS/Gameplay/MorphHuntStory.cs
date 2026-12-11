@@ -1,14 +1,7 @@
 using System.Collections;
 using UnityEngine;
 
-// Playable storyline (Egypt): two hidden morphs.
-// 1. After the controls tutorial: "2 HIDDEN MORPHS! FIND THEM ALL!", guide arrow and hand to
-//    the first morph, high up near the sphinx's head.
-// 2. Touching it: flash + "MORPH UNLOCKED! 1/2" over the source game's found popup (Morph button). When the popup
-//    closes the camera turns towards the second morph on the sphinx's body: "ONE MORE TO FIND!".
-// 3. Touching the second: flash + "MORPH UNLOCKED! 2/2" + popup; then both morphs are shown on screen with
-//    "YOU FOUND BOTH! CAN YOU FIND MORE?" and the end card (CTA) follows.
-// The morphs can be found in any order; the texts follow the count.
+// Carnival hunt ends after any three pickups, in collection order.
 public class MorphHuntStory : MonoBehaviour
 {
     public static MorphHuntStory Instance { get; private set; }
@@ -16,17 +9,11 @@ public class MorphHuntStory : MonoBehaviour
     [Header("Scene")]
     [SerializeField] private FMCharacter player;
     [SerializeField] private FM3rdInput look;
-    [Tooltip("The two hidden morphs, in the order the guide shows them.")]
+    [Tooltip("Carnival pickups. The first entry is the opening guide target.")]
     [SerializeField] private HiddenMonster[] morphs = new HiddenMonster[2];
 
-    [Header("Morph choice (LunaController.TypeMorph1/2)")]
-    [SerializeField] private LunaController luna;
-    [Tooltip("Characters TypeMorph picks from (index = type value).")]
-    [SerializeField] private MonsterSO[] morphOptions = new MonsterSO[0];
-    [Tooltip("Parent of each morph's model (same order as morphs).")]
-    [SerializeField] private Transform[] morphViews = new Transform[2];
-    [Tooltip("Icons in the final panel (same order as morphs): set to the chosen characters.")]
-    [SerializeField] private UnityEngine.UI.Image[] finalIcons = new UnityEngine.UI.Image[2];
+    [Tooltip("One icon per collection goal, filled in pickup order.")]
+    [SerializeField] private UnityEngine.UI.Image[] finalIcons = new UnityEngine.UI.Image[3];
 
     [Header("Start view")]
     [Tooltip("At the start the camera looks towards this point (e.g. the first morph on top of the pyramid).")]
@@ -42,7 +29,7 @@ public class MorphHuntStory : MonoBehaviour
     [Tooltip("Text shown above the found popup when a morph is unlocked (its own canvas above the popup).")]
     [SerializeField] private StoryTextView unlockText;
     [SerializeField] private ShineBurst shine;
-    [Tooltip("Shown at the end: both morph icons + text (built in the scene).")]
+    [Tooltip("Shown at the end: collected morph icons + text (built in the scene).")]
     [SerializeField] private PlayableFrame finalPanel;
     [Tooltip("Snow that starts falling once every morph is unlocked (starts switched off).")]
     [SerializeField] private ParticleSystem snow;
@@ -53,12 +40,10 @@ public class MorphHuntStory : MonoBehaviour
     [SerializeField] private string introText = "Unlock Morph !";
     [Tooltip("{0} = morphs unlocked, {1} = total")]
     [SerializeField] private string unlockedFormat = "MORPH UNLOCKED! {0}/{1}";
-    [SerializeField] private string oneMoreText = "ONE MORE TO FIND!";
 
     [Header("Timing")]
     [SerializeField] private float introDelay = 0.2f;
     [SerializeField] private float handHideDistance = 6f;
-    [SerializeField] private float cameraTurnDuration = 1.2f;
     [SerializeField] private float finalDuration = 2.5f;
 
     private enum Step { Intro, Hunt, Unlocking, Final }
@@ -79,41 +64,6 @@ public class MorphHuntStory : MonoBehaviour
         if (finalPanel) finalPanel.gameObject.SetActive(false);
         if (snow) snow.gameObject.SetActive(false);
         for (int i = 0; i < confetti.Length; i++) if (confetti[i]) confetti[i].gameObject.SetActive(false);
-        ApplyMorphTypes();
-    }
-
-    // Puts the characters chosen in LunaController at the morph spots. Runs in Awake, before HiddenMonster.Start
-    // reads its object name to find its MonsterSO. The same type twice puts the same character at both spots.
-    private void ApplyMorphTypes()
-    {
-        if (luna == null || morphOptions == null || morphOptions.Length == 0) return;
-        int n = morphOptions.Length;
-        int first = Mathf.Clamp(luna.TypeMorph1, 0, n - 1);
-        int second = Mathf.Clamp(luna.TypeMorph2, 0, n - 1);
-        SetMorph(0, morphOptions[first]);
-        SetMorph(1, morphOptions[second]);
-    }
-
-    private void SetMorph(int index, MonsterSO so)
-    {
-        if (morphs == null || index >= morphs.Length || morphs[index] == null) return;
-        if (so == null || so.prefab == null) return;
-        HiddenMonster spot = morphs[index];
-        if (index < finalIcons.Length && finalIcons[index] && so.icon) finalIcons[index].sprite = so.icon;
-        if (spot.gameObject.name == so.id) return; // already this character in the scene
-        spot.gameObject.name = so.id;
-        Transform view = index < morphViews.Length ? morphViews[index] : null;
-        if (view == null) return;
-        for (int i = view.childCount - 1; i >= 0; i--)
-        {
-            GameObject old = view.GetChild(i).gameObject;
-            old.SetActive(false);
-            Destroy(old);
-        }
-        GameObject model = Instantiate(so.prefab, view);
-        model.transform.localPosition = Vector3.zero;
-        model.transform.localRotation = Quaternion.identity;
-        FindMonsterPlayerControl.MakeSkin(model);
     }
 
     private void Start()
@@ -133,11 +83,10 @@ public class MorphHuntStory : MonoBehaviour
         switch (step)
         {
             case Step.Intro:
-                // the hunt starts only after the controls tutorial (view -> move -> jump)
-                if (ControlsTutorial.Instance && !ControlsTutorial.Instance.Done) { clock = 0; return; }
                 if (clock < introDelay) return;
+                if (!target) GuideTo(NextMorph());
+                if (ControlsTutorial.Instance && !ControlsTutorial.Instance.Done) return;
                 if (storyText) storyText.Show(introText);
-                GuideTo(NextMorph());
                 step = Step.Hunt;
                 break;
             case Step.Hunt:
@@ -174,13 +123,16 @@ public class MorphHuntStory : MonoBehaviour
     public bool HandleCollected(HiddenMonster monster)
     {
         if (monster == null || !IsMorph(monster)) return false;
+        if (unlocked >= finalIcons.Length) return true;
+        if (ControlsTutorial.Instance && !ControlsTutorial.Instance.Done) ControlsTutorial.Instance.Skip();
+        finalIcons[unlocked].sprite = monster.MonsterSo.icon;
         unlocked++;
         step = Step.Unlocking;
         if (hand) hand.Hide();
         if (TurtorialArrow.Instance) TurtorialArrow.Instance.StopDraw();
         if (shine) shine.Play(monster.transform.position + Vector3.up * 1f);
         if (storyText) storyText.Hide();
-        if (unlockText) unlockText.Show(string.Format(unlockedFormat, unlocked, morphs.Length));
+        if (unlockText) unlockText.Show(string.Format(unlockedFormat, unlocked, finalIcons.Length));
         StartCoroutine(AfterUnlock());
         return false;
     }
@@ -191,18 +143,14 @@ public class MorphHuntStory : MonoBehaviour
         while (PlayableFrame.OpenCount > 0) yield return null;
         if (unlockText) unlockText.Hide();
 
-        HiddenMonster next = NextMorph();
-        if (next)
+        if (unlocked < finalIcons.Length)
         {
-            // Turn the view towards the next morph, then guide the player there
-            if (look) look.LookTowards(next.transform.position, cameraTurnDuration);
-            if (storyText) storyText.Show(oneMoreText);
-            GuideTo(next);
+            GuideTo(NextMorph());
+            if (storyText) storyText.Show(introText);
             step = Step.Hunt;
             yield break;
         }
 
-        // Both found: confetti + both morphs on screen, then the end card (CTA)
         step = Step.Final;
         if (snow) { snow.gameObject.SetActive(true); snow.Play(); }
         for (int i = 0; i < confetti.Length; i++)

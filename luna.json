@@ -2,7 +2,7 @@
     "version": "7.2.0",
     "projectId": "615cdf55e9a014a459946a20d8336191",
     "applicationID": 41535,
-    "creativeName": "C1_2611_TamNTM_SBFM_V11_HoaiTT",
+    "creativeName": "C1_2612_TamNTM_SBFM_V12_HoaiTT",
     "pgServer": "EU",
     "window": {
         "‐⁘": true
@@ -81,7 +81,7 @@
             "externalJSLibraries": [],
             "scriptingDefines": [],
             "msbuildVersion": "18.8",
-            "monoVersion": "10.0.10",
+            "monoVersion": "10.0.15",
             "dotnetVersion": ""
         },
         "assets": {
@@ -1496,10 +1496,6 @@
                 "excluded": true
             },
             {
-                "name": "UnityEditor.Animations.ChildMotion",
-                "excluded": true
-            },
-            {
                 "name": "UnityEditor.MenuItem",
                 "excluded": true
             },
@@ -2096,19 +2092,11 @@
                 "excluded": true
             },
             {
-                "name": "UnityEditor.Animations.BlendTree",
-                "excluded": true
-            },
-            {
                 "name": "UnityEditor.Audio.AudioMixerController",
                 "excluded": true
             },
             {
                 "name": "UnityEngine.Analytics.Analytics",
-                "excluded": true
-            },
-            {
-                "name": "UnityEngine.AnimatorOverrideController",
                 "excluded": true
             },
             {
@@ -3385,7 +3373,7 @@
             },
             {
                 "name": "UnityEditor.Animations.BlendTreeType",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEditor.Animations.TransitionInterruptionSource",
@@ -3493,7 +3481,7 @@
             },
             {
                 "name": "UnityEngine.AnimationClipPair",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.AnimationCullingType",
@@ -4961,7 +4949,7 @@
             },
             {
                 "name": "UnityEngine.Rendering.Universal.CameraRenderType",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.Rendering.Universal.SoftShadowQuality",
@@ -7184,79 +7172,7 @@
                 "excluded": true
             },
             {
-                "name": "BoostButton",
-                "excluded": true
-            },
-            {
-                "name": "OpenFrameButton",
-                "excluded": true
-            },
-            {
-                "name": "MonsterItemView",
-                "excluded": true
-            },
-            {
-                "name": "PopupSuggest",
-                "excluded": true
-            },
-            {
-                "name": "PortalGlow",
-                "excluded": true
-            },
-            {
-                "name": "RadarButton",
-                "excluded": true
-            },
-            {
-                "name": "ResetMorphButton",
-                "excluded": true
-            },
-            {
-                "name": "TeleportPortal",
-                "excluded": true
-            },
-            {
-                "name": "BoostJumpButton",
-                "excluded": true
-            },
-            {
-                "name": "BoostSpeedButton",
-                "excluded": true
-            },
-            {
-                "name": "ListMonsterPanel",
-                "excluded": true
-            },
-            {
-                "name": "MapPanel",
-                "excluded": true
-            },
-            {
-                "name": "PopupSuggestPanel",
-                "excluded": true
-            },
-            {
-                "name": "ControlsTutorial.Step",
-                "excluded": false
-            },
-            {
                 "name": "IAmAnEmptyScriptJustToMakeCodelessProjectsCompileProperty",
-                "excluded": true
-            },
-            {
-                "name": "MorphHuntStory.Step",
-                "excluded": false
-            },
-            {
-                "name": "PortalStory.Step",
-                "excluded": true
-            },
-            {
-                "name": "MapButton",
-                "excluded": true
-            },
-            {
-                "name": "MonsterListButton",
                 "excluded": true
             },
             {
@@ -8190,6 +8106,78 @@
             {
                 "name": "TMPro.HorizontalAlignmentOptions",
                 "excluded": false
+            },
+            {
+                "name": "BoostButton",
+                "excluded": true
+            },
+            {
+                "name": "OpenFrameButton",
+                "excluded": true
+            },
+            {
+                "name": "MonsterItemView",
+                "excluded": true
+            },
+            {
+                "name": "PopupSuggest",
+                "excluded": true
+            },
+            {
+                "name": "PortalGlow",
+                "excluded": true
+            },
+            {
+                "name": "RadarButton",
+                "excluded": true
+            },
+            {
+                "name": "ResetMorphButton",
+                "excluded": true
+            },
+            {
+                "name": "TeleportPortal",
+                "excluded": true
+            },
+            {
+                "name": "BoostJumpButton",
+                "excluded": true
+            },
+            {
+                "name": "BoostSpeedButton",
+                "excluded": true
+            },
+            {
+                "name": "ListMonsterPanel",
+                "excluded": true
+            },
+            {
+                "name": "MapPanel",
+                "excluded": true
+            },
+            {
+                "name": "PopupSuggestPanel",
+                "excluded": true
+            },
+            {
+                "name": "ControlsTutorial.Step",
+                "excluded": false
+            },
+            {
+                "name": "MorphHuntStory.Step",
+                "excluded": false
+            },
+            {
+                "name": "PortalStory.Step",
+                "excluded": true
+            },
+            {
+                "name": "MapButton",
+                "excluded": true
+            },
+            {
+                "name": "MonsterListButton",
+                "excluded": true
             }
         ],
         "unusedMethods": [
@@ -8807,7 +8795,7 @@
                 "instanceMethods": [
                     {
                         "name": "$is",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "getDefaultValue",
@@ -14863,7 +14851,7 @@
                     },
                     {
                         "name": "value#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "value#set",
@@ -15421,7 +15409,7 @@
                     },
                     {
                         "name": "GetActiveScene",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "SetActiveScene",
@@ -17541,7 +17529,7 @@
                     },
                     {
                         "name": "GetUniversalAdditionalCameraData",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -22601,7 +22589,7 @@
                     },
                     {
                         "name": "$clone",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -24539,7 +24527,7 @@
                     },
                     {
                         "name": "renderType#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "renderType#set",
@@ -24555,11 +24543,11 @@
                     },
                     {
                         "name": "cameraStack#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "init",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -24847,7 +24835,7 @@
                     },
                     {
                         "name": "Raycast",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -25455,7 +25443,7 @@
                     },
                     {
                         "name": "ctor",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "AddForce",
@@ -30718,1248 +30706,6 @@
                 ]
             },
             {
-                "className": "BarrelFailWatcher",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Awake",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Update",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Fail",
-                        "excluded": false
-                    }
-                ]
-            },
-            {
-                "className": "CharacterFootstep",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Start",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Update",
-                        "excluded": false
-                    }
-                ]
-            },
-            {
-                "className": "ControlsTutorial",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "Done#get",
-                        "excluded": false
-                    },
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Skip",
-                        "excluded": true
-                    },
-                    {
-                        "name": "Awake",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnDestroy",
-                        "excluded": true
-                    },
-                    {
-                        "name": "Begin",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Finish",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Update",
-                        "excluded": false
-                    },
-                    {
-                        "name": "LateUpdate",
-                        "excluded": false
-                    }
-                ]
-            },
-            {
-                "className": "FindMonsterDatabase",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "GetAll",
-                        "excluded": true
-                    },
-                    {
-                        "name": "GetMonster",
-                        "excluded": false
-                    },
-                    {
-                        "name": "ResetData",
-                        "excluded": false
-                    }
-                ]
-            },
-            {
-                "className": "FindMonsterEvent",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "DispatchBoostSpeed",
-                        "excluded": true
-                    },
-                    {
-                        "name": "DispatchBoostJump",
-                        "excluded": true
-                    },
-                    {
-                        "name": "DispatchMorph",
-                        "excluded": false
-                    },
-                    {
-                        "name": "DispatchResetMorph",
-                        "excluded": true
-                    },
-                    {
-                        "name": "DispatchMonsterFound",
-                        "excluded": false
-                    },
-                    {
-                        "name": "DispatchTeleported",
-                        "excluded": true
-                    },
-                    {
-                        "name": "DispatchTeleportStarted",
-                        "excluded": true
-                    },
-                    {
-                        "name": "Clear",
-                        "excluded": true
-                    }
-                ]
-            },
-            {
-                "className": "FindMonsterManager",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "Database#get",
-                        "excluded": false
-                    },
-                    {
-                        "name": "PlayerTransform#get",
-                        "excluded": false
-                    },
-                    {
-                        "name": "PlayerTouchSize#get",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Collected#get",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Total#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Awake",
-                        "excluded": false
-                    },
-                    {
-                        "name": "DisableUnusedTriggers",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnDestroy",
-                        "excluded": true
-                    },
-                    {
-                        "name": "Start",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Register",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnMonsterCollected",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnTeleported",
-                        "excluded": true
-                    },
-                    {
-                        "name": "AvailableMonsters",
-                        "excluded": true
-                    },
-                    {
-                        "name": "ShowNearestMonster",
-                        "excluded": true
-                    },
-                    {
-                        "name": "GetPositionRespawn",
-                        "excluded": false
-                    }
-                ]
-            },
-            {
-                "className": "FindMonsterPlayerControl",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "MakeSkin",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Awake",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnDestroy",
-                        "excluded": true
-                    },
-                    {
-                        "name": "Start",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Update",
-                        "excluded": false
-                    },
-                    {
-                        "name": "PlayPoof",
-                        "excluded": false
-                    },
-                    {
-                        "name": "ClearMorph",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Morph",
-                        "excluded": false
-                    },
-                    {
-                        "name": "ResetMorph",
-                        "excluded": false
-                    },
-                    {
-                        "name": "BoostJump",
-                        "excluded": false
-                    },
-                    {
-                        "name": "JumpRoutine",
-                        "excluded": true
-                    },
-                    {
-                        "name": "BoostSpeed",
-                        "excluded": false
-                    },
-                    {
-                        "name": "SpeedRoutine",
-                        "excluded": true
-                    }
-                ]
-            },
-            {
-                "className": "FM3rdInput",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "IsTurning#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Awake",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Start",
-                        "excluded": false
-                    },
-                    {
-                        "name": "SetView",
-                        "excluded": false
-                    },
-                    {
-                        "name": "EnablePlanet",
-                        "excluded": true
-                    },
-                    {
-                        "name": "AddControlYawInput",
-                        "excluded": false
-                    },
-                    {
-                        "name": "AddControlPitchInput",
-                        "excluded": false
-                    },
-                    {
-                        "name": "LookTowards",
-                        "excluded": false
-                    },
-                    {
-                        "name": "TurnTo",
-                        "excluded": true
-                    },
-                    {
-                        "name": "UpdateTurn",
-                        "excluded": false
-                    },
-                    {
-                        "name": "ResetCameraToPlayerBack",
-                        "excluded": true
-                    },
-                    {
-                        "name": "LateUpdate",
-                        "excluded": false
-                    },
-                    {
-                        "name": "HandleAutoReturn",
-                        "excluded": false
-                    },
-                    {
-                        "name": "UpdateCamera",
-                        "excluded": false
-                    }
-                ]
-            },
-            {
-                "className": "FMAudio",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "IsEmpty#get",
-                        "excluded": false
-                    },
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Play",
-                        "excluded": false
-                    },
-                    {
-                        "name": "PlayAtPosition",
-                        "excluded": false
-                    }
-                ]
-            },
-            {
-                "className": "FMCharacter",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Flat",
-                        "excluded": false
-                    },
-                    {
-                        "name": "maxWalkSpeed#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "maxWalkSpeed#set",
-                        "excluded": false
-                    },
-                    {
-                        "name": "jumpImpulse#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "jumpImpulse#set",
-                        "excluded": false
-                    },
-                    {
-                        "name": "speed#get",
-                        "excluded": false
-                    },
-                    {
-                        "name": "RotationRate#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "RotationRate#set",
-                        "excluded": true
-                    },
-                    {
-                        "name": "MaxAcceleration#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "BrakingDeceleration#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "AirControl#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "Velocity#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "Camera#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "InputEnabled#get",
-                        "excluded": false
-                    },
-                    {
-                        "name": "InputEnabled#set",
-                        "excluded": false
-                    },
-                    {
-                        "name": "IsOnPlanet#get",
-                        "excluded": false
-                    },
-                    {
-                        "name": "PlanetCenter#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "PlanetRadius#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "IsGrounded",
-                        "excluded": false
-                    },
-                    {
-                        "name": "IsWalking",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Awake",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Jump",
-                        "excluded": false
-                    },
-                    {
-                        "name": "EnablePlanet",
-                        "excluded": true
-                    },
-                    {
-                        "name": "GetPosition",
-                        "excluded": true
-                    },
-                    {
-                        "name": "SetPosition",
-                        "excluded": false
-                    },
-                    {
-                        "name": "SetRotation",
-                        "excluded": true
-                    },
-                    {
-                        "name": "ReadMoveInput",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Update",
-                        "excluded": false
-                    },
-                    {
-                        "name": "StepUp",
-                        "excluded": false
-                    },
-                    {
-                        "name": "GetPlanetUp",
-                        "excluded": true
-                    },
-                    {
-                        "name": "MoveOnPlanet",
-                        "excluded": true
-                    },
-                    {
-                        "name": "SetMoveAnimSpeed",
-                        "excluded": true
-                    }
-                ]
-            },
-            {
-                "className": "GameButton",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "SetBackground",
-                        "excluded": true
-                    },
-                    {
-                        "name": "SetIcon",
-                        "excluded": true
-                    },
-                    {
-                        "name": "SetTitle",
-                        "excluded": true
-                    },
-                    {
-                        "name": "OnPointerClick",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnPointerDown",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnPointerUp",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnDisable",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Update",
-                        "excluded": false
-                    }
-                ]
-            },
-            {
-                "className": "HiddenMonster",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "MonsterSo#get",
-                        "excluded": false
-                    },
-                    {
-                        "name": "CheckMark#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "ClaimFx#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "Obtained#get",
-                        "excluded": false
-                    },
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Awake",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Start",
-                        "excluded": false
-                    },
-                    {
-                        "name": "ComputeVolume",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Update",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Collect",
-                        "excluded": false
-                    }
-                ]
-            },
-            {
-                "className": "PlayableFrame",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "IsOpen#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Awake",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Show",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Hide",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnShow",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnHide",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnDisable",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Update",
-                        "excluded": false
-                    }
-                ]
-            },
-            {
-                "className": "HideButton",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "Awake",
-                        "excluded": true
-                    },
-                    {
-                        "name": "Hide",
-                        "excluded": true
-                    }
-                ]
-            },
-            {
-                "className": "JumpButton",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "OnPointerDown",
-                        "excluded": false
-                    }
-                ]
-            },
-            {
-                "className": "LunaController",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "PatchMeshColliderUV",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Rewarded",
-                        "excluded": true
-                    },
-                    {
-                        "name": "Ended#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "Clicks#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Awake",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Start",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnDestroy",
-                        "excluded": true
-                    },
-                    {
-                        "name": "Update",
-                        "excluded": false
-                    },
-                    {
-                        "name": "MonsterFound",
-                        "excluded": false
-                    },
-                    {
-                        "name": "ShowClickLimitCard",
-                        "excluded": true
-                    },
-                    {
-                        "name": "ShowEndCard",
-                        "excluded": false
-                    },
-                    {
-                        "name": "ClickCTA",
-                        "excluded": false
-                    },
-                    {
-                        "name": "EndAfterTime",
-                        "excluded": false
-                    }
-                ]
-            },
-            {
-                "className": "MonsterProgressBar",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "Found#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Awake",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Start",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnDestroy",
-                        "excluded": true
-                    },
-                    {
-                        "name": "OnMonsterFound",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Refresh",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Update",
-                        "excluded": false
-                    }
-                ]
-            },
-            {
-                "className": "MonsterSO",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "IsOwn#get",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Obtain",
-                        "excluded": false
-                    },
-                    {
-                        "name": "ResetData",
-                        "excluded": false
-                    }
-                ]
-            },
-            {
-                "className": "MorphHuntStory",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Awake",
-                        "excluded": false
-                    },
-                    {
-                        "name": "ApplyMorphTypes",
-                        "excluded": false
-                    },
-                    {
-                        "name": "SetMorph",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Start",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnDestroy",
-                        "excluded": true
-                    },
-                    {
-                        "name": "Update",
-                        "excluded": false
-                    },
-                    {
-                        "name": "NextMorph",
-                        "excluded": false
-                    },
-                    {
-                        "name": "GuideTo",
-                        "excluded": false
-                    },
-                    {
-                        "name": "IsMorph",
-                        "excluded": false
-                    },
-                    {
-                        "name": "HandleCollected",
-                        "excluded": false
-                    },
-                    {
-                        "name": "AfterUnlock",
-                        "excluded": false
-                    }
-                ]
-            },
-            {
-                "className": "PlayableAudio",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "Play",
-                        "excluded": false
-                    },
-                    {
-                        "name": "PlayButtonClick",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Awake",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnDestroy",
-                        "excluded": true
-                    }
-                ]
-            },
-            {
-                "className": "PlayableJoystick",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Awake",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnPointerDown",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnDrag",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnPointerUp",
-                        "excluded": false
-                    },
-                    {
-                        "name": "ResetInput",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnDisable",
-                        "excluded": true
-                    }
-                ]
-            },
-            {
-                "className": "PlayerSO",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "MaxSpeed#get",
-                        "excluded": false
-                    },
-                    {
-                        "name": "JumpImpulse#get",
-                        "excluded": false
-                    },
-                    {
-                        "name": "init",
-                        "excluded": false
-                    }
-                ]
-            },
-            {
-                "className": "PointerHand",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Sample",
-                        "excluded": true
-                    },
-                    {
-                        "name": "Awake",
-                        "excluded": true
-                    },
-                    {
-                        "name": "Point",
-                        "excluded": true
-                    },
-                    {
-                        "name": "Hide",
-                        "excluded": true
-                    },
-                    {
-                        "name": "LateUpdate",
-                        "excluded": true
-                    }
-                ]
-            },
-            {
-                "className": "PortalStory",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "init",
-                        "excluded": true
-                    },
-                    {
-                        "name": "Awake",
-                        "excluded": true
-                    },
-                    {
-                        "name": "OnDestroy",
-                        "excluded": true
-                    },
-                    {
-                        "name": "Update",
-                        "excluded": true
-                    },
-                    {
-                        "name": "OnTeleportStarted",
-                        "excluded": true
-                    },
-                    {
-                        "name": "OnTeleported",
-                        "excluded": true
-                    },
-                    {
-                        "name": "AppearRoutine",
-                        "excluded": true
-                    },
-                    {
-                        "name": "HandleCollected",
-                        "excluded": true
-                    },
-                    {
-                        "name": "UnlockRoutine",
-                        "excluded": true
-                    }
-                ]
-            },
-            {
-                "className": "ScaleYoyo",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "IsRotate#get",
-                        "excluded": false
-                    },
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Awake",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnEnable",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnDisable",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Restore",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Update",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Ease",
-                        "excluded": false
-                    }
-                ]
-            },
-            {
-                "className": "ScreenDeltaInputSystem",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnPointerDown",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnDrag",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnPointerUp",
-                        "excluded": false
-                    },
-                    {
-                        "name": "ConsumeDelta",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnDisable",
-                        "excluded": true
-                    }
-                ]
-            },
-            {
-                "className": "ScreenTransition",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Awake",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnDestroy",
-                        "excluded": true
-                    },
-                    {
-                        "name": "FindCameraRig",
-                        "excluded": true
-                    },
-                    {
-                        "name": "Register",
-                        "excluded": false
-                    },
-                    {
-                        "name": "SetAlpha",
-                        "excluded": false
-                    },
-                    {
-                        "name": "SetScale",
-                        "excluded": true
-                    },
-                    {
-                        "name": "HideAll",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Animate",
-                        "excluded": true
-                    },
-                    {
-                        "name": "Flash",
-                        "excluded": true
-                    },
-                    {
-                        "name": "Cover",
-                        "excluded": true
-                    },
-                    {
-                        "name": "Reveal",
-                        "excluded": true
-                    }
-                ]
-            },
-            {
-                "className": "ScreenTransition.Layer",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "init",
-                        "excluded": false
-                    }
-                ]
-            },
-            {
-                "className": "ShineBurst",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Awake",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Play",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Update",
-                        "excluded": false
-                    }
-                ]
-            },
-            {
-                "className": "SolidBox",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "PushOut",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Awake",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnEnable",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnDisable",
-                        "excluded": true
-                    },
-                    {
-                        "name": "Penetration",
-                        "excluded": false
-                    }
-                ]
-            },
-            {
-                "className": "StoryTextView",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Awake",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Show",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Hide",
-                        "excluded": false
-                    },
-                    {
-                        "name": "SetAlpha",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Update",
-                        "excluded": false
-                    }
-                ]
-            },
-            {
-                "className": "TurtorialArrow",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "Active#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "CurrentTarget#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Awake",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnDestroy",
-                        "excluded": true
-                    },
-                    {
-                        "name": "StartDraw",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Update",
-                        "excluded": false
-                    },
-                    {
-                        "name": "StopDraw",
-                        "excluded": false
-                    }
-                ]
-            },
-            {
-                "className": "HiddenMonsterPanel",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "Setup",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Morph",
-                        "excluded": false
-                    }
-                ]
-            },
-            {
                 "className": "UnityEngine.Display",
                 "staticMethods": [],
                 "instanceMethods": [
@@ -32496,6 +31242,1478 @@
                     {
                         "name": "Has",
                         "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "BarrelFailWatcher",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Fail",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "CharacterFootstep",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Start",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "ControlsTutorial",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Done#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Skip",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDestroy",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Begin",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Finish",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    },
+                    {
+                        "name": "LateUpdate",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "FindMonsterDatabase",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetAll",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetMonster",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ResetData",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "FindMonsterEvent",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "DispatchBoostSpeed",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DispatchBoostJump",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DispatchMorph",
+                        "excluded": false
+                    },
+                    {
+                        "name": "DispatchResetMorph",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DispatchMonsterFound",
+                        "excluded": false
+                    },
+                    {
+                        "name": "DispatchTeleported",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DispatchTeleportStarted",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Clear",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "FindMonsterManager",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Database#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PlayerTransform#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PlayerTouchSize#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Collected#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Total#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "DisableUnusedTriggers",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDestroy",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Start",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Register",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnMonsterCollected",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnTeleported",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AvailableMonsters",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ShowNearestMonster",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetPositionRespawn",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "FindMonsterPlayerControl",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "MakeSkin",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDestroy",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Start",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PlayPoof",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ClearMorph",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Morph",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ResetMorph",
+                        "excluded": false
+                    },
+                    {
+                        "name": "BoostJump",
+                        "excluded": false
+                    },
+                    {
+                        "name": "JumpRoutine",
+                        "excluded": true
+                    },
+                    {
+                        "name": "BoostSpeed",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SpeedRoutine",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "FM3rdInput",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "IsTurning#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Start",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetView",
+                        "excluded": false
+                    },
+                    {
+                        "name": "EnablePlanet",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AddControlYawInput",
+                        "excluded": false
+                    },
+                    {
+                        "name": "AddControlPitchInput",
+                        "excluded": false
+                    },
+                    {
+                        "name": "LookTowards",
+                        "excluded": true
+                    },
+                    {
+                        "name": "TurnTo",
+                        "excluded": true
+                    },
+                    {
+                        "name": "UpdateTurn",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ResetCameraToPlayerBack",
+                        "excluded": true
+                    },
+                    {
+                        "name": "LateUpdate",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HandleAutoReturn",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateCamera",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "FMAudio",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "IsEmpty#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Play",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PlayAtPosition",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "FMCharacter",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Flat",
+                        "excluded": false
+                    },
+                    {
+                        "name": "maxWalkSpeed#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "maxWalkSpeed#set",
+                        "excluded": false
+                    },
+                    {
+                        "name": "jumpImpulse#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "jumpImpulse#set",
+                        "excluded": false
+                    },
+                    {
+                        "name": "speed#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "RotationRate#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "RotationRate#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MaxAcceleration#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "BrakingDeceleration#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AirControl#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Velocity#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Camera#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "InputEnabled#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "InputEnabled#set",
+                        "excluded": false
+                    },
+                    {
+                        "name": "IsOnPlanet#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PlanetCenter#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "PlanetRadius#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "IsGrounded",
+                        "excluded": true
+                    },
+                    {
+                        "name": "IsWalking",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Jump",
+                        "excluded": false
+                    },
+                    {
+                        "name": "EnablePlanet",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetPosition",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetPosition",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetRotation",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ReadMoveInput",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    },
+                    {
+                        "name": "MoveAgainstScenery",
+                        "excluded": false
+                    },
+                    {
+                        "name": "StepUp",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetPlanetUp",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MoveOnPlanet",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetMoveAnimSpeed",
+                        "excluded": true
+                    },
+                    {
+                        "name": "TrackApproach",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ClipWallMovement",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "GameButton",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetBackground",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetIcon",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetTitle",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnPointerClick",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnPointerDown",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnPointerUp",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDisable",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "HiddenMonster",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "MonsterSo#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CheckMark#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ClaimFx#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Obtained#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Start",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ComputeVolume",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Collect",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "PlayableFrame",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "IsOpen#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Show",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Hide",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnShow",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnHide",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDisable",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "HideButton",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Awake",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Hide",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "JumpButton",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "OnPointerDown",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "LunaController",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "PatchMeshColliderUV",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Rewarded",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Ended#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Clicks#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Start",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDestroy",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    },
+                    {
+                        "name": "MonsterFound",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ShowClickLimitCard",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ShowEndCard",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ClickCTA",
+                        "excluded": false
+                    },
+                    {
+                        "name": "EndAfterTime",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "MonsterProgressBar",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Found#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Start",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDestroy",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnMonsterFound",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Refresh",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "MonsterSO",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "IsOwn#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Obtain",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ResetData",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "MorphHuntStory",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Start",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDestroy",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    },
+                    {
+                        "name": "NextMorph",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GuideTo",
+                        "excluded": false
+                    },
+                    {
+                        "name": "IsMorph",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HandleCollected",
+                        "excluded": false
+                    },
+                    {
+                        "name": "AfterUnlock",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "PlayableAudio",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Play",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PlayButtonClick",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDestroy",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "PlayableJoystick",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnPointerDown",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDrag",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnPointerUp",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ResetInput",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDisable",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "PlayerSO",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "MaxSpeed#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "JumpImpulse#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "PointerHand",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Sample",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Point",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Hide",
+                        "excluded": true
+                    },
+                    {
+                        "name": "LateUpdate",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "PortalStory",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnDestroy",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnTeleportStarted",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnTeleported",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AppearRoutine",
+                        "excluded": true
+                    },
+                    {
+                        "name": "HandleCollected",
+                        "excluded": true
+                    },
+                    {
+                        "name": "UnlockRoutine",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "ScaleYoyo",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "IsRotate#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnEnable",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDisable",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Restore",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Ease",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "ScreenDeltaInputSystem",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnPointerDown",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDrag",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnPointerUp",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ConsumeDelta",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDisable",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "ScreenTransition",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDestroy",
+                        "excluded": true
+                    },
+                    {
+                        "name": "FindCameraRig",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Register",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetAlpha",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetScale",
+                        "excluded": true
+                    },
+                    {
+                        "name": "HideAll",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Animate",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Flash",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Cover",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Reveal",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "ScreenTransition.Layer",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "ShineBurst",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Play",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "SolidBox",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PushOut",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnEnable",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDisable",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Penetration",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "StoryTextView",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Show",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Hide",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetAlpha",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "TurtorialArrow",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Active#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "CurrentTarget#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDestroy",
+                        "excluded": true
+                    },
+                    {
+                        "name": "StartDraw",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    },
+                    {
+                        "name": "StopDraw",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "HiddenMonsterPanel",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Setup",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Morph",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "UnityEditor.Animations.ChildMotion",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "UnityEditor.Animations.BlendTree",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "children#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "children#set",
+                        "excluded": false
+                    },
+                    {
+                        "name": "length#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "length#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ResetSamplers",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetParameters",
+                        "excluded": false
+                    },
+                    {
+                        "name": "RecalculatePositionLimits",
+                        "excluded": false
+                    },
+                    {
+                        "name": "NormalizeWeights",
+                        "excluded": true
+                    },
+                    {
+                        "name": "BlendSamplers",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Sample",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PullOrphanEvents",
+                        "excluded": true
+                    },
+                    {
+                        "name": "WeightForIndex",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Simple1DSampler",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GradientBandInterpolationSampler",
+                        "excluded": true
+                    },
+                    {
+                        "name": "PolarGradientInterpolator",
+                        "excluded": true
+                    },
+                    {
+                        "name": "PolarGradientBandInterpolationSampler",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DirectSampler",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SimpleDirectional2DSampler",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.AnimatorOverrideController",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "parameters#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "parameters#set",
+                        "excluded": false
+                    },
+                    {
+                        "name": "layers#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "layers#set",
+                        "excluded": false
+                    },
+                    {
+                        "name": "overridesCount#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "runtimeAnimatorController#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "runtimeAnimatorController#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "clips#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "clips#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "animationClips#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "animationClips#set",
+                        "excluded": false
+                    },
+                    {
+                        "name": "$ctor1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "getItem",
+                        "excluded": true
+                    },
+                    {
+                        "name": "setItem",
+                        "excluded": true
+                    },
+                    {
+                        "name": "getItem$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "setItem$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetOverrides",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ApplyOverrides",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetState",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetState$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetMotion",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetBehaviour",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetBehaviours",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetClip",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetClip",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetOriginalClip",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetClipByName",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetClipByName",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetOverrideClip",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetEffectiveController",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SyncWithEffectiveController",
+                        "excluded": false
                     }
                 ]
             }

@@ -11,11 +11,6 @@ public class LunaController : MonoBehaviour
 
     [LunaPlaygroundField("Limit Time Play?")] public bool LimitTimePlay;
     [LunaPlaygroundField("Time Play")] public float TimePlay = 60;
-    // Which character hides at each morph spot (list in MorphHuntStory.morphOptions):
-    // 0 Fun Bot Horror, 1 TV Horror (Mr Fun Computer Horror) (the defaults), 2 Oren, 3 Oren Horror, 4 Raddy Horror,
-    // 5 Clukr, 6 Vineria, 7 Brud, 8 Garnold
-    [LunaPlaygroundField("Type Morph 1: 0 -> 8")] public int TypeMorph1 = 0;
-    [LunaPlaygroundField("Type Morph 2: 0 -> 8")] public int TypeMorph2 = 1;
     //[LunaPlaygroundField("Limit Monsters Found?")] public bool LimitMonsterFound = true;
     //[LunaPlaygroundField("Monsters Found To End")] public int MonstersToEnd = 3;
     [LunaPlaygroundField("Limit Click?")] public bool LimitClick = false;
@@ -108,6 +103,7 @@ public class LunaController : MonoBehaviour
     {
         ended = true;
         if (endCard) endCard.SetActive(true);
+        if (clickLimitCard) clickLimitCard.SetActive(true);
     }
 
     public void ClickCTA()

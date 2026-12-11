@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: MrSun_Normal_SO
   m_EditorClassIdentifier: 
   id: MrSun_Normal
-  displayName: Mr Sun
+  displayName: Mr. Sun
   icon: {fileID: 21300000, guid: 5fa19570b167a5540bd1cda126820ba1, type: 3}
   prefab: {fileID: 1709254077376921, guid: 05ee8575c28470c47bea3146f6f7bfa2, type: 3}

@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9442a2e468b14244af521ef82f72c8d8, type: 3}
+  m_Name: MrTreeHorrorV2_SO
+  m_EditorClassIdentifier: 
+  id: MrTreeHorrorV2
+  displayName: Mr. Tree Dark
+  icon: {fileID: 21300000, guid: 490db5c2acf595143a2b9ec6fc44a21d, type: 3}
+  prefab: {fileID: 1709254077376921, guid: 61a22b6608567e94884772f7c6bc428c, type: 3}

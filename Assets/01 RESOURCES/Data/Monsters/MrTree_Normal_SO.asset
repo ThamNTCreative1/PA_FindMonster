@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: MrTree_Normal_SO
   m_EditorClassIdentifier: 
   id: MrTree_Normal
-  displayName: Mr Tree
+  displayName: Mr. Tree
   icon: {fileID: 21300000, guid: 2c513f379c3402f4f83f3d991c582cc2, type: 3}
   prefab: {fileID: 1709254077376921, guid: aacc34b28f788fe47b3282920fc459f7, type: 3}

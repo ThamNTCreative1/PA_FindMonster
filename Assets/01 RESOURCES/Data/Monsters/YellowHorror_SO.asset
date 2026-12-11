@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: YellowHorror_SO
   m_EditorClassIdentifier: 
   id: YellowHorror
-  displayName: Simon Horror
+  displayName: Simon Dark
   icon: {fileID: 21300000, guid: 6d73722b48918ef4b88c14b05d3e115a, type: 3}
   prefab: {fileID: 1709254077376921, guid: d6e73c554045ef54fa8f97e76a2fd8f7, type: 3}

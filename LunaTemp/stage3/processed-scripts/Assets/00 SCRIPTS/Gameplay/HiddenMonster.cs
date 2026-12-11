@@ -66,7 +66,8 @@ public class HiddenMonster : MonoBehaviour
 
     private void Update()
     {
-        if (obtain || !hasVolume || monsterSO == null) return;
+        if (obtain || !hasVolume || monsterSO == null || PlayableFrame.OpenCount > 0) return;
+        if (LunaController.Instance && LunaController.Instance.Ended) return;
         FindMonsterManager manager = FindMonsterManager.Instance;
         if (manager == null || manager.PlayerTransform == null) return;
         Vector3 p = manager.PlayerTransform.position;

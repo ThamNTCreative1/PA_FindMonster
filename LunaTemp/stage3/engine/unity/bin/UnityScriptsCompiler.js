@@ -1,6 +1,6 @@
-if ( TRACE ) { TRACE( JSON.parse( '["BarrelFailWatcher#init","BarrelFailWatcher#Awake","BarrelFailWatcher#Update","BarrelFailWatcher#Fail","BoostButton#Awake","BoostButton#OnClick","BoostButton#Activate","BoostButton#Update","CharacterFootstep#init","CharacterFootstep#Start","CharacterFootstep#Update","ControlsTutorial#Done#get","ControlsTutorial#init","ControlsTutorial#Skip","ControlsTutorial#Awake","ControlsTutorial#OnDestroy","ControlsTutorial#Begin","ControlsTutorial#Finish","ControlsTutorial#Update","ControlsTutorial#LateUpdate","FindMonsterDatabase#init","FindMonsterDatabase#GetAll","FindMonsterDatabase#GetMonster","FindMonsterDatabase#ResetData","FindMonsterEvent#DispatchBoostSpeed","FindMonsterEvent#DispatchBoostJump","FindMonsterEvent#DispatchMorph","FindMonsterEvent#DispatchResetMorph","FindMonsterEvent#DispatchMonsterFound","FindMonsterEvent#DispatchTeleported","FindMonsterEvent#DispatchTeleportStarted","FindMonsterEvent#Clear","FindMonsterManager#Database#get","FindMonsterManager#PlayerTransform#get","FindMonsterManager#PlayerTouchSize#get","FindMonsterManager#Collected#get","FindMonsterManager#Total#get","FindMonsterManager#init","FindMonsterManager#Awake","FindMonsterManager#DisableUnusedTriggers","FindMonsterManager#OnDestroy","FindMonsterManager#Start","FindMonsterManager#Register","FindMonsterManager#OnMonsterCollected","FindMonsterManager#OnTeleported","FindMonsterManager#AvailableMonsters","FindMonsterManager#ShowNearestMonster","FindMonsterManager#GetPositionRespawn","FindMonsterPlayerControl#init","FindMonsterPlayerControl#MakeSkin","FindMonsterPlayerControl#init","FindMonsterPlayerControl#Awake","FindMonsterPlayerControl#OnDestroy","FindMonsterPlayerControl#Start","FindMonsterPlayerControl#Update","FindMonsterPlayerControl#PlayPoof","FindMonsterPlayerControl#ClearMorph","FindMonsterPlayerControl#Morph","FindMonsterPlayerControl#ResetMorph","FindMonsterPlayerControl#BoostJump","FindMonsterPlayerControl#JumpRoutine","FindMonsterPlayerControl#BoostSpeed","FindMonsterPlayerControl#SpeedRoutine","FM3rdInput#IsTurning#get","FM3rdInput#init","FM3rdInput#Awake","FM3rdInput#Start","FM3rdInput#SetView","FM3rdInput#EnablePlanet","FM3rdInput#AddControlYawInput","FM3rdInput#AddControlPitchInput","FM3rdInput#LookTowards","FM3rdInput#TurnTo","FM3rdInput#UpdateTurn","FM3rdInput#ResetCameraToPlayerBack","FM3rdInput#LateUpdate","FM3rdInput#HandleAutoReturn","FM3rdInput#UpdateCamera","FMAudio#IsEmpty#get","FMAudio#init","FMAudio#Play","FMAudio#PlayAtPosition","FMCharacter#init","FMCharacter#Flat","FMCharacter#maxWalkSpeed#get","FMCharacter#maxWalkSpeed#set","FMCharacter#jumpImpulse#get","FMCharacter#jumpImpulse#set","FMCharacter#speed#get","FMCharacter#RotationRate#get","FMCharacter#RotationRate#set","FMCharacter#MaxAcceleration#get","FMCharacter#BrakingDeceleration#get","FMCharacter#AirControl#get","FMCharacter#Velocity#get","FMCharacter#Camera#get","FMCharacter#InputEnabled#get","FMCharacter#InputEnabled#set","FMCharacter#IsOnPlanet#get","FMCharacter#PlanetCenter#get","FMCharacter#PlanetRadius#get","FMCharacter#init","FMCharacter#IsGrounded","FMCharacter#IsWalking","FMCharacter#Awake","FMCharacter#Jump","FMCharacter#EnablePlanet","FMCharacter#GetPosition","FMCharacter#SetPosition","FMCharacter#SetRotation","FMCharacter#ReadMoveInput","FMCharacter#Update","FMCharacter#StepUp","FMCharacter#GetPlanetUp","FMCharacter#MoveOnPlanet","FMCharacter#SetMoveAnimSpeed","GameButton#init","GameButton#SetBackground","GameButton#SetIcon","GameButton#SetTitle","GameButton#OnPointerClick","GameButton#OnPointerDown","GameButton#OnPointerUp","GameButton#OnDisable","GameButton#Update","HiddenMonster#MonsterSo#get","HiddenMonster#CheckMark#get","HiddenMonster#ClaimFx#get","HiddenMonster#Obtained#get","HiddenMonster#init","HiddenMonster#Awake","HiddenMonster#Start","HiddenMonster#ComputeVolume","HiddenMonster#Update","HiddenMonster#Collect","PlayableFrame#IsOpen#get","PlayableFrame#init","PlayableFrame#Awake","PlayableFrame#Show","PlayableFrame#Hide","PlayableFrame#OnShow","PlayableFrame#OnHide","PlayableFrame#OnDisable","PlayableFrame#Update","HideButton#Awake","HideButton#Hide","JumpButton#OnPointerDown","LunaController#PatchMeshColliderUV","LunaController#Rewarded","LunaController#Ended#get","LunaController#Clicks#get","LunaController#init","LunaController#Awake","LunaController#Start","LunaController#OnDestroy","LunaController#Update","LunaController#MonsterFound","LunaController#ShowClickLimitCard","LunaController#ShowEndCard","LunaController#ClickCTA","LunaController#EndAfterTime","OpenFrameButton#Awake","OpenFrameButton#OnClick","MonsterItemView#SetModel","MonsterItemView#UpdateUI","MonsterItemView#Morph","MonsterProgressBar#Found#get","MonsterProgressBar#init","MonsterProgressBar#Awake","MonsterProgressBar#Start","MonsterProgressBar#Init","MonsterProgressBar#OnDestroy","MonsterProgressBar#OnMonsterFound","MonsterProgressBar#Refresh","MonsterProgressBar#Update","MonsterSO#IsOwn#get","MonsterSO#Obtain","MonsterSO#ResetData","MorphHuntStory#init","MorphHuntStory#Awake","MorphHuntStory#ApplyMorphTypes","MorphHuntStory#SetMorph","MorphHuntStory#Start","MorphHuntStory#OnDestroy","MorphHuntStory#Update","MorphHuntStory#NextMorph","MorphHuntStory#GuideTo","MorphHuntStory#IsMorph","MorphHuntStory#HandleCollected","MorphHuntStory#AfterUnlock","PlayableAudio#Play","PlayableAudio#PlayButtonClick","PlayableAudio#Awake","PlayableAudio#OnDestroy","PlayableJoystick#init","PlayableJoystick#Awake","PlayableJoystick#OnPointerDown","PlayableJoystick#OnDrag","PlayableJoystick#OnPointerUp","PlayableJoystick#ResetInput","PlayableJoystick#OnDisable","PlayerSO#MaxSpeed#get","PlayerSO#JumpImpulse#get","PlayerSO#init","PointerHand#init","PointerHand#Sample","PointerHand#init","PointerHand#Awake","PointerHand#Point","PointerHand#Hide","PointerHand#LateUpdate","PopupSuggest#init","PopupSuggest#Start","PopupSuggest#Update","PortalGlow#Active#get","PortalGlow#init","PortalGlow#SetColor","PortalGlow#Awake","PortalGlow#Activate","PortalGlow#Deactivate","PortalGlow#Update","PortalStory#init","PortalStory#Awake","PortalStory#OnDestroy","PortalStory#Update","PortalStory#OnTeleportStarted","PortalStory#OnTeleported","PortalStory#AppearRoutine","PortalStory#HandleCollected","PortalStory#UnlockRoutine","RadarButton#init","RadarButton#Awake","RadarButton#Update","RadarButton#OnClick","RadarButton#Radar","ResetMorphButton#Awake","ScaleYoyo#IsRotate#get","ScaleYoyo#init","ScaleYoyo#Awake","ScaleYoyo#OnEnable","ScaleYoyo#OnDisable","ScaleYoyo#Restore","ScaleYoyo#Update","ScaleYoyo#Ease","ScreenDeltaInputSystem#init","ScreenDeltaInputSystem#OnPointerDown","ScreenDeltaInputSystem#OnDrag","ScreenDeltaInputSystem#OnPointerUp","ScreenDeltaInputSystem#ConsumeDelta","ScreenDeltaInputSystem#OnDisable","ScreenTransition#init","ScreenTransition#Awake","ScreenTransition#OnDestroy","ScreenTransition#FindCameraRig","ScreenTransition#Register","ScreenTransition#SetAlpha","ScreenTransition#SetScale","ScreenTransition#HideAll","ScreenTransition#Animate","ScreenTransition#Flash","ScreenTransition#Cover","ScreenTransition#Reveal","ScreenTransition.Layer#init","ShineBurst#init","ShineBurst#Awake","ShineBurst#Play","ShineBurst#Update","SolidBox#init","SolidBox#PushOut","SolidBox#init","SolidBox#Awake","SolidBox#OnEnable","SolidBox#OnDisable","SolidBox#Penetration","StoryTextView#init","StoryTextView#Awake","StoryTextView#Show","StoryTextView#Hide","StoryTextView#SetAlpha","StoryTextView#Update","TeleportPortal#init","TeleportPortal#init","TeleportPortal#Start","TeleportPortal#OnDestroy","TeleportPortal#Update","TeleportPortal#TeleportRoutine","TurtorialArrow#Active#get","TurtorialArrow#CurrentTarget#get","TurtorialArrow#init","TurtorialArrow#Awake","TurtorialArrow#OnDestroy","TurtorialArrow#StartDraw","TurtorialArrow#Update","TurtorialArrow#StopDraw","BoostJumpButton#Dispatch","BoostSpeedButton#Dispatch","HiddenMonsterPanel#Setup","HiddenMonsterPanel#Morph","ListMonsterPanel#init","ListMonsterPanel#OnShow","ListMonsterPanel#Morph","MapPanel#init","MapPanel#OnShow","PopupSuggestPanel#init","PopupSuggestPanel#OnShow","PopupSuggestPanel#Update","PopupSuggestPanel#OnHide","PopupSuggestPanel#HideButton","PopupSuggestPanel#BoostSpeed","PopupSuggestPanel#BoostJump","PopupSuggestPanel#BoostRadar"]' ) ); }
+if ( TRACE ) { TRACE( JSON.parse( '["BarrelFailWatcher#init","BarrelFailWatcher#Awake","BarrelFailWatcher#Update","BarrelFailWatcher#Fail","BoostButton#Awake","BoostButton#OnClick","BoostButton#Activate","BoostButton#Update","CharacterFootstep#init","CharacterFootstep#Start","CharacterFootstep#Update","ControlsTutorial#Done#get","ControlsTutorial#init","ControlsTutorial#Skip","ControlsTutorial#Awake","ControlsTutorial#OnDestroy","ControlsTutorial#Begin","ControlsTutorial#Finish","ControlsTutorial#Update","ControlsTutorial#LateUpdate","FindMonsterDatabase#init","FindMonsterDatabase#GetAll","FindMonsterDatabase#GetMonster","FindMonsterDatabase#ResetData","FindMonsterEvent#DispatchBoostSpeed","FindMonsterEvent#DispatchBoostJump","FindMonsterEvent#DispatchMorph","FindMonsterEvent#DispatchResetMorph","FindMonsterEvent#DispatchMonsterFound","FindMonsterEvent#DispatchTeleported","FindMonsterEvent#DispatchTeleportStarted","FindMonsterEvent#Clear","FindMonsterManager#Database#get","FindMonsterManager#PlayerTransform#get","FindMonsterManager#PlayerTouchSize#get","FindMonsterManager#Collected#get","FindMonsterManager#Total#get","FindMonsterManager#init","FindMonsterManager#Awake","FindMonsterManager#DisableUnusedTriggers","FindMonsterManager#OnDestroy","FindMonsterManager#Start","FindMonsterManager#Register","FindMonsterManager#OnMonsterCollected","FindMonsterManager#OnTeleported","FindMonsterManager#AvailableMonsters","FindMonsterManager#ShowNearestMonster","FindMonsterManager#GetPositionRespawn","FindMonsterPlayerControl#init","FindMonsterPlayerControl#MakeSkin","FindMonsterPlayerControl#init","FindMonsterPlayerControl#Awake","FindMonsterPlayerControl#OnDestroy","FindMonsterPlayerControl#Start","FindMonsterPlayerControl#Update","FindMonsterPlayerControl#PlayPoof","FindMonsterPlayerControl#ClearMorph","FindMonsterPlayerControl#Morph","FindMonsterPlayerControl#ResetMorph","FindMonsterPlayerControl#BoostJump","FindMonsterPlayerControl#JumpRoutine","FindMonsterPlayerControl#BoostSpeed","FindMonsterPlayerControl#SpeedRoutine","FM3rdInput#IsTurning#get","FM3rdInput#init","FM3rdInput#Awake","FM3rdInput#Start","FM3rdInput#SetView","FM3rdInput#EnablePlanet","FM3rdInput#AddControlYawInput","FM3rdInput#AddControlPitchInput","FM3rdInput#LookTowards","FM3rdInput#TurnTo","FM3rdInput#UpdateTurn","FM3rdInput#ResetCameraToPlayerBack","FM3rdInput#LateUpdate","FM3rdInput#HandleAutoReturn","FM3rdInput#UpdateCamera","FMAudio#IsEmpty#get","FMAudio#init","FMAudio#Play","FMAudio#PlayAtPosition","FMCharacter#init","FMCharacter#Flat","FMCharacter#maxWalkSpeed#get","FMCharacter#maxWalkSpeed#set","FMCharacter#jumpImpulse#get","FMCharacter#jumpImpulse#set","FMCharacter#speed#get","FMCharacter#RotationRate#get","FMCharacter#RotationRate#set","FMCharacter#MaxAcceleration#get","FMCharacter#BrakingDeceleration#get","FMCharacter#AirControl#get","FMCharacter#Velocity#get","FMCharacter#Camera#get","FMCharacter#InputEnabled#get","FMCharacter#InputEnabled#set","FMCharacter#IsOnPlanet#get","FMCharacter#PlanetCenter#get","FMCharacter#PlanetRadius#get","FMCharacter#init","FMCharacter#IsGrounded","FMCharacter#IsWalking","FMCharacter#Awake","FMCharacter#Jump","FMCharacter#EnablePlanet","FMCharacter#GetPosition","FMCharacter#SetPosition","FMCharacter#SetRotation","FMCharacter#ReadMoveInput","FMCharacter#Update","FMCharacter#TrackApproach","FMCharacter#MoveAgainstScenery","FMCharacter#ClipWallMovement","FMCharacter#StepUp","FMCharacter#GetPlanetUp","FMCharacter#MoveOnPlanet","FMCharacter#SetMoveAnimSpeed","GameButton#init","GameButton#SetBackground","GameButton#SetIcon","GameButton#SetTitle","GameButton#OnPointerClick","GameButton#OnPointerDown","GameButton#OnPointerUp","GameButton#OnDisable","GameButton#Update","HiddenMonster#MonsterSo#get","HiddenMonster#CheckMark#get","HiddenMonster#ClaimFx#get","HiddenMonster#Obtained#get","HiddenMonster#init","HiddenMonster#Awake","HiddenMonster#Start","HiddenMonster#ComputeVolume","HiddenMonster#Update","HiddenMonster#Collect","PlayableFrame#IsOpen#get","PlayableFrame#init","PlayableFrame#Awake","PlayableFrame#Show","PlayableFrame#Hide","PlayableFrame#OnShow","PlayableFrame#OnHide","PlayableFrame#OnDisable","PlayableFrame#Update","HideButton#Awake","HideButton#Hide","JumpButton#OnPointerDown","LunaController#PatchMeshColliderUV","LunaController#Rewarded","LunaController#Ended#get","LunaController#Clicks#get","LunaController#init","LunaController#Awake","LunaController#Start","LunaController#OnDestroy","LunaController#Update","LunaController#MonsterFound","LunaController#ShowClickLimitCard","LunaController#ShowEndCard","LunaController#ClickCTA","LunaController#EndAfterTime","OpenFrameButton#Awake","OpenFrameButton#OnClick","MonsterItemView#SetModel","MonsterItemView#UpdateUI","MonsterItemView#Morph","MonsterProgressBar#Found#get","MonsterProgressBar#init","MonsterProgressBar#Awake","MonsterProgressBar#Start","MonsterProgressBar#Init","MonsterProgressBar#OnDestroy","MonsterProgressBar#OnMonsterFound","MonsterProgressBar#Refresh","MonsterProgressBar#Update","MonsterSO#IsOwn#get","MonsterSO#Obtain","MonsterSO#ResetData","MorphHuntStory#init","MorphHuntStory#Awake","MorphHuntStory#Start","MorphHuntStory#OnDestroy","MorphHuntStory#Update","MorphHuntStory#NextMorph","MorphHuntStory#GuideTo","MorphHuntStory#IsMorph","MorphHuntStory#HandleCollected","MorphHuntStory#AfterUnlock","PlayableAudio#Play","PlayableAudio#PlayButtonClick","PlayableAudio#Awake","PlayableAudio#OnDestroy","PlayableJoystick#init","PlayableJoystick#Awake","PlayableJoystick#OnPointerDown","PlayableJoystick#OnDrag","PlayableJoystick#OnPointerUp","PlayableJoystick#ResetInput","PlayableJoystick#OnDisable","PlayerSO#MaxSpeed#get","PlayerSO#JumpImpulse#get","PlayerSO#init","PointerHand#init","PointerHand#Sample","PointerHand#init","PointerHand#Awake","PointerHand#Point","PointerHand#Hide","PointerHand#LateUpdate","PopupSuggest#init","PopupSuggest#Start","PopupSuggest#Update","PortalGlow#Active#get","PortalGlow#init","PortalGlow#SetColor","PortalGlow#Awake","PortalGlow#Activate","PortalGlow#Deactivate","PortalGlow#Update","PortalStory#init","PortalStory#Awake","PortalStory#OnDestroy","PortalStory#Update","PortalStory#OnTeleportStarted","PortalStory#OnTeleported","PortalStory#AppearRoutine","PortalStory#HandleCollected","PortalStory#UnlockRoutine","RadarButton#init","RadarButton#Awake","RadarButton#Update","RadarButton#OnClick","RadarButton#Radar","ResetMorphButton#Awake","ScaleYoyo#IsRotate#get","ScaleYoyo#init","ScaleYoyo#Awake","ScaleYoyo#OnEnable","ScaleYoyo#OnDisable","ScaleYoyo#Restore","ScaleYoyo#Update","ScaleYoyo#Ease","ScreenDeltaInputSystem#init","ScreenDeltaInputSystem#OnPointerDown","ScreenDeltaInputSystem#OnDrag","ScreenDeltaInputSystem#OnPointerUp","ScreenDeltaInputSystem#ConsumeDelta","ScreenDeltaInputSystem#OnDisable","ScreenTransition#init","ScreenTransition#Awake","ScreenTransition#OnDestroy","ScreenTransition#FindCameraRig","ScreenTransition#Register","ScreenTransition#SetAlpha","ScreenTransition#SetScale","ScreenTransition#HideAll","ScreenTransition#Animate","ScreenTransition#Flash","ScreenTransition#Cover","ScreenTransition#Reveal","ScreenTransition.Layer#init","ShineBurst#init","ShineBurst#Awake","ShineBurst#Play","ShineBurst#Update","SolidBox#init","SolidBox#PushOut","SolidBox#init","SolidBox#Awake","SolidBox#OnEnable","SolidBox#OnDisable","SolidBox#Penetration","StoryTextView#init","StoryTextView#Awake","StoryTextView#Show","StoryTextView#Hide","StoryTextView#SetAlpha","StoryTextView#Update","TeleportPortal#init","TeleportPortal#init","TeleportPortal#Start","TeleportPortal#OnDestroy","TeleportPortal#Update","TeleportPortal#TeleportRoutine","TurtorialArrow#Active#get","TurtorialArrow#CurrentTarget#get","TurtorialArrow#init","TurtorialArrow#Awake","TurtorialArrow#OnDestroy","TurtorialArrow#StartDraw","TurtorialArrow#Update","TurtorialArrow#StopDraw","BoostJumpButton#Dispatch","BoostSpeedButton#Dispatch","HiddenMonsterPanel#Setup","HiddenMonsterPanel#Morph","ListMonsterPanel#init","ListMonsterPanel#OnShow","ListMonsterPanel#Morph","MapPanel#init","MapPanel#OnShow","PopupSuggestPanel#init","PopupSuggestPanel#OnShow","PopupSuggestPanel#Update","PopupSuggestPanel#OnHide","PopupSuggestPanel#HideButton","PopupSuggestPanel#BoostSpeed","PopupSuggestPanel#BoostJump","PopupSuggestPanel#BoostRadar"]' ) ); }
 /**
- * @version 1.0.9816.29567
+ * @version 1.0.9838.24248
  * @copyright anton
  * @compiler Bridge.NET 17.9.42-luna
  */
@@ -1686,6 +1686,7 @@ if ( TRACE ) { TRACE( "FMCharacter#Flat", this ); }
             joystick: null,
             jumpSound: null,
             stepHeight: 0,
+            sceneryLayers: null,
             controller: null,
             horizontalVelocity: null,
             runDirection: null,
@@ -1695,6 +1696,11 @@ if ( TRACE ) { TRACE( "FMCharacter#Flat", this ); }
             inputEnabled: false,
             isPlanet: false,
             planetRadius: 0,
+            approachPath: null,
+            pathHead: 0,
+            pathCount: 0,
+            blockedInput: null,
+            retreatLeft: 0,
             JumpCount: 0,
             DistanceMoved: 0
         },
@@ -1819,8 +1825,10 @@ if ( TRACE ) { TRACE( "FMCharacter#PlanetRadius#get", this ); }
 if ( TRACE ) { TRACE( "FMCharacter#init", this ); }
 
                 this._gravity = new UnityEngine.Vector3();
+                this.sceneryLayers = new UnityEngine.LayerMask();
                 this.horizontalVelocity = new UnityEngine.Vector3();
                 this.runDirection = new UnityEngine.Vector3();
+                this.blockedInput = new UnityEngine.Vector3();
                 this._rotationRate = 1000;
                 this._maxWalkSpeed = 5;
                 this._maxAcceleration = 20;
@@ -1831,6 +1839,9 @@ if ( TRACE ) { TRACE( "FMCharacter#init", this ); }
                 this._gravityScale = 2.5;
                 this.stepHeight = 0.8;
                 this.inputEnabled = true;
+                this.approachPath = System.Array.init(32, function (){
+                    return new UnityEngine.Vector3();
+                }, UnityEngine.Vector3);
             }
         },
         methods: {
@@ -1875,6 +1886,9 @@ if ( TRACE ) { TRACE( "FMCharacter#Jump", this ); }
             EnablePlanet: function (newPlanetTransform, enable) {
 if ( TRACE ) { TRACE( "FMCharacter#EnablePlanet", this ); }
 
+                this.pathCount = 0;
+                this.blockedInput = pc.Vec3.ZERO.clone();
+                this.retreatLeft = 0;
                 this.planetTransform = newPlanetTransform;
                 this.isPlanet = enable && UnityEngine.Component.op_Inequality(newPlanetTransform, null);
                 if (this.isPlanet) {
@@ -1912,6 +1926,9 @@ if ( TRACE ) { TRACE( "FMCharacter#GetPosition", this ); }
             SetPosition: function (position) {
 if ( TRACE ) { TRACE( "FMCharacter#SetPosition", this ); }
 
+                this.pathCount = 0;
+                this.blockedInput = pc.Vec3.ZERO.clone();
+                this.retreatLeft = 0;
                 this.controller.enabled = false;
                 this.transform.position = position.$clone();
                 this.controller.enabled = !this.isPlanet;
@@ -2036,8 +2053,11 @@ if ( TRACE ) { TRACE( "FMCharacter#Update", this ); }
                     var wasGrounded = this.grounded;
                     var start = this.transform.position.$clone();
                     var step1 = this.horizontalVelocity.$clone().clone().scale( dt );
+                    if (this.sceneryLayers.value !== 0) {
+                        step1 = this.ClipWallMovement(step1);
+                    }
                     var expected = this.verticalSpeed * dt;
-                    this.controller.Move(step1.$clone().add( pc.Vec3.UP.clone().clone().scale( expected ) ));
+                    this.MoveAgainstScenery(step1.$clone().add( pc.Vec3.UP.clone().clone().scale( expected ) ));
                     var moved = this.transform.position.y - start.y;
                     this.grounded = this.controller.isGrounded || (this.verticalSpeed <= 0 && moved > expected * 0.5);
                     if (this.verticalSpeed > 0 && moved < expected * 0.5) {
@@ -2051,6 +2071,9 @@ if ( TRACE ) { TRACE( "FMCharacter#Update", this ); }
                     }
                     // Luna's controller can slip into big boxes (hay bales): push it back out
                     SolidBox.PushOut(this.controller);
+                    if (this.sceneryLayers.value !== 0) {
+                        this.TrackApproach(start, moveDirection, step1.length());
+                    }
                 }
 
                 // Stand along up and face the run direction (turns together with the velocity)
@@ -2069,19 +2092,186 @@ if ( TRACE ) { TRACE( "FMCharacter#Update", this ); }
             },
             /*FMCharacter.Update end.*/
 
+            /*FMCharacter.TrackApproach start.*/
+            TrackApproach: function (start, input, step) {
+if ( TRACE ) { TRACE( "FMCharacter#TrackApproach", this ); }
+
+                if (this.verticalSpeed > 0) {
+                    this.pathCount = 0;
+                    this.retreatLeft = 0;
+                    this.blockedInput = pc.Vec3.ZERO.clone();
+                    return;
+                }
+                if (step < 0.001) {
+                    return;
+                }
+                var current = this.transform.position.$clone();
+                var moving = FMCharacter.Flat(current.$clone().sub( start )).length() > step * 0.15;
+                var reversing = this.blockedInput.dot( input.clone().normalize() ) < -0.45;
+                // The joystick can already be reversed on the first blocked frame.
+                if (!moving && !reversing && this.pathCount > 2) {
+                    var previous = (((((this.pathHead + this.approachPath.length) | 0) - UnityEngine.Mathf.Min(4, ((this.pathCount - 1) | 0))) | 0)) % this.approachPath.length;
+                    var wayBack = FMCharacter.Flat(this.approachPath[previous].$clone().sub( start )).clone().normalize().$clone();
+                    if (wayBack.dot( input.clone().normalize() ) > 0.55) {
+                        this.blockedInput = input.clone().normalize().$clone().scale( -1 );
+                        reversing = true;
+                    }
+                }
+                if (!reversing || this.pathCount === 0) {
+                    this.retreatLeft = 0;
+                } else {
+                    if (this.retreatLeft <= 0) {
+                        this.retreatLeft = this.controller.radius * 2.5;
+                    }
+                }
+                if (this.retreatLeft <= 0) {
+                    if (!moving) {
+                        this.blockedInput = input.clone().normalize().$clone();
+                        return;
+                    }
+                    this.blockedInput = pc.Vec3.ZERO.clone();
+                    if (this.pathCount === 0 || (start.$clone().sub( this.approachPath[this.pathHead] )).lengthSq() >= 0.0225) {
+                        this.pathHead = (((this.pathHead + 1) | 0)) % this.approachPath.length;
+                        this.approachPath[this.pathHead] = start.$clone();
+                        this.pathCount = UnityEngine.Mathf.Min(((this.pathCount + 1) | 0), this.approachPath.length);
+                    }
+                    return;
+                }
+                current = start.$clone();
+                while (this.pathCount > 0) {
+                    var target = this.approachPath[this.pathHead].$clone();
+                    var back = target.$clone().sub( current );
+                    if (back.length() > step + this.controller.radius + this.stepHeight) {
+                        this.pathCount = 0;
+                        return;
+                    }
+                    if (FMCharacter.Flat(back.$clone()).lengthSq() > 0.0025) {
+                        this.controller.enabled = false;
+                        this.transform.position = pc.Vec3.moveTowards( current, target, step );
+                        this.controller.enabled = true;
+                        this.retreatLeft -= pc.Vec3.distance( current, this.transform.position );
+                        if (this.retreatLeft <= 0) {
+                            this.blockedInput = pc.Vec3.ZERO.clone();
+                        }
+                        if ((this.transform.position.$clone().sub( target )).lengthSq() > 0.0001) {
+                            return;
+                        }
+                        this.pathHead = (((((this.pathHead + this.approachPath.length) | 0) - 1) | 0)) % this.approachPath.length;
+                        this.pathCount = (this.pathCount - 1) | 0;
+                        return;
+                    }
+                    this.pathHead = (((((this.pathHead + this.approachPath.length) | 0) - 1) | 0)) % this.approachPath.length;
+                    this.pathCount = (this.pathCount - 1) | 0;
+                }
+            },
+            /*FMCharacter.TrackApproach end.*/
+
+            /*FMCharacter.MoveAgainstScenery start.*/
+            MoveAgainstScenery: function (motion) {
+if ( TRACE ) { TRACE( "FMCharacter#MoveAgainstScenery", this ); }
+
+                var before = this.transform.position.$clone();
+                this.controller.Move(motion);
+                if (this.sceneryLayers.value === 0) {
+                    return;
+                }
+
+                var moved = this.transform.position.$clone().sub( before );
+                var distance = moved.length();
+                if (distance < 0.001) {
+                    return;
+                }
+
+                var direction = moved.$clone().scale( 1.0 / ( distance ) );
+                var center = before.$clone().add( this.transform.rotation.transformVector( this.controller.center ) );
+                var halfSegment = UnityEngine.Mathf.Max(0.0, this.controller.height * 0.5 - this.controller.radius);
+                var allowed = distance;
+                for (var i = -1; i <= 1; i = (i + 1) | 0) {
+                    var origin = center.$clone().add( pc.Vec3.UP.clone().clone().scale( (i * halfSegment) ) );
+                    var hit = { v : new UnityEngine.RaycastHit() };
+                    if (UnityEngine.Physics.Raycast$3(origin, direction, hit, allowed + 0.025, this.sceneryLayers.value, UnityEngine.QueryTriggerInteraction.Ignore)) {
+                        allowed = Math.max(0.0, Math.min(hit.v.distance - 0.04, allowed));
+                    }
+                }
+                if (allowed >= distance) {
+                    return;
+                }
+
+                this.controller.enabled = false;
+                this.transform.position = before.$clone().add( direction.$clone().clone().scale( allowed ) );
+                this.controller.enabled = true;
+            },
+            /*FMCharacter.MoveAgainstScenery end.*/
+
+            /*FMCharacter.ClipWallMovement start.*/
+            ClipWallMovement: function (step) {
+if ( TRACE ) { TRACE( "FMCharacter#ClipWallMovement", this ); }
+
+                var $t;
+                var feet = this.transform.position.$clone().add( this.controller.center ).sub( pc.Vec3.UP.clone().clone().scale( (this.controller.height * 0.5) ) );
+                var moved = pc.Vec3.ZERO.clone();
+                var clearance = this.controller.radius + 0.02;
+                for (var pass = 0; pass < 2 && step.lengthSq() > 1E-08; pass = (pass + 1) | 0) {
+                    var length = step.length();
+                    var direction = step.$clone().scale( 1.0 / ( length ) );
+                    var free = length;
+                    var wall = pc.Vec3.ZERO.clone();
+                    for (var level = 0; level < 3; level = (level + 1) | 0) {
+                        // Leave low steps to StepUp and walkable slopes to the controller.
+                        var height = level === 0 ? this.stepHeight + 0.1 : (level === 1 ? this.controller.height * 0.5 : this.controller.height - 0.3);
+                        var origin = feet.$clone().add( moved ).add( pc.Vec3.UP.clone().clone().scale( height ) );
+                        var hits = UnityEngine.Physics.RaycastAll$2(origin, direction, length + clearance, this.sceneryLayers.value);
+                        $t = Bridge.getEnumerator(hits);
+                        try {
+                            while ($t.moveNext()) {
+                                var hit = $t.Current.$clone();
+                                if (!UnityEngine.Object.op_Implicit(hit.collider) || hit.collider.isTrigger || hit.collider.transform.IsChildOf(this.transform)) {
+                                    continue;
+                                }
+                                if (Math.abs(hit.normal.y) > 0.7) {
+                                    continue;
+                                }
+                                var normal = FMCharacter.Flat(hit.normal.$clone()).clone().normalize().$clone();
+                                if (direction.dot( normal ) >= -0.001) {
+                                    continue;
+                                }
+                                var distance = UnityEngine.Mathf.Max(0, hit.distance - clearance);
+                                if (distance >= free) {
+                                    continue;
+                                }
+                                free = distance;
+                                wall = normal.$clone();
+                            }
+                        } finally {
+                            if (Bridge.is($t, System.IDisposable)) {
+                                $t.System$IDisposable$Dispose();
+                            }
+                        }
+                    }
+                    moved = moved.$clone().add( direction.$clone().clone().scale( free ) );
+                    if (free >= length) {
+                        break;
+                    }
+                    var remaining = direction.$clone().clone().scale( (length - free) );
+                    step = remaining.$clone().sub( wall.$clone().clone().scale( remaining.dot( wall ) ) );
+                }
+                return moved.$clone();
+            },
+            /*FMCharacter.ClipWallMovement end.*/
+
             /*FMCharacter.StepUp start.*/
             StepUp: function (step) {
 if ( TRACE ) { TRACE( "FMCharacter#StepUp", this ); }
 
                 var before = this.transform.position.$clone();
-                this.controller.Move(pc.Vec3.UP.clone().clone().scale( this.stepHeight ));
+                this.MoveAgainstScenery(pc.Vec3.UP.clone().clone().scale( this.stepHeight ));
                 var rose = this.transform.position.y - before.y;
                 if (rose > 0.01) {
                     var mid = this.transform.position.$clone();
-                    this.controller.Move(step);
+                    this.MoveAgainstScenery(step);
                     var across = FMCharacter.Flat(this.transform.position.$clone().sub( mid )).length();
                     var top = this.transform.position.$clone();
-                    this.controller.Move(pc.Vec3.DOWN.clone().clone().scale( (rose + 0.05) ));
+                    this.MoveAgainstScenery(pc.Vec3.DOWN.clone().clone().scale( (rose + 0.05) ));
                     var landed = this.transform.position.y > top.y - rose - 0.04; // stopped by the step, not fallen back
                     if (across > step.length() * 0.5 && landed) {
                         return true;
@@ -2373,7 +2563,10 @@ if ( TRACE ) { TRACE( "HiddenMonster#ComputeVolume", this ); }
             Update: function () {
 if ( TRACE ) { TRACE( "HiddenMonster#Update", this ); }
 
-                if (this.obtain || !this.hasVolume || this.monsterSO == null) {
+                if (this.obtain || !this.hasVolume || this.monsterSO == null || PlayableFrame.OpenCount > 0) {
+                    return;
+                }
+                if (UnityEngine.Object.op_Implicit(LunaController.Instance) && LunaController.Instance.Ended) {
                     return;
                 }
                 var manager = FindMonsterManager.Instance;
@@ -2628,8 +2821,6 @@ if ( TRACE ) { TRACE( "LunaController#Rewarded", this ); }
         fields: {
             LimitTimePlay: false,
             TimePlay: 0,
-            TypeMorph1: 0,
-            TypeMorph2: 0,
             LimitClick: false,
             MaxClick: 0,
             BGM: null,
@@ -2662,8 +2853,6 @@ if ( TRACE ) { TRACE( "LunaController#Clicks#get", this ); }
 if ( TRACE ) { TRACE( "LunaController#init", this ); }
 
                 this.TimePlay = 60;
-                this.TypeMorph1 = 0;
-                this.TypeMorph2 = 1;
                 this.LimitClick = false;
                 this.MaxClick = 30;
                 this.musicVolume = 0.68;
@@ -2767,6 +2956,9 @@ if ( TRACE ) { TRACE( "LunaController#ShowEndCard", this ); }
                 this.ended = true;
                 if (UnityEngine.Object.op_Implicit(this.endCard)) {
                     this.endCard.SetActive(true);
+                }
+                if (UnityEngine.Object.op_Implicit(this.clickLimitCard)) {
+                    this.clickLimitCard.SetActive(true);
                 }
             },
             /*LunaController.ShowEndCard end.*/
@@ -3097,9 +3289,6 @@ if ( TRACE ) { TRACE( "MonsterSO#ResetData", this ); }
             player: null,
             look: null,
             morphs: null,
-            luna: null,
-            morphOptions: null,
-            morphViews: null,
             finalIcons: null,
             startLookAt: null,
             startPitch: 0,
@@ -3113,10 +3302,8 @@ if ( TRACE ) { TRACE( "MonsterSO#ResetData", this ); }
             confetti: null,
             introText: null,
             unlockedFormat: null,
-            oneMoreText: null,
             introDelay: 0,
             handHideDistance: 0,
-            cameraTurnDuration: 0,
             finalDuration: 0,
             step: 0,
             clock: 0,
@@ -3129,18 +3316,14 @@ if ( TRACE ) { TRACE( "MorphHuntStory#init", this ); }
 
                 this.handOffset = new UnityEngine.Vector3();
                 this.morphs = System.Array.init(2, null, HiddenMonster);
-                this.morphOptions = System.Array.init(0, null, MonsterSO);
-                this.morphViews = System.Array.init(2, null, UnityEngine.Transform);
-                this.finalIcons = System.Array.init(2, null, UnityEngine.UI.Image);
+                this.finalIcons = System.Array.init(3, null, UnityEngine.UI.Image);
                 this.startPitch = -15.0;
                 this.handOffset = new pc.Vec3( 0, 1.5, 0 );
                 this.confetti = System.Array.init(0, null, UnityEngine.ParticleSystem);
                 this.introText = "Unlock Morph !";
                 this.unlockedFormat = "MORPH UNLOCKED! {0}/{1}";
-                this.oneMoreText = "ONE MORE TO FIND!";
                 this.introDelay = 0.2;
                 this.handHideDistance = 6.0;
-                this.cameraTurnDuration = 1.2;
                 this.finalDuration = 2.5;
                 this.step = MorphHuntStory.Step.Intro;
             }
@@ -3175,58 +3358,8 @@ if ( TRACE ) { TRACE( "MorphHuntStory#Awake", this ); }
                         this.confetti[i].gameObject.SetActive(false);
                     }
                 }
-                this.ApplyMorphTypes();
             },
             /*MorphHuntStory.Awake end.*/
-
-            /*MorphHuntStory.ApplyMorphTypes start.*/
-            ApplyMorphTypes: function () {
-if ( TRACE ) { TRACE( "MorphHuntStory#ApplyMorphTypes", this ); }
-
-                if (UnityEngine.MonoBehaviour.op_Equality(this.luna, null) || this.morphOptions == null || this.morphOptions.length === 0) {
-                    return;
-                }
-                var n = this.morphOptions.length;
-                var first = Math.max(0, Math.min(this.luna.TypeMorph1, ((n - 1) | 0)));
-                var second = Math.max(0, Math.min(this.luna.TypeMorph2, ((n - 1) | 0)));
-                this.SetMorph(0, this.morphOptions[first]);
-                this.SetMorph(1, this.morphOptions[second]);
-            },
-            /*MorphHuntStory.ApplyMorphTypes end.*/
-
-            /*MorphHuntStory.SetMorph start.*/
-            SetMorph: function (index, so) {
-if ( TRACE ) { TRACE( "MorphHuntStory#SetMorph", this ); }
-
-                if (this.morphs == null || index >= this.morphs.length || UnityEngine.MonoBehaviour.op_Equality(this.morphs[index], null)) {
-                    return;
-                }
-                if (so == null || UnityEngine.GameObject.op_Equality(so.prefab, null)) {
-                    return;
-                }
-                var spot = this.morphs[index];
-                if (index < this.finalIcons.length && UnityEngine.Object.op_Implicit(this.finalIcons[index]) && UnityEngine.Object.op_Implicit(so.icon)) {
-                    this.finalIcons[index].sprite = so.icon;
-                }
-                if (Bridge.referenceEquals(spot.gameObject.name, so.id)) {
-                    return;
-                } // already this character in the scene
-                spot.gameObject.name = so.id;
-                var view = index < this.morphViews.length ? this.morphViews[index] : null;
-                if (UnityEngine.Component.op_Equality(view, null)) {
-                    return;
-                }
-                for (var i = (view.childCount - 1) | 0; i >= 0; i = (i - 1) | 0) {
-                    var old = view.GetChild(i).gameObject;
-                    old.SetActive(false);
-                    UnityEngine.MonoBehaviour.Destroy(old);
-                }
-                var model = UnityEngine.Object.Instantiate(UnityEngine.GameObject, so.prefab, view);
-                model.transform.localPosition = pc.Vec3.ZERO.clone();
-                model.transform.localRotation = pc.Quat.IDENTITY.clone();
-                FindMonsterPlayerControl.MakeSkin(model);
-            },
-            /*MorphHuntStory.SetMorph end.*/
 
             /*MorphHuntStory.Start start.*/
             Start: function () {
@@ -3259,18 +3392,18 @@ if ( TRACE ) { TRACE( "MorphHuntStory#Update", this ); }
                 this.clock += UnityEngine.Time.deltaTime;
                 switch (this.step) {
                     case MorphHuntStory.Step.Intro: 
-                        // the hunt starts only after the controls tutorial (view -> move -> jump)
-                        if (UnityEngine.Object.op_Implicit(ControlsTutorial.Instance) && !ControlsTutorial.Instance.Done) {
-                            this.clock = 0;
+                        if (this.clock < this.introDelay) {
                             return;
                         }
-                        if (this.clock < this.introDelay) {
+                        if (!UnityEngine.Object.op_Implicit(this.target)) {
+                            this.GuideTo(this.NextMorph());
+                        }
+                        if (UnityEngine.Object.op_Implicit(ControlsTutorial.Instance) && !ControlsTutorial.Instance.Done) {
                             return;
                         }
                         if (UnityEngine.Object.op_Implicit(this.storyText)) {
                             this.storyText.Show(this.introText);
                         }
-                        this.GuideTo(this.NextMorph());
                         this.step = MorphHuntStory.Step.Hunt;
                         break;
                     case MorphHuntStory.Step.Hunt: 
@@ -3333,6 +3466,13 @@ if ( TRACE ) { TRACE( "MorphHuntStory#HandleCollected", this ); }
                 if (UnityEngine.MonoBehaviour.op_Equality(monster, null) || !this.IsMorph(monster)) {
                     return false;
                 }
+                if (this.unlocked >= this.finalIcons.length) {
+                    return true;
+                }
+                if (UnityEngine.Object.op_Implicit(ControlsTutorial.Instance) && !ControlsTutorial.Instance.Done) {
+                    ControlsTutorial.Instance.Skip();
+                }
+                this.finalIcons[this.unlocked].sprite = monster.MonsterSo.icon;
                 this.unlocked = (this.unlocked + 1) | 0;
                 this.step = MorphHuntStory.Step.Unlocking;
                 if (UnityEngine.Object.op_Implicit(this.hand)) {
@@ -3348,7 +3488,7 @@ if ( TRACE ) { TRACE( "MorphHuntStory#HandleCollected", this ); }
                     this.storyText.Hide();
                 }
                 if (UnityEngine.Object.op_Implicit(this.unlockText)) {
-                    this.unlockText.Show(System.String.format(this.unlockedFormat, Bridge.box(this.unlocked, System.Int32), Bridge.box(this.morphs.length, System.Int32)));
+                    this.unlockText.Show(System.String.format(this.unlockedFormat, Bridge.box(this.unlocked, System.Int32), Bridge.box(this.finalIcons.length, System.Int32)));
                 }
                 this.StartCoroutine$1(this.AfterUnlock());
                 return false;
@@ -3362,7 +3502,6 @@ if ( TRACE ) { TRACE( "MorphHuntStory#AfterUnlock", this ); }
                 var $step = 0,
                     $jumpFromFinally,
                     $returnValue,
-                    next,
                     $async_e;
 
                 var $enumerator = new Bridge.GeneratorEnumerator(Bridge.fn.bind(this, function () {
@@ -3402,8 +3541,7 @@ if ( TRACE ) { TRACE( "MorphHuntStory#AfterUnlock", this ); }
                                             this.unlockText.Hide();
                                         }
 
-                                        next = this.NextMorph();
-                                        if (UnityEngine.Object.op_Implicit(next)) {
+                                        if (this.unlocked < this.finalIcons.length) {
                                             $step = 6;
                                             continue;
                                         } 
@@ -3411,22 +3549,17 @@ if ( TRACE ) { TRACE( "MorphHuntStory#AfterUnlock", this ); }
                                         continue;
                                 }
                                 case 6: {
-                                    // Turn the view towards the next morph, then guide the player there
-                                        if (UnityEngine.Object.op_Implicit(this.look)) {
-                                            this.look.LookTowards(next.transform.position, this.cameraTurnDuration);
-                                        }
+                                    this.GuideTo(this.NextMorph());
                                         if (UnityEngine.Object.op_Implicit(this.storyText)) {
-                                            this.storyText.Show(this.oneMoreText);
+                                            this.storyText.Show(this.introText);
                                         }
-                                        this.GuideTo(next);
                                         this.step = MorphHuntStory.Step.Hunt;
                                         return false;
                                     $step = 7;
                                     continue;
                                 }
                                 case 7: {
-                                    // Both found: confetti + both morphs on screen, then the end card (CTA)
-                                        this.step = MorphHuntStory.Step.Final;
+                                    this.step = MorphHuntStory.Step.Final;
                                         if (UnityEngine.Object.op_Implicit(this.snow)) {
                                             this.snow.gameObject.SetActive(true);
                                             this.snow.Play();
@@ -6347,7 +6480,7 @@ if ( TRACE ) { TRACE( "PopupSuggestPanel#BoostRadar", this ); }
     /*FMAudio end.*/
 
     /*FMCharacter start.*/
-    $m("FMCharacter", function () { return {"att":1048577,"a":2,"at":[new UnityEngine.RequireComponent.ctor(UnityEngine.CharacterController)],"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"Awake","t":8,"sn":"Awake","rt":$n[0].Void},{"a":2,"n":"EnablePlanet","t":8,"pi":[{"n":"newPlanetTransform","pt":$n[1].Transform,"ps":0},{"n":"enable","pt":$n[0].Boolean,"ps":1}],"sn":"EnablePlanet","rt":$n[0].Void,"p":[$n[1].Transform,$n[0].Boolean]},{"a":1,"n":"Flat","is":true,"t":8,"pi":[{"n":"v","pt":$n[1].Vector3,"ps":0}],"sn":"Flat","rt":$n[1].Vector3,"p":[$n[1].Vector3]},{"a":1,"n":"GetPlanetUp","t":8,"sn":"GetPlanetUp","rt":$n[1].Vector3},{"a":2,"n":"GetPosition","t":8,"sn":"GetPosition","rt":$n[1].Vector3},{"a":2,"n":"IsGrounded","t":8,"sn":"IsGrounded","rt":$n[0].Boolean,"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"IsWalking","t":8,"sn":"IsWalking","rt":$n[0].Boolean,"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"Jump","t":8,"sn":"Jump","rt":$n[0].Void},{"a":1,"n":"MoveOnPlanet","t":8,"pi":[{"n":"dt","pt":$n[0].Single,"ps":0}],"sn":"MoveOnPlanet","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"ReadMoveInput","t":8,"sn":"ReadMoveInput","rt":$n[1].Vector2},{"a":2,"n":"SetMoveAnimSpeed","t":8,"pi":[{"n":"value","pt":$n[0].Single,"ps":0}],"sn":"SetMoveAnimSpeed","rt":$n[0].Void,"p":[$n[0].Single]},{"a":2,"n":"SetPosition","t":8,"pi":[{"n":"position","pt":$n[1].Vector3,"ps":0}],"sn":"SetPosition","rt":$n[0].Void,"p":[$n[1].Vector3]},{"a":2,"n":"SetRotation","t":8,"pi":[{"n":"rotation","pt":$n[1].Quaternion,"ps":0}],"sn":"SetRotation","rt":$n[0].Void,"p":[$n[1].Quaternion]},{"a":1,"n":"StepUp","t":8,"pi":[{"n":"step","pt":$n[1].Vector3,"ps":0}],"sn":"StepUp","rt":$n[0].Boolean,"p":[$n[1].Vector3],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"a":2,"n":"AirControl","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_AirControl","t":8,"rt":$n[0].Single,"fg":"AirControl","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"AirControl"},{"a":2,"n":"BrakingDeceleration","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_BrakingDeceleration","t":8,"rt":$n[0].Single,"fg":"BrakingDeceleration","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"BrakingDeceleration"},{"a":2,"n":"Camera","t":16,"rt":$n[1].Camera,"g":{"a":2,"n":"get_Camera","t":8,"rt":$n[1].Camera,"fg":"Camera"},"fn":"Camera"},{"a":2,"n":"DistanceMoved","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_DistanceMoved","t":8,"rt":$n[0].Single,"fg":"DistanceMoved","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"s":{"a":1,"n":"set_DistanceMoved","t":8,"p":[$n[0].Single],"rt":$n[0].Void,"fs":"DistanceMoved"},"fn":"DistanceMoved"},{"a":2,"n":"InputEnabled","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_InputEnabled","t":8,"rt":$n[0].Boolean,"fg":"InputEnabled","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"s":{"a":2,"n":"set_InputEnabled","t":8,"p":[$n[0].Boolean],"rt":$n[0].Void,"fs":"InputEnabled"},"fn":"InputEnabled"},{"a":2,"n":"IsOnPlanet","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsOnPlanet","t":8,"rt":$n[0].Boolean,"fg":"IsOnPlanet","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"IsOnPlanet"},{"a":2,"n":"JumpCount","t":16,"rt":$n[0].Int32,"g":{"a":2,"n":"get_JumpCount","t":8,"rt":$n[0].Int32,"fg":"JumpCount","box":function ($v) { return Bridge.box($v, System.Int32);}},"s":{"a":1,"n":"set_JumpCount","t":8,"p":[$n[0].Int32],"rt":$n[0].Void,"fs":"JumpCount"},"fn":"JumpCount"},{"a":2,"n":"MaxAcceleration","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_MaxAcceleration","t":8,"rt":$n[0].Single,"fg":"MaxAcceleration","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"MaxAcceleration"},{"a":2,"n":"PlanetCenter","t":16,"rt":$n[1].Vector3,"g":{"a":2,"n":"get_PlanetCenter","t":8,"rt":$n[1].Vector3,"fg":"PlanetCenter"},"fn":"PlanetCenter"},{"a":2,"n":"PlanetRadius","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_PlanetRadius","t":8,"rt":$n[0].Single,"fg":"PlanetRadius","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"PlanetRadius"},{"a":2,"n":"RotationRate","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_RotationRate","t":8,"rt":$n[0].Single,"fg":"RotationRate","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"s":{"a":2,"n":"set_RotationRate","t":8,"p":[$n[0].Single],"rt":$n[0].Void,"fs":"RotationRate"},"fn":"RotationRate"},{"a":2,"n":"Velocity","t":16,"rt":$n[1].Vector3,"g":{"a":2,"n":"get_Velocity","t":8,"rt":$n[1].Vector3,"fg":"Velocity"},"fn":"Velocity"},{"a":2,"n":"jumpImpulse","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_jumpImpulse","t":8,"rt":$n[0].Single,"fg":"jumpImpulse","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"s":{"a":2,"n":"set_jumpImpulse","t":8,"p":[$n[0].Single],"rt":$n[0].Void,"fs":"jumpImpulse"},"fn":"jumpImpulse"},{"a":2,"n":"maxWalkSpeed","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_maxWalkSpeed","t":8,"rt":$n[0].Single,"fg":"maxWalkSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"s":{"a":2,"n":"set_maxWalkSpeed","t":8,"p":[$n[0].Single],"rt":$n[0].Void,"fs":"maxWalkSpeed"},"fn":"maxWalkSpeed"},{"a":2,"n":"speed","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_speed","t":8,"rt":$n[0].Single,"fg":"speed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"speed"},{"a":1,"n":"GroundedParam","is":true,"t":4,"rt":$n[0].String,"sn":"GroundedParam"},{"a":1,"n":"MoveAnimSpeedParam","is":true,"t":4,"rt":$n[0].String,"sn":"MoveAnimSpeedParam"},{"a":1,"n":"SpeedParam","is":true,"t":4,"rt":$n[0].String,"sn":"SpeedParam"},{"a":1,"n":"VerticalParam","is":true,"t":4,"rt":$n[0].String,"sn":"VerticalParam"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"_airControl","t":4,"rt":$n[0].Single,"sn":"_airControl","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"_brakingDecelerationWalking","t":4,"rt":$n[0].Single,"sn":"_brakingDecelerationWalking","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"_camera","t":4,"rt":$n[1].Camera,"sn":"_camera"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"_gravity","t":4,"rt":$n[1].Vector3,"sn":"_gravity"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"_gravityScale","t":4,"rt":$n[0].Single,"sn":"_gravityScale","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"_jumpImpulse","t":4,"rt":$n[0].Single,"sn":"_jumpImpulse","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"_maxAcceleration","t":4,"rt":$n[0].Single,"sn":"_maxAcceleration","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"_maxWalkSpeed","t":4,"rt":$n[0].Single,"sn":"_maxWalkSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"_rotationRate","t":4,"rt":$n[0].Single,"sn":"_rotationRate","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"animator","t":4,"rt":$n[1].Animator,"sn":"animator"},{"a":1,"n":"controller","t":4,"rt":$n[1].CharacterController,"sn":"controller"},{"a":1,"n":"grounded","t":4,"rt":$n[0].Boolean,"sn":"grounded","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"horizontalVelocity","t":4,"rt":$n[1].Vector3,"sn":"horizontalVelocity"},{"a":1,"n":"inputEnabled","t":4,"rt":$n[0].Boolean,"sn":"inputEnabled","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"isPlanet","t":4,"rt":$n[0].Boolean,"sn":"isPlanet","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"joystick","t":4,"rt":PlayableJoystick,"sn":"joystick"},{"a":1,"n":"jumpQueued","t":4,"rt":$n[0].Boolean,"sn":"jumpQueued","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.TooltipAttribute("Source game: GameAudio.PlayJump (jump-02, volume 0.8) from CharacterAudio.OnJumped."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"jumpSound","t":4,"rt":FMAudio,"sn":"jumpSound"},{"a":1,"n":"planetRadius","t":4,"rt":$n[0].Single,"sn":"planetRadius","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SpaceAttribute.$ctor1(15.0)],"a":2,"n":"planetTransform","t":4,"rt":$n[1].Transform,"sn":"planetTransform"},{"a":1,"n":"runDirection","t":4,"rt":$n[1].Vector3,"sn":"runDirection"},{"at":[new UnityEngine.TooltipAttribute("Highest step climbed when walking (Luna ignores CharacterController.stepOffset). Same as the controller's stepOffset."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"stepHeight","t":4,"rt":$n[0].Single,"sn":"stepHeight","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"verticalSpeed","t":4,"rt":$n[0].Single,"sn":"verticalSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"backing":true,"n":"<DistanceMoved>k__BackingField","t":4,"rt":$n[0].Single,"sn":"DistanceMoved","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"backing":true,"n":"<JumpCount>k__BackingField","t":4,"rt":$n[0].Int32,"sn":"JumpCount","box":function ($v) { return Bridge.box($v, System.Int32);}}]}; }, $n);
+    $m("FMCharacter", function () { return {"att":1048577,"a":2,"at":[new UnityEngine.RequireComponent.ctor(UnityEngine.CharacterController)],"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"Awake","t":8,"sn":"Awake","rt":$n[0].Void},{"a":1,"n":"ClipWallMovement","t":8,"pi":[{"n":"step","pt":$n[1].Vector3,"ps":0}],"sn":"ClipWallMovement","rt":$n[1].Vector3,"p":[$n[1].Vector3]},{"a":2,"n":"EnablePlanet","t":8,"pi":[{"n":"newPlanetTransform","pt":$n[1].Transform,"ps":0},{"n":"enable","pt":$n[0].Boolean,"ps":1}],"sn":"EnablePlanet","rt":$n[0].Void,"p":[$n[1].Transform,$n[0].Boolean]},{"a":1,"n":"Flat","is":true,"t":8,"pi":[{"n":"v","pt":$n[1].Vector3,"ps":0}],"sn":"Flat","rt":$n[1].Vector3,"p":[$n[1].Vector3]},{"a":1,"n":"GetPlanetUp","t":8,"sn":"GetPlanetUp","rt":$n[1].Vector3},{"a":2,"n":"GetPosition","t":8,"sn":"GetPosition","rt":$n[1].Vector3},{"a":2,"n":"IsGrounded","t":8,"sn":"IsGrounded","rt":$n[0].Boolean,"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"IsWalking","t":8,"sn":"IsWalking","rt":$n[0].Boolean,"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"Jump","t":8,"sn":"Jump","rt":$n[0].Void},{"a":1,"n":"MoveAgainstScenery","t":8,"pi":[{"n":"motion","pt":$n[1].Vector3,"ps":0}],"sn":"MoveAgainstScenery","rt":$n[0].Void,"p":[$n[1].Vector3]},{"a":1,"n":"MoveOnPlanet","t":8,"pi":[{"n":"dt","pt":$n[0].Single,"ps":0}],"sn":"MoveOnPlanet","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"ReadMoveInput","t":8,"sn":"ReadMoveInput","rt":$n[1].Vector2},{"a":2,"n":"SetMoveAnimSpeed","t":8,"pi":[{"n":"value","pt":$n[0].Single,"ps":0}],"sn":"SetMoveAnimSpeed","rt":$n[0].Void,"p":[$n[0].Single]},{"a":2,"n":"SetPosition","t":8,"pi":[{"n":"position","pt":$n[1].Vector3,"ps":0}],"sn":"SetPosition","rt":$n[0].Void,"p":[$n[1].Vector3]},{"a":2,"n":"SetRotation","t":8,"pi":[{"n":"rotation","pt":$n[1].Quaternion,"ps":0}],"sn":"SetRotation","rt":$n[0].Void,"p":[$n[1].Quaternion]},{"a":1,"n":"StepUp","t":8,"pi":[{"n":"step","pt":$n[1].Vector3,"ps":0}],"sn":"StepUp","rt":$n[0].Boolean,"p":[$n[1].Vector3],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"TrackApproach","t":8,"pi":[{"n":"start","pt":$n[1].Vector3,"ps":0},{"n":"input","pt":$n[1].Vector3,"ps":1},{"n":"step","pt":$n[0].Single,"ps":2}],"sn":"TrackApproach","rt":$n[0].Void,"p":[$n[1].Vector3,$n[1].Vector3,$n[0].Single]},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"a":2,"n":"AirControl","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_AirControl","t":8,"rt":$n[0].Single,"fg":"AirControl","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"AirControl"},{"a":2,"n":"BrakingDeceleration","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_BrakingDeceleration","t":8,"rt":$n[0].Single,"fg":"BrakingDeceleration","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"BrakingDeceleration"},{"a":2,"n":"Camera","t":16,"rt":$n[1].Camera,"g":{"a":2,"n":"get_Camera","t":8,"rt":$n[1].Camera,"fg":"Camera"},"fn":"Camera"},{"a":2,"n":"DistanceMoved","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_DistanceMoved","t":8,"rt":$n[0].Single,"fg":"DistanceMoved","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"s":{"a":1,"n":"set_DistanceMoved","t":8,"p":[$n[0].Single],"rt":$n[0].Void,"fs":"DistanceMoved"},"fn":"DistanceMoved"},{"a":2,"n":"InputEnabled","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_InputEnabled","t":8,"rt":$n[0].Boolean,"fg":"InputEnabled","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"s":{"a":2,"n":"set_InputEnabled","t":8,"p":[$n[0].Boolean],"rt":$n[0].Void,"fs":"InputEnabled"},"fn":"InputEnabled"},{"a":2,"n":"IsOnPlanet","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsOnPlanet","t":8,"rt":$n[0].Boolean,"fg":"IsOnPlanet","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"IsOnPlanet"},{"a":2,"n":"JumpCount","t":16,"rt":$n[0].Int32,"g":{"a":2,"n":"get_JumpCount","t":8,"rt":$n[0].Int32,"fg":"JumpCount","box":function ($v) { return Bridge.box($v, System.Int32);}},"s":{"a":1,"n":"set_JumpCount","t":8,"p":[$n[0].Int32],"rt":$n[0].Void,"fs":"JumpCount"},"fn":"JumpCount"},{"a":2,"n":"MaxAcceleration","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_MaxAcceleration","t":8,"rt":$n[0].Single,"fg":"MaxAcceleration","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"MaxAcceleration"},{"a":2,"n":"PlanetCenter","t":16,"rt":$n[1].Vector3,"g":{"a":2,"n":"get_PlanetCenter","t":8,"rt":$n[1].Vector3,"fg":"PlanetCenter"},"fn":"PlanetCenter"},{"a":2,"n":"PlanetRadius","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_PlanetRadius","t":8,"rt":$n[0].Single,"fg":"PlanetRadius","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"PlanetRadius"},{"a":2,"n":"RotationRate","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_RotationRate","t":8,"rt":$n[0].Single,"fg":"RotationRate","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"s":{"a":2,"n":"set_RotationRate","t":8,"p":[$n[0].Single],"rt":$n[0].Void,"fs":"RotationRate"},"fn":"RotationRate"},{"a":2,"n":"Velocity","t":16,"rt":$n[1].Vector3,"g":{"a":2,"n":"get_Velocity","t":8,"rt":$n[1].Vector3,"fg":"Velocity"},"fn":"Velocity"},{"a":2,"n":"jumpImpulse","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_jumpImpulse","t":8,"rt":$n[0].Single,"fg":"jumpImpulse","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"s":{"a":2,"n":"set_jumpImpulse","t":8,"p":[$n[0].Single],"rt":$n[0].Void,"fs":"jumpImpulse"},"fn":"jumpImpulse"},{"a":2,"n":"maxWalkSpeed","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_maxWalkSpeed","t":8,"rt":$n[0].Single,"fg":"maxWalkSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"s":{"a":2,"n":"set_maxWalkSpeed","t":8,"p":[$n[0].Single],"rt":$n[0].Void,"fs":"maxWalkSpeed"},"fn":"maxWalkSpeed"},{"a":2,"n":"speed","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_speed","t":8,"rt":$n[0].Single,"fg":"speed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"speed"},{"a":1,"n":"GroundedParam","is":true,"t":4,"rt":$n[0].String,"sn":"GroundedParam"},{"a":1,"n":"MoveAnimSpeedParam","is":true,"t":4,"rt":$n[0].String,"sn":"MoveAnimSpeedParam"},{"a":1,"n":"SpeedParam","is":true,"t":4,"rt":$n[0].String,"sn":"SpeedParam"},{"a":1,"n":"VerticalParam","is":true,"t":4,"rt":$n[0].String,"sn":"VerticalParam"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"_airControl","t":4,"rt":$n[0].Single,"sn":"_airControl","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"_brakingDecelerationWalking","t":4,"rt":$n[0].Single,"sn":"_brakingDecelerationWalking","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"_camera","t":4,"rt":$n[1].Camera,"sn":"_camera"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"_gravity","t":4,"rt":$n[1].Vector3,"sn":"_gravity"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"_gravityScale","t":4,"rt":$n[0].Single,"sn":"_gravityScale","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"_jumpImpulse","t":4,"rt":$n[0].Single,"sn":"_jumpImpulse","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"_maxAcceleration","t":4,"rt":$n[0].Single,"sn":"_maxAcceleration","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"_maxWalkSpeed","t":4,"rt":$n[0].Single,"sn":"_maxWalkSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"_rotationRate","t":4,"rt":$n[0].Single,"sn":"_rotationRate","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"animator","t":4,"rt":$n[1].Animator,"sn":"animator"},{"a":1,"n":"approachPath","t":4,"rt":System.Array.type(UnityEngine.Vector3),"sn":"approachPath","ro":true},{"a":1,"n":"blockedInput","t":4,"rt":$n[1].Vector3,"sn":"blockedInput"},{"a":1,"n":"controller","t":4,"rt":$n[1].CharacterController,"sn":"controller"},{"a":1,"n":"grounded","t":4,"rt":$n[0].Boolean,"sn":"grounded","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"horizontalVelocity","t":4,"rt":$n[1].Vector3,"sn":"horizontalVelocity"},{"a":1,"n":"inputEnabled","t":4,"rt":$n[0].Boolean,"sn":"inputEnabled","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"isPlanet","t":4,"rt":$n[0].Boolean,"sn":"isPlanet","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"joystick","t":4,"rt":PlayableJoystick,"sn":"joystick"},{"a":1,"n":"jumpQueued","t":4,"rt":$n[0].Boolean,"sn":"jumpQueued","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.TooltipAttribute("Source game: GameAudio.PlayJump (jump-02, volume 0.8) from CharacterAudio.OnJumped."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"jumpSound","t":4,"rt":FMAudio,"sn":"jumpSound"},{"a":1,"n":"pathCount","t":4,"rt":$n[0].Int32,"sn":"pathCount","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"pathHead","t":4,"rt":$n[0].Int32,"sn":"pathHead","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"planetRadius","t":4,"rt":$n[0].Single,"sn":"planetRadius","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SpaceAttribute.$ctor1(15.0)],"a":2,"n":"planetTransform","t":4,"rt":$n[1].Transform,"sn":"planetTransform"},{"a":1,"n":"retreatLeft","t":4,"rt":$n[0].Single,"sn":"retreatLeft","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"runDirection","t":4,"rt":$n[1].Vector3,"sn":"runDirection"},{"at":[new UnityEngine.TooltipAttribute("Static scenery to check when the controller moves across a surface."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"sceneryLayers","t":4,"rt":$n[1].LayerMask,"sn":"sceneryLayers"},{"at":[new UnityEngine.TooltipAttribute("Highest step climbed when walking (Luna ignores CharacterController.stepOffset). Same as the controller's stepOffset."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"stepHeight","t":4,"rt":$n[0].Single,"sn":"stepHeight","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"verticalSpeed","t":4,"rt":$n[0].Single,"sn":"verticalSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"backing":true,"n":"<DistanceMoved>k__BackingField","t":4,"rt":$n[0].Single,"sn":"DistanceMoved","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"backing":true,"n":"<JumpCount>k__BackingField","t":4,"rt":$n[0].Int32,"sn":"JumpCount","box":function ($v) { return Bridge.box($v, System.Int32);}}]}; }, $n);
     /*FMCharacter end.*/
 
     /*HiddenMonster start.*/
@@ -6361,7 +6494,7 @@ if ( TRACE ) { TRACE( "PopupSuggestPanel#BoostRadar", this ); }
     /*MonsterSO end.*/
 
     /*MorphHuntStory start.*/
-    $m("MorphHuntStory", function () { return {"nested":[MorphHuntStory.Step],"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"AfterUnlock","t":8,"sn":"AfterUnlock","rt":$n[3].IEnumerator},{"a":1,"n":"ApplyMorphTypes","t":8,"sn":"ApplyMorphTypes","rt":$n[0].Void},{"a":1,"n":"Awake","t":8,"sn":"Awake","rt":$n[0].Void},{"a":1,"n":"GuideTo","t":8,"pi":[{"n":"morph","pt":HiddenMonster,"ps":0}],"sn":"GuideTo","rt":$n[0].Void,"p":[HiddenMonster]},{"a":2,"n":"HandleCollected","t":8,"pi":[{"n":"monster","pt":HiddenMonster,"ps":0}],"sn":"HandleCollected","rt":$n[0].Boolean,"p":[HiddenMonster],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"IsMorph","t":8,"pi":[{"n":"monster","pt":HiddenMonster,"ps":0}],"sn":"IsMorph","rt":$n[0].Boolean,"p":[HiddenMonster],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"NextMorph","t":8,"sn":"NextMorph","rt":HiddenMonster},{"a":1,"n":"OnDestroy","t":8,"sn":"OnDestroy","rt":$n[0].Void},{"a":1,"n":"SetMorph","t":8,"pi":[{"n":"index","pt":$n[0].Int32,"ps":0},{"n":"so","pt":MonsterSO,"ps":1}],"sn":"SetMorph","rt":$n[0].Void,"p":[$n[0].Int32,MonsterSO]},{"a":1,"n":"Start","t":8,"sn":"Start","rt":$n[0].Void},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"a":2,"n":"Instance","is":true,"t":16,"rt":MorphHuntStory,"g":{"a":2,"n":"get_Instance","t":8,"rt":MorphHuntStory,"fg":"Instance","is":true},"s":{"a":1,"n":"set_Instance","t":8,"p":[MorphHuntStory],"rt":$n[0].Void,"fs":"Instance","is":true},"fn":"Instance"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"cameraTurnDuration","t":4,"rt":$n[0].Single,"sn":"cameraTurnDuration","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"clock","t":4,"rt":$n[0].Single,"sn":"clock","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Celebration confetti played with the final panel (start switched off)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"confetti","t":4,"rt":System.Array.type(UnityEngine.ParticleSystem),"sn":"confetti"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"finalDuration","t":4,"rt":$n[0].Single,"sn":"finalDuration","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Icons in the final panel (same order as morphs): set to the chosen characters."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"finalIcons","t":4,"rt":System.Array.type(UnityEngine.UI.Image),"sn":"finalIcons"},{"at":[new UnityEngine.TooltipAttribute("Shown at the end: both morph icons + text (built in the scene)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"finalPanel","t":4,"rt":PlayableFrame,"sn":"finalPanel"},{"at":[new UnityEngine.HeaderAttribute("Feedback"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"hand","t":4,"rt":PointerHand,"sn":"hand"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"handHideDistance","t":4,"rt":$n[0].Single,"sn":"handHideDistance","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Where the hand's finger taps, from the morph's position (world axes)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"handOffset","t":4,"rt":$n[1].Vector3,"sn":"handOffset"},{"at":[new UnityEngine.HeaderAttribute("Timing"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"introDelay","t":4,"rt":$n[0].Single,"sn":"introDelay","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.HeaderAttribute("Texts"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"introText","t":4,"rt":$n[0].String,"sn":"introText"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"look","t":4,"rt":FM3rdInput,"sn":"look"},{"at":[new UnityEngine.HeaderAttribute("Morph choice (LunaController.TypeMorph1/2)"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"luna","t":4,"rt":LunaController,"sn":"luna"},{"at":[new UnityEngine.TooltipAttribute("Characters TypeMorph picks from (index = type value)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"morphOptions","t":4,"rt":System.Array.type(MonsterSO),"sn":"morphOptions"},{"at":[new UnityEngine.TooltipAttribute("Parent of each morph's model (same order as morphs)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"morphViews","t":4,"rt":System.Array.type(UnityEngine.Transform),"sn":"morphViews"},{"at":[new UnityEngine.TooltipAttribute("The two hidden morphs, in the order the guide shows them."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"morphs","t":4,"rt":System.Array.type(HiddenMonster),"sn":"morphs"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"oneMoreText","t":4,"rt":$n[0].String,"sn":"oneMoreText"},{"at":[new UnityEngine.HeaderAttribute("Scene"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"player","t":4,"rt":FMCharacter,"sn":"player"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"shine","t":4,"rt":ShineBurst,"sn":"shine"},{"at":[new UnityEngine.TooltipAttribute("Snow that starts falling once every morph is unlocked (starts switched off)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"snow","t":4,"rt":$n[1].ParticleSystem,"sn":"snow"},{"at":[new UnityEngine.HeaderAttribute("Start view"),new UnityEngine.TooltipAttribute("At the start the camera looks towards this point (e.g. the first morph on top of the pyramid)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"startLookAt","t":4,"rt":$n[1].Transform,"sn":"startLookAt"},{"at":[new UnityEngine.TooltipAttribute("Camera pitch at the start; negative looks up."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"startPitch","t":4,"rt":$n[0].Single,"sn":"startPitch","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"step","t":4,"rt":MorphHuntStory.Step,"sn":"step","box":function ($v) { return Bridge.box($v, MorphHuntStory.Step, System.Enum.toStringFn(MorphHuntStory.Step));}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"storyText","t":4,"rt":StoryTextView,"sn":"storyText"},{"a":1,"n":"target","t":4,"rt":$n[1].Transform,"sn":"target"},{"at":[new UnityEngine.TooltipAttribute("Text shown above the found popup when a morph is unlocked (its own canvas above the popup)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"unlockText","t":4,"rt":StoryTextView,"sn":"unlockText"},{"a":1,"n":"unlocked","t":4,"rt":$n[0].Int32,"sn":"unlocked","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.TooltipAttribute("{0} = morphs unlocked, {1} = total"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"unlockedFormat","t":4,"rt":$n[0].String,"sn":"unlockedFormat"},{"a":1,"backing":true,"n":"<Instance>k__BackingField","is":true,"t":4,"rt":MorphHuntStory,"sn":"Instance"}]}; }, $n);
+    $m("MorphHuntStory", function () { return {"nested":[MorphHuntStory.Step],"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"AfterUnlock","t":8,"sn":"AfterUnlock","rt":$n[3].IEnumerator},{"a":1,"n":"Awake","t":8,"sn":"Awake","rt":$n[0].Void},{"a":1,"n":"GuideTo","t":8,"pi":[{"n":"morph","pt":HiddenMonster,"ps":0}],"sn":"GuideTo","rt":$n[0].Void,"p":[HiddenMonster]},{"a":2,"n":"HandleCollected","t":8,"pi":[{"n":"monster","pt":HiddenMonster,"ps":0}],"sn":"HandleCollected","rt":$n[0].Boolean,"p":[HiddenMonster],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"IsMorph","t":8,"pi":[{"n":"monster","pt":HiddenMonster,"ps":0}],"sn":"IsMorph","rt":$n[0].Boolean,"p":[HiddenMonster],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"NextMorph","t":8,"sn":"NextMorph","rt":HiddenMonster},{"a":1,"n":"OnDestroy","t":8,"sn":"OnDestroy","rt":$n[0].Void},{"a":1,"n":"Start","t":8,"sn":"Start","rt":$n[0].Void},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"a":2,"n":"Instance","is":true,"t":16,"rt":MorphHuntStory,"g":{"a":2,"n":"get_Instance","t":8,"rt":MorphHuntStory,"fg":"Instance","is":true},"s":{"a":1,"n":"set_Instance","t":8,"p":[MorphHuntStory],"rt":$n[0].Void,"fs":"Instance","is":true},"fn":"Instance"},{"a":1,"n":"clock","t":4,"rt":$n[0].Single,"sn":"clock","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Celebration confetti played with the final panel (start switched off)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"confetti","t":4,"rt":System.Array.type(UnityEngine.ParticleSystem),"sn":"confetti"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"finalDuration","t":4,"rt":$n[0].Single,"sn":"finalDuration","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("One icon per collection goal, filled in pickup order."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"finalIcons","t":4,"rt":System.Array.type(UnityEngine.UI.Image),"sn":"finalIcons"},{"at":[new UnityEngine.TooltipAttribute("Shown at the end: collected morph icons + text (built in the scene)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"finalPanel","t":4,"rt":PlayableFrame,"sn":"finalPanel"},{"at":[new UnityEngine.HeaderAttribute("Feedback"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"hand","t":4,"rt":PointerHand,"sn":"hand"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"handHideDistance","t":4,"rt":$n[0].Single,"sn":"handHideDistance","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Where the hand's finger taps, from the morph's position (world axes)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"handOffset","t":4,"rt":$n[1].Vector3,"sn":"handOffset"},{"at":[new UnityEngine.HeaderAttribute("Timing"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"introDelay","t":4,"rt":$n[0].Single,"sn":"introDelay","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.HeaderAttribute("Texts"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"introText","t":4,"rt":$n[0].String,"sn":"introText"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"look","t":4,"rt":FM3rdInput,"sn":"look"},{"at":[new UnityEngine.TooltipAttribute("Carnival pickups. The first entry is the opening guide target."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"morphs","t":4,"rt":System.Array.type(HiddenMonster),"sn":"morphs"},{"at":[new UnityEngine.HeaderAttribute("Scene"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"player","t":4,"rt":FMCharacter,"sn":"player"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"shine","t":4,"rt":ShineBurst,"sn":"shine"},{"at":[new UnityEngine.TooltipAttribute("Snow that starts falling once every morph is unlocked (starts switched off)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"snow","t":4,"rt":$n[1].ParticleSystem,"sn":"snow"},{"at":[new UnityEngine.HeaderAttribute("Start view"),new UnityEngine.TooltipAttribute("At the start the camera looks towards this point (e.g. the first morph on top of the pyramid)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"startLookAt","t":4,"rt":$n[1].Transform,"sn":"startLookAt"},{"at":[new UnityEngine.TooltipAttribute("Camera pitch at the start; negative looks up."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"startPitch","t":4,"rt":$n[0].Single,"sn":"startPitch","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"step","t":4,"rt":MorphHuntStory.Step,"sn":"step","box":function ($v) { return Bridge.box($v, MorphHuntStory.Step, System.Enum.toStringFn(MorphHuntStory.Step));}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"storyText","t":4,"rt":StoryTextView,"sn":"storyText"},{"a":1,"n":"target","t":4,"rt":$n[1].Transform,"sn":"target"},{"at":[new UnityEngine.TooltipAttribute("Text shown above the found popup when a morph is unlocked (its own canvas above the popup)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"unlockText","t":4,"rt":StoryTextView,"sn":"unlockText"},{"a":1,"n":"unlocked","t":4,"rt":$n[0].Int32,"sn":"unlocked","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.TooltipAttribute("{0} = morphs unlocked, {1} = total"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"unlockedFormat","t":4,"rt":$n[0].String,"sn":"unlockedFormat"},{"a":1,"backing":true,"n":"<Instance>k__BackingField","is":true,"t":4,"rt":MorphHuntStory,"sn":"Instance"}]}; }, $n);
     /*MorphHuntStory end.*/
 
     /*MorphHuntStory+Step start.*/
@@ -6419,7 +6552,7 @@ if ( TRACE ) { TRACE( "PopupSuggestPanel#BoostRadar", this ); }
     /*TurtorialArrow end.*/
 
     /*LunaController start.*/
-    $m("LunaController", function () { return {"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"Awake","t":8,"sn":"Awake","rt":$n[0].Void},{"a":2,"n":"ClickCTA","t":8,"sn":"ClickCTA","rt":$n[0].Void},{"a":1,"n":"EndAfterTime","t":8,"sn":"EndAfterTime","rt":$n[3].IEnumerator},{"a":2,"n":"MonsterFound","t":8,"pi":[{"n":"count","pt":$n[0].Int32,"ps":0}],"sn":"MonsterFound","rt":$n[0].Void,"p":[$n[0].Int32]},{"a":1,"n":"OnDestroy","t":8,"sn":"OnDestroy","rt":$n[0].Void},{"a":1,"n":"PatchMeshColliderUV","is":true,"t":8,"sn":"PatchMeshColliderUV","rt":$n[0].Void},{"a":2,"n":"Rewarded","is":true,"t":8,"pi":[{"n":"onReward","pt":Function,"ps":0}],"sn":"Rewarded","rt":$n[0].Void,"p":[Function]},{"a":2,"n":"ShowClickLimitCard","t":8,"sn":"ShowClickLimitCard","rt":$n[0].Void},{"a":2,"n":"ShowEndCard","t":8,"sn":"ShowEndCard","rt":$n[0].Void},{"a":1,"n":"Start","t":8,"sn":"Start","rt":$n[0].Void},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"a":2,"n":"Clicks","t":16,"rt":$n[0].Int32,"g":{"a":2,"n":"get_Clicks","t":8,"rt":$n[0].Int32,"fg":"Clicks","box":function ($v) { return Bridge.box($v, System.Int32);}},"fn":"Clicks"},{"a":2,"n":"Ended","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_Ended","t":8,"rt":$n[0].Boolean,"fg":"Ended","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"Ended"},{"a":2,"n":"Instance","is":true,"t":16,"rt":LunaController,"g":{"a":2,"n":"get_Instance","t":8,"rt":LunaController,"fg":"Instance","is":true},"s":{"a":1,"n":"set_Instance","t":8,"p":[LunaController],"rt":$n[0].Void,"fs":"Instance","is":true},"fn":"Instance"},{"at":[new UnityEngine.LunaPlaygroundAssetAttribute("BGM", 0, null)],"a":2,"n":"BGM","t":4,"rt":$n[1].AudioClip,"sn":"BGM"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"CTA","t":4,"rt":$n[2].List$1(UnityEngine.UI.Button),"sn":"CTA"},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Limit Click?", -1, null, false, null)],"a":2,"n":"LimitClick","t":4,"rt":$n[0].Boolean,"sn":"LimitClick","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Limit Time Play?", -1, null, false, null)],"a":2,"n":"LimitTimePlay","t":4,"rt":$n[0].Boolean,"sn":"LimitTimePlay","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Max Click", -1, null, false, null)],"a":2,"n":"MaxClick","t":4,"rt":$n[0].Int32,"sn":"MaxClick","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Time Play", -1, null, false, null)],"a":2,"n":"TimePlay","t":4,"rt":$n[0].Single,"sn":"TimePlay","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Type Morph 1: 0 -> 8", -1, null, false, null)],"a":2,"n":"TypeMorph1","t":4,"rt":$n[0].Int32,"sn":"TypeMorph1","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Type Morph 2: 0 -> 8", -1, null, false, null)],"a":2,"n":"TypeMorph2","t":4,"rt":$n[0].Int32,"sn":"TypeMorph2","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.TooltipAttribute("Shown alone when MaxClick is reached: a transparent full-screen button that opens the store."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"clickLimitCard","t":4,"rt":$n[1].GameObject,"sn":"clickLimitCard"},{"a":1,"n":"clicks","t":4,"rt":$n[0].Int32,"sn":"clicks","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"endCard","t":4,"rt":$n[1].GameObject,"sn":"endCard"},{"a":1,"n":"ended","t":4,"rt":$n[0].Boolean,"sn":"ended","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"musicSource","t":4,"rt":$n[1].AudioSource,"sn":"musicSource"},{"at":[new UnityEngine.SerializeFieldAttribute(),new UnityEngine.RangeAttribute(0.0, 1.0)],"a":1,"n":"musicVolume","t":4,"rt":$n[0].Single,"sn":"musicVolume","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"backing":true,"n":"<Instance>k__BackingField","is":true,"t":4,"rt":LunaController,"sn":"Instance"}]}; }, $n);
+    $m("LunaController", function () { return {"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"Awake","t":8,"sn":"Awake","rt":$n[0].Void},{"a":2,"n":"ClickCTA","t":8,"sn":"ClickCTA","rt":$n[0].Void},{"a":1,"n":"EndAfterTime","t":8,"sn":"EndAfterTime","rt":$n[3].IEnumerator},{"a":2,"n":"MonsterFound","t":8,"pi":[{"n":"count","pt":$n[0].Int32,"ps":0}],"sn":"MonsterFound","rt":$n[0].Void,"p":[$n[0].Int32]},{"a":1,"n":"OnDestroy","t":8,"sn":"OnDestroy","rt":$n[0].Void},{"a":1,"n":"PatchMeshColliderUV","is":true,"t":8,"sn":"PatchMeshColliderUV","rt":$n[0].Void},{"a":2,"n":"Rewarded","is":true,"t":8,"pi":[{"n":"onReward","pt":Function,"ps":0}],"sn":"Rewarded","rt":$n[0].Void,"p":[Function]},{"a":2,"n":"ShowClickLimitCard","t":8,"sn":"ShowClickLimitCard","rt":$n[0].Void},{"a":2,"n":"ShowEndCard","t":8,"sn":"ShowEndCard","rt":$n[0].Void},{"a":1,"n":"Start","t":8,"sn":"Start","rt":$n[0].Void},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"a":2,"n":"Clicks","t":16,"rt":$n[0].Int32,"g":{"a":2,"n":"get_Clicks","t":8,"rt":$n[0].Int32,"fg":"Clicks","box":function ($v) { return Bridge.box($v, System.Int32);}},"fn":"Clicks"},{"a":2,"n":"Ended","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_Ended","t":8,"rt":$n[0].Boolean,"fg":"Ended","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"Ended"},{"a":2,"n":"Instance","is":true,"t":16,"rt":LunaController,"g":{"a":2,"n":"get_Instance","t":8,"rt":LunaController,"fg":"Instance","is":true},"s":{"a":1,"n":"set_Instance","t":8,"p":[LunaController],"rt":$n[0].Void,"fs":"Instance","is":true},"fn":"Instance"},{"at":[new UnityEngine.LunaPlaygroundAssetAttribute("BGM", 0, null)],"a":2,"n":"BGM","t":4,"rt":$n[1].AudioClip,"sn":"BGM"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"CTA","t":4,"rt":$n[2].List$1(UnityEngine.UI.Button),"sn":"CTA"},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Limit Click?", -1, null, false, null)],"a":2,"n":"LimitClick","t":4,"rt":$n[0].Boolean,"sn":"LimitClick","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Limit Time Play?", -1, null, false, null)],"a":2,"n":"LimitTimePlay","t":4,"rt":$n[0].Boolean,"sn":"LimitTimePlay","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Max Click", -1, null, false, null)],"a":2,"n":"MaxClick","t":4,"rt":$n[0].Int32,"sn":"MaxClick","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Time Play", -1, null, false, null)],"a":2,"n":"TimePlay","t":4,"rt":$n[0].Single,"sn":"TimePlay","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Shown alone when MaxClick is reached: a transparent full-screen button that opens the store."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"clickLimitCard","t":4,"rt":$n[1].GameObject,"sn":"clickLimitCard"},{"a":1,"n":"clicks","t":4,"rt":$n[0].Int32,"sn":"clicks","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"endCard","t":4,"rt":$n[1].GameObject,"sn":"endCard"},{"a":1,"n":"ended","t":4,"rt":$n[0].Boolean,"sn":"ended","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"musicSource","t":4,"rt":$n[1].AudioSource,"sn":"musicSource"},{"at":[new UnityEngine.SerializeFieldAttribute(),new UnityEngine.RangeAttribute(0.0, 1.0)],"a":1,"n":"musicVolume","t":4,"rt":$n[0].Single,"sn":"musicVolume","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"backing":true,"n":"<Instance>k__BackingField","is":true,"t":4,"rt":LunaController,"sn":"Instance"}]}; }, $n);
     /*LunaController end.*/
 
     /*BoostButton start.*/

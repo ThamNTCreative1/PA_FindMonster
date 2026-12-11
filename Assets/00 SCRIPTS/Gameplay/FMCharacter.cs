@@ -24,6 +24,8 @@ public class FMCharacter : MonoBehaviour
     [SerializeField] private FMAudio jumpSound;
     [Tooltip("Highest step climbed when walking (Luna ignores CharacterController.stepOffset). Same as the controller's stepOffset.")]
     [SerializeField] private float stepHeight = 0.8f;
+    [Tooltip("Static scenery to check when the controller moves across a surface.")]
+    [SerializeField] private LayerMask sceneryLayers;
 
     // Animator parameters of FMPlayer.controller (states and transitions live in the controller; set by name)
     private const string SpeedParam = "Speed";
@@ -40,6 +42,11 @@ public class FMCharacter : MonoBehaviour
     private bool inputEnabled = true;
     private bool isPlanet;
     private float planetRadius;
+    private readonly Vector3[] approachPath = new Vector3[32];
+    private int pathHead;
+    private int pathCount;
+    private Vector3 blockedInput;
+    private float retreatLeft;
 
     public float maxWalkSpeed { get { return _maxWalkSpeed; } set { _maxWalkSpeed = value; } }
     public float jumpImpulse { get { return _jumpImpulse; } set { _jumpImpulse = value; } }
@@ -76,6 +83,9 @@ public class FMCharacter : MonoBehaviour
     // Source TeleportPortal: switches planet gravity on (walk around planetTransform) or back to normal gravity.
     public void EnablePlanet(Transform newPlanetTransform, bool enable)
     {
+        pathCount = 0;
+        blockedInput = Vector3.zero;
+        retreatLeft = 0;
         planetTransform = newPlanetTransform;
         isPlanet = enable && newPlanetTransform != null;
         if (isPlanet)
@@ -103,6 +113,9 @@ public class FMCharacter : MonoBehaviour
 
     public void SetPosition(Vector3 position)
     {
+        pathCount = 0;
+        blockedInput = Vector3.zero;
+        retreatLeft = 0;
         controller.enabled = false;
         transform.position = position;
         controller.enabled = !isPlanet;
@@ -195,8 +208,9 @@ public class FMCharacter : MonoBehaviour
             bool wasGrounded = grounded;
             Vector3 start = transform.position;
             Vector3 step = horizontalVelocity * dt;
+            if (sceneryLayers.value != 0) step = ClipWallMovement(step);
             float expected = verticalSpeed * dt;
-            controller.Move(step + Vector3.up * expected);
+            MoveAgainstScenery(step + Vector3.up * expected);
             float moved = transform.position.y - start.y;
             grounded = controller.isGrounded || (verticalSpeed <= 0 && moved > expected * 0.5f);
             if (verticalSpeed > 0 && moved < expected * 0.5f) verticalSpeed = 0;
@@ -205,6 +219,8 @@ public class FMCharacter : MonoBehaviour
                 if (StepUp(step)) grounded = true;
             // Luna's controller can slip into big boxes (hay bales): push it back out
             SolidBox.PushOut(controller);
+            if (sceneryLayers.value != 0)
+                TrackApproach(start, moveDirection, step.magnitude);
         }
 
         // Stand along up and face the run direction (turns together with the velocity)
@@ -223,20 +239,162 @@ public class FMCharacter : MonoBehaviour
 
     private static Vector3 Flat(Vector3 v) { v.y = 0; return v; }
 
+    // A concave mesh can hold the capsule even when the joystick turns back.
+    // In that case retrace the last walking steps, at the normal movement speed.
+    private void TrackApproach(Vector3 start, Vector3 input, float step)
+    {
+        if (verticalSpeed > 0)
+        {
+            pathCount = 0;
+            retreatLeft = 0;
+            blockedInput = Vector3.zero;
+            return;
+        }
+        if (step < 0.001f) return;
+        Vector3 current = transform.position;
+        bool moving = Flat(current - start).magnitude > step * 0.15f;
+        bool reversing = Vector3.Dot(blockedInput, input.normalized) < -0.45f;
+        // The joystick can already be reversed on the first blocked frame.
+        if (!moving && !reversing && pathCount > 2)
+        {
+            int previous = (pathHead + approachPath.Length - Mathf.Min(4, pathCount - 1)) % approachPath.Length;
+            Vector3 wayBack = Flat(approachPath[previous] - start).normalized;
+            if (Vector3.Dot(wayBack, input.normalized) > 0.55f)
+            {
+                blockedInput = -input.normalized;
+                reversing = true;
+            }
+        }
+        if (!reversing || pathCount == 0)
+            retreatLeft = 0;
+        else if (retreatLeft <= 0)
+            retreatLeft = controller.radius * 2.5f;
+        if (retreatLeft <= 0)
+        {
+            if (!moving)
+            {
+                blockedInput = input.normalized;
+                return;
+            }
+            blockedInput = Vector3.zero;
+            if (pathCount == 0 || (start - approachPath[pathHead]).sqrMagnitude >= 0.0225f)
+            {
+                pathHead = (pathHead + 1) % approachPath.Length;
+                approachPath[pathHead] = start;
+                pathCount = Mathf.Min(pathCount + 1, approachPath.Length);
+            }
+            return;
+        }
+        current = start;
+        while (pathCount > 0)
+        {
+            Vector3 target = approachPath[pathHead];
+            Vector3 back = target - current;
+            if (back.magnitude > step + controller.radius + stepHeight)
+            {
+                pathCount = 0;
+                return;
+            }
+            if (Flat(back).sqrMagnitude > 0.0025f)
+            {
+                controller.enabled = false;
+                transform.position = Vector3.MoveTowards(current, target, step);
+                controller.enabled = true;
+                retreatLeft -= Vector3.Distance(current, transform.position);
+                if (retreatLeft <= 0) blockedInput = Vector3.zero;
+                if ((transform.position - target).sqrMagnitude > 0.0001f) return;
+                pathHead = (pathHead + approachPath.Length - 1) % approachPath.Length;
+                pathCount--;
+                return;
+            }
+            pathHead = (pathHead + approachPath.Length - 1) % approachPath.Length;
+            pathCount--;
+        }
+    }
+
+    // Luna can slide a capsule through a mesh even when its raycasts still hit the mesh.
+    // Check the actual displacement after collision response, including any upward step.
+    private void MoveAgainstScenery(Vector3 motion)
+    {
+        Vector3 before = transform.position;
+        controller.Move(motion);
+        if (sceneryLayers.value == 0) return;
+
+        Vector3 moved = transform.position - before;
+        float distance = moved.magnitude;
+        if (distance < 0.001f) return;
+
+        Vector3 direction = moved / distance;
+        Vector3 center = before + transform.rotation * controller.center;
+        float halfSegment = Mathf.Max(0f, controller.height * 0.5f - controller.radius);
+        float allowed = distance;
+        for (int i = -1; i <= 1; i++)
+        {
+            Vector3 origin = center + Vector3.up * (i * halfSegment);
+            RaycastHit hit;
+            if (Physics.Raycast(origin, direction, out hit, allowed + 0.025f, sceneryLayers.value, QueryTriggerInteraction.Ignore))
+                allowed = Mathf.Clamp(hit.distance - 0.04f, 0f, allowed);
+        }
+        if (allowed >= distance) return;
+
+        controller.enabled = false;
+        transform.position = before + direction * allowed;
+        controller.enabled = true;
+    }
+
+    // Luna can move the capsule through a mesh even when its raycasts see the wall.
+    private Vector3 ClipWallMovement(Vector3 step)
+    {
+        Vector3 feet = transform.position + controller.center - Vector3.up * (controller.height * 0.5f);
+        Vector3 moved = Vector3.zero;
+        float clearance = controller.radius + 0.02f;
+        for (int pass = 0; pass < 2 && step.sqrMagnitude > 0.00000001f; pass++)
+        {
+            float length = step.magnitude;
+            Vector3 direction = step / length;
+            float free = length;
+            Vector3 wall = Vector3.zero;
+            for (int level = 0; level < 3; level++)
+            {
+                // Leave low steps to StepUp and walkable slopes to the controller.
+                float height = level == 0 ? stepHeight + 0.1f :
+                    (level == 1 ? controller.height * 0.5f : controller.height - 0.3f);
+                Vector3 origin = feet + moved + Vector3.up * height;
+                RaycastHit[] hits = Physics.RaycastAll(origin, direction, length + clearance, sceneryLayers.value);
+                foreach (RaycastHit hit in hits)
+                {
+                    if (!hit.collider || hit.collider.isTrigger || hit.collider.transform.IsChildOf(transform)) continue;
+                    if (Mathf.Abs(hit.normal.y) > 0.7f) continue;
+                    Vector3 normal = Flat(hit.normal).normalized;
+                    if (Vector3.Dot(direction, normal) >= -0.001f) continue;
+                    float distance = Mathf.Max(0, hit.distance - clearance);
+                    if (distance >= free) continue;
+                    free = distance;
+                    wall = normal;
+                }
+            }
+            moved += direction * free;
+            if (free >= length) break;
+            Vector3 remaining = direction * (length - free);
+            step = remaining - wall * Vector3.Dot(remaining, wall);
+        }
+        return moved;
+    }
+
     // Up by at most stepOffset, across, back down onto the step. Kept only if it got further than the blocked move
     // and ended on something (not hanging in the air); otherwise the character goes back where it was.
     private bool StepUp(Vector3 step)
     {
         Vector3 before = transform.position;
-        controller.Move(Vector3.up * stepHeight);
+        MoveAgainstScenery(Vector3.up * stepHeight);
         float rose = transform.position.y - before.y;
         if (rose > 0.01f)
         {
             Vector3 mid = transform.position;
-            controller.Move(step);
+            MoveAgainstScenery(step);
             float across = Flat(transform.position - mid).magnitude;
             Vector3 top = transform.position;
-            controller.Move(Vector3.down * (rose + 0.05f));
+            MoveAgainstScenery(Vector3.down * (rose + 0.05f));
             bool landed = transform.position.y > top.y - rose - 0.04f; // stopped by the step, not fallen back
             if (across > step.magnitude * 0.5f && landed) return true;
         }
