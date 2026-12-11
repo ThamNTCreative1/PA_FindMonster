@@ -59,6 +59,13 @@ public class GameController : MonoBehaviour
     [Tooltip("Total shown after the slash. 0 uses the level target.")] [SerializeField]
     private int progressTotal = 0;
 
+    [Tooltip("Optional bar fill: its anchorMax.x follows shown progress / total.")] [SerializeField]
+    private RectTransform progressFill;
+
+    [Header("Collection (optional)")]
+    [Tooltip("If set, the collection screen plays after the last morph, then the end card shows.")] [SerializeField]
+    private CollectionScreen collectionScreen;
+
     [Header("Unlock End Card (optional)")] [SerializeField]
     private GameObject unlockPanel;
 
@@ -377,8 +384,16 @@ public class GameController : MonoBehaviour
 
     private void UpdateProgress()
     {
+        int shown = progressOffset + currentProgress;
+        int total = progressTotal > 0 ? progressTotal : target;
         if (progressText != null)
-            progressText.text = $"{progressOffset + currentProgress}/{(progressTotal > 0 ? progressTotal : target)}";
+            progressText.text = $"{shown}/{total}";
+        if (progressFill != null && total > 0)
+        {
+            float fill = Mathf.Clamp01((float)shown / total);
+            progressFill.DOKill();
+            progressFill.DOAnchorMax(new Vector2(fill, progressFill.anchorMax.y), 0.35f).SetEase(Ease.OutCubic);
+        }
     }
 
     private IEnumerator ShowComplete()
@@ -396,6 +411,17 @@ public class GameController : MonoBehaviour
             yield break;
         }
 
+        if (collectionScreen != null)
+        {
+            collectionScreen.Play(ShowEndCard);
+            yield break;
+        }
+
+        ShowEndCard();
+    }
+
+    private void ShowEndCard()
+    {
         if (LunaController.Instance != null) LunaController.Instance.EndCard();
         else if (_cta != null) _cta.SetActive(true);
     }

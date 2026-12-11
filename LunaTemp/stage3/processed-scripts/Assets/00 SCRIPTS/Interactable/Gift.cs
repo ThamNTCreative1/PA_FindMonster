@@ -11,11 +11,28 @@ public class Gift : MonoBehaviour
 
     public bool collectDone;
 
+    [Header("Unlock style (keep the brainrot and show a check mark)")]
+    [Tooltip("On: after pickup the model stays, does a happy jump + spin and a check mark pops above it. Off: the model is hidden (old behaviour).")]
+    [SerializeField] private bool keepModelOnCollect;
+    [SerializeField] private Transform checkmark;
+    [SerializeField] private float idleBobHeight = 0.25f;
+
+    private Vector3 modelBasePosition;
+
     public Transform Arrow => arrow;
 
     private void Start()
     {
         arrow.DOLocalMoveY(4f, 0.5f).SetEase(Ease.Linear).SetLoops(-1, LoopType.Yoyo);
+        if (keepModelOnCollect)
+        {
+            if (checkmark != null) checkmark.gameObject.SetActive(false);
+            Transform model = transform.GetChild(0);
+            modelBasePosition = model.localPosition;
+            if (idleBobHeight > 0f)
+                model.DOLocalMoveY(modelBasePosition.y + idleBobHeight, 0.6f)
+                    .SetEase(Ease.InOutSine).SetLoops(-1, LoopType.Yoyo).SetId(this);
+        }
     }
 
     public void ShowHints()
@@ -41,7 +58,27 @@ public class Gift : MonoBehaviour
 
     public void RemoveGift()
     {
-        transform.GetChild(0).gameObject.SetActive(false);
         arrow.gameObject.SetActive(false);
+        if (!keepModelOnCollect)
+        {
+            transform.GetChild(0).gameObject.SetActive(false);
+            return;
+        }
+
+        // Unlocked: happy jump + spin, then a check mark pops above the brainrot.
+        DOTween.Kill(this);
+        Transform model = transform.GetChild(0);
+        model.localPosition = modelBasePosition;
+        model.DOLocalJump(modelBasePosition, 1.2f, 1, 0.5f);
+        model.DOLocalRotate(new Vector3(0f, 360f, 0f), 0.5f, RotateMode.LocalAxisAdd).SetEase(Ease.OutQuad);
+        if (checkmark != null)
+        {
+            Vector3 scale = checkmark.localScale;
+            checkmark.localScale = Vector3.zero;
+            checkmark.gameObject.SetActive(true);
+            checkmark.DOScale(scale, 0.35f).SetEase(Ease.OutBack).SetDelay(0.25f);
+            checkmark.DOLocalRotate(new Vector3(0f, 360f, 0f), 2f, RotateMode.LocalAxisAdd)
+                .SetEase(Ease.Linear).SetLoops(-1).SetDelay(0.6f);
+        }
     }
 }

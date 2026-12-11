@@ -13,16 +13,27 @@ public class LunaController : MonoBehaviour
 
     [LunaPlaygroundField("Time Play")] public float TimePlay;
 
-    [LunaPlaygroundField("Monster (0-7)")] [Range(0, MonsterSelector.MaxIndex)]
+    [LunaPlaygroundField("Monster (0-16)")] [Range(0, MonsterSelector.MaxIndex)]
     public int MonsterIndex;
 
     [SerializeField] private MonsterSelector monsterSelector;
 
-    [LunaPlaygroundField("Monster 2 (0-7)")] [Range(0, MonsterSelector.MaxIndex)]
+    [LunaPlaygroundField("Monster 2 (0-16)")] [Range(0, MonsterSelector.MaxIndex)]
     public int MonsterIndex2;
 
     [Tooltip("Optional: selector of the second morph (scenes with two morphs).")]
     [SerializeField] private MonsterSelector monsterSelector2;
+
+    [LunaPlaygroundField("Monster 3 (0-16)")] [Range(0, MonsterSelector.MaxIndex)]
+    public int MonsterIndex3;
+
+    [Tooltip("Optional: selector of the third morph (scenes with three morphs).")]
+    [SerializeField] private MonsterSelector monsterSelector3;
+
+    [LunaPlaygroundField("Clicks To Store (0 = off)")]
+    public int ClicksToStore;
+
+    private int clickCount;
     [SerializeField] private List<Image> images;
     [SerializeField] private Button CTA;
 
@@ -47,6 +58,16 @@ public class LunaController : MonoBehaviour
     {
         if (monsterSelector != null) monsterSelector.MonsterIndex = MonsterIndex;
         if (monsterSelector2 != null) monsterSelector2.MonsterIndex = MonsterIndex2;
+        if (monsterSelector3 != null) monsterSelector3.MonsterIndex = MonsterIndex3;
+    }
+
+    // Counts real player taps; after ClicksToStore taps the store opens (0 = off).
+    private void Update()
+    {
+        if (ClicksToStore <= 0 || clickCount >= ClicksToStore) return;
+        if (!Input.GetMouseButtonDown(0)) return;
+        clickCount++;
+        if (clickCount >= ClicksToStore) ClickCTA();
     }
 
 #if UNITY_EDITOR
@@ -59,6 +80,7 @@ public class LunaController : MonoBehaviour
             ApplyMonster();
             if (monsterSelector != null) UnityEditor.EditorUtility.SetDirty(monsterSelector);
             if (monsterSelector2 != null) UnityEditor.EditorUtility.SetDirty(monsterSelector2);
+            if (monsterSelector3 != null) UnityEditor.EditorUtility.SetDirty(monsterSelector3);
         };
     }
 #endif

@@ -1,0 +1,16 @@
+# Material library for Orcalero Orcala (OrcaleroOrcala)
+
+newmtl mat_0_TralaleloTralala0011Mtl
+Ka 0.200000 0.200000 0.200000
+Kd 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+d 1.000000
+illum 1
+map_Kd tex_3d_orcalero.png
+
+newmtl mat_1_Cube0101Mtl.003
+Ka 0.200000 0.200000 0.200000
+Kd 0.004560 0.003303 0.013473
+Ks 0.000000 0.000000 0.000000
+d 1.000000
+illum 1

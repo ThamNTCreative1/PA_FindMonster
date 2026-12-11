@@ -14,6 +14,8 @@ public class CharacterMotor : MonoBehaviour
     [Header("Gravity")]
     [SerializeField] private GroundChecker groundChecker;
     [SerializeField] private float gravity = -20f;
+    [SerializeField, Min(1f)] private float fallGravityMultiplier = 1f;
+    [SerializeField, Min(1f)] private float maxFallSpeed = 60f;
 
     [Header("Stairs")]
     [SerializeField] private bool enableStepClimb = true;
@@ -32,7 +34,24 @@ public class CharacterMotor : MonoBehaviour
 
     public bool IsGrounded => climbing || groundChecker.IsGrounded || IsOnStepSurface();
 
-    [Header("Ladder")]
+    [Header("Map Bounds")]
+    [Tooltip("Stop the character at edges where there is no ground below (keeps it on the map).")]
+    [SerializeField] private bool preventFallOff = true;
+    [SerializeField, Min(0f)] private float edgeProbeDistance = 0.6f;
+    [Tooltip("Drops deeper than this (or with no ground at all) count as off the map.")]
+    [SerializeField, Min(1f)] private float maxDropDistance = 20f;
+    [Tooltip("Drops shallower than this are always fine (stairs, curbs, slopes).")]
+    [SerializeField, Min(0f)] private float freeDropHeight = 1.5f;
+    [Tooltip("Landing surface flatter than this (normal.y) is walkable; steeper ground after a drop is the island skirt.")]
+    [SerializeField, Range(0f, 1f)] private float minLandingNormalY = 0.9f;
+    [Tooltip("Safety net: falling this far below the last safe spot teleports back to it.")]
+    [SerializeField, Min(1f)] private float voidRespawnDepth = 30f;
+
+    private Vector3 lastSafePosition;
+    private bool hasSafePosition;
+
+    
+[Header("Ladder")]
     [SerializeField] private float climbSpeed = 7f;
     [SerializeField] private float ladderSnapStrength = 10f;
 
@@ -134,7 +153,9 @@ public class CharacterMotor : MonoBehaviour
         ApplyGravity();
         ApplyJump();
         Move();
-        TrackFall(groundChecker.IsGrounded || IsOnStepSurface());
+        bool supportedNow = groundChecker.IsGrounded || IsOnStepSurface();
+        TrackFall(supportedNow);
+        TrackSafePosition(supportedNow);
     }
 
     private bool wasSupported = true;
@@ -232,7 +253,9 @@ public class CharacterMotor : MonoBehaviour
             verticalVelocity = -2f;
         }
 
-        verticalVelocity += gravity * Time.fixedDeltaTime;
+        float g = verticalVelocity < 0f ? gravity * fallGravityMultiplier : gravity;
+        verticalVelocity += g * Time.fixedDeltaTime;
+        if (verticalVelocity < -maxFallSpeed) verticalVelocity = -maxFallSpeed;
     }
     private void Move()
     {
@@ -248,16 +271,82 @@ public class CharacterMotor : MonoBehaviour
                 stepUpAcceleration * Time.fixedDeltaTime);
         }
 
+        if (preventFallOff && !autoRun)
+            motion = GuardEdge(motion);
+
         motion.y = verticalVelocity;
 
         controller.linearVelocity = motion;
     }
+
+    // Cancel the horizontal part of the motion that would carry the character over the void,
+    // keeping the part that slides along the edge.
+    // Cancel the horizontal part of the motion that would carry the character over the map edge,
+    // keeping the part that slides along the edge.
+    private Vector3 GuardEdge(Vector3 motion)
+    {
+        Vector3 horizontal = new Vector3(motion.x, 0f, motion.z);
+        if (horizontal.sqrMagnitude < 0.0001f || capsuleCollider == null)
+            return motion;
+
+        Vector3 position = controller.position;
+        float footY = position.y;
+        // Already off the map (e.g. spawned badly): never trap the character there.
+        if (!IsSafeGround(position, footY))
+            return motion;
+
+        float look = GetCapsuleRadius() + edgeProbeDistance;
+        if (IsSafeGround(position + horizontal.normalized * look, footY))
+            return motion;
+
+        bool keepX = Mathf.Abs(motion.x) > 0.01f &&
+                     IsSafeGround(position + new Vector3(Mathf.Sign(motion.x) * look, 0f, 0f), footY);
+        bool keepZ = Mathf.Abs(motion.z) > 0.01f &&
+                     IsSafeGround(position + new Vector3(0f, 0f, Mathf.Sign(motion.z) * look), footY);
+
+        if (!keepX) motion.x = 0f;
+        if (!keepZ) motion.z = 0f;
+        return motion;
+    }
+
+    private bool IsSafeGround([Bridge.Ref] Vector3 point, float footY)
+    {
+        int mask = groundChecker.GroundLayer.value | stepLayers.value;
+        Vector3 origin = new Vector3(point.x, footY + 2f, point.z);
+        if (!Physics.Raycast(origin, Vector3.down, out RaycastHit groundHit,
+                maxDropDistance + 2f, mask, QueryTriggerInteraction.Ignore))
+            return false;
+
+        float drop = footY - groundHit.point.y;
+        return drop <= freeDropHeight || groundHit.normal.y >= minLandingNormalY;
+    }
+
+    private void TrackSafePosition(bool supported)
+    {
+        if (!preventFallOff || climbing) return;
+
+        Vector3 position = controller.position;
+        if (supported)
+        {
+            lastSafePosition = position;
+            hasSafePosition = true;
+            return;
+        }
+
+        if (hasSafePosition && position.y < lastSafePosition.y - voidRespawnDepth)
+            Teleport(lastSafePosition + Vector3.up * 0.5f, controller.rotation);
+    }
+
 
     private bool CanStepUp([Bridge.Ref] Vector3 motion, out float stepHeight)
     {
         stepHeight = 0f;
 
         if (!enableStepClimb || capsuleCollider == null || motion.sqrMagnitude < 0.01f)
+            return false;
+
+        // Rising from a jump: never let step-climb pull the jump velocity down.
+        if (verticalVelocity > stepUpSpeed)
             return false;
 
         Vector3 direction = new Vector3(motion.x, 0f, motion.z).normalized;
@@ -278,7 +367,7 @@ public class CharacterMotor : MonoBehaviour
             return false;
 
         Vector3 upperOrigin = lowerOrigin + Vector3.up * maxStepHeight;
-        if (Physics.Raycast(upperOrigin, direction, distance, stepLayers, QueryTriggerInteraction.Ignore))
+        if (Physics.Raycast(upperOrigin, direction, out RaycastHit upperHit, distance, stepLayers, QueryTriggerInteraction.Ignore))
             return false;
 
         Vector3 landingOrigin = upperOrigin + direction * distance;
@@ -311,12 +400,14 @@ public class CharacterMotor : MonoBehaviour
             bounds.min.y + maxStepHeight,
             bounds.center.z);
 
-        return Physics.Raycast(
-            origin,
-            Vector3.down,
-            maxStepHeight + skin,
-            stepLayers,
-            QueryTriggerInteraction.Ignore);
+        // Use the RaycastHit overload: the any-hit overload (no out param) reports false hits
+        // against some mesh colliders, which made the character count as grounded mid-air.
+        if (!Physics.Raycast(origin, Vector3.down, out RaycastHit hit,
+                maxStepHeight + skin, stepLayers, QueryTriggerInteraction.Ignore))
+            return false;
+
+        // Only a walkable top surface counts, and only when not rising from a jump.
+        return hit.normal.y > 0.5f && verticalVelocity <= stepUpSpeed;
     }
 
     private float GetCapsuleRadius()
@@ -351,5 +442,16 @@ public class CharacterMotor : MonoBehaviour
         if (!IsGrounded) return;
 
         verticalVelocity = Mathf.Sqrt(jumpHeight * -2f * gravity);
+        LastJumpTime = Time.time;
     }
+
+    /// <summary>Time of the last successful jump (used to start the jump animation immediately).</summary>
+    public float LastJumpTime { get; private set; } = -10f;
+
+    /// <summary>Upward speed at take-off.</summary>
+    public float JumpVelocity => Mathf.Sqrt(jumpHeight * -2f * gravity);
+
+    /// <summary>Downward speed reached after falling one jump height (used to pace the jump animation).</summary>
+    public float FallReferenceSpeed => Mathf.Min(maxFallSpeed, Mathf.Sqrt(jumpHeight * -2f * gravity * fallGravityMultiplier));
+
 }

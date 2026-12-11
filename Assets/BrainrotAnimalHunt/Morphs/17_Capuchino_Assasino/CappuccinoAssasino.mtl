@@ -1,0 +1,23 @@
+# Material library for Capuchino Assasino (CappuccinoAssasino)
+
+newmtl mat_0_Cube0031Mtl
+Ka 0.200000 0.200000 0.200000
+Kd 0.867136 0.819964 0.737205
+Ks 0.000000 0.000000 0.000000
+d 1.000000
+illum 1
+
+newmtl mat_1_Cube0011Mtl.001
+Ka 0.200000 0.200000 0.200000
+Kd 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+d 1.000000
+illum 1
+map_Kd tex_3d_Cube0011_diff.png
+
+newmtl mat_2_Cube0061Mtl
+Ka 0.200000 0.200000 0.200000
+Kd 0.004560 0.006041 0.004560
+Ks 0.000000 0.000000 0.000000
+d 1.000000
+illum 1

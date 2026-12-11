@@ -11,7 +11,7 @@ using UnityEngine.UI;
 [ExecuteAlways]
 public class MonsterSelector : MonoBehaviour
 {
-    public const int MaxIndex = 7;
+    public const int MaxIndex = 16;
 
     [Serializable]
     public class MonsterEntry
@@ -42,7 +42,19 @@ public class MonsterSelector : MonoBehaviour
         }
     }
 
-    private void Awake() => Apply();
+    /// <summary>Icon of the monster currently shown on this morph.</summary>
+    public Sprite CurrentIcon
+    {
+        get
+        {
+            if (monsters == null || monsters.Length == 0) return null;
+            MonsterEntry current = monsters[Mathf.Clamp(monsterIndex, 0, monsters.Length - 1)];
+            return current != null ? current.icon : null;
+        }
+    }
+
+    
+private void Awake() => Apply();
 
 #if UNITY_EDITOR
     private void OnValidate()

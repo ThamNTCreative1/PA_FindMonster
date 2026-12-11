@@ -1,90 +1,97 @@
 {
   "ignores": [
-    "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleUI.cs",
-    "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleUnityVersion.cs",
-    "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTweenPro/DOTweenAnimation.cs",
-    "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTweenPro/DOTweenProShortcuts.cs"
+    "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleUI.cs",
+    "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleUnityVersion.cs",
+    "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTweenPro/DOTweenAnimation.cs",
+    "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTweenPro/DOTweenProShortcuts.cs"
   ],
   "groups": [
     [
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Camera/CameraFollow.cs"
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Camera/CameraCollision.cs"
     ],
     [
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Camera/CameraLook.cs",
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Interactable/Collect/RunAction.cs",
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Interactable/Collect/CollectAction.cs",
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Manager/InputManager.cs",
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Interactable/IInteractable.cs",
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Interactable/Box.cs",
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Manager/AudioController.cs",
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Interactable/Gift.cs",
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Character/CharacterCollect.cs",
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Manager/GameController.cs",
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Character/CharacterMotor.cs",
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Character/CharacterAnimation.cs",
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Character/CharacterRotation.cs",
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Character/FootstepAudio.cs",
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Interactable/Elevator.cs",
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Interactable/Ladder.cs",
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Input/CharacterInput.cs",
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Input/Joystick.cs",
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Input/JumpButton.cs",
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Character/GroundChecker.cs",
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Manager/TutController.cs",
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Manager/HideOnPointer.cs",
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTweenPro/DOTweenAnimation.cs",
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleUI.cs",
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Manager/LunaController.cs",
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Input/SelectPanel.cs",
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Manager/MonsterSelector.cs",
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Interactable/Hint/Hint.cs",
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Interactable/Hint/JumpHint.cs",
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Interactable/Hint/SoundHint.cs"
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Camera/CameraFollow.cs"
     ],
     [
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Interactable/Collect/RoundEffect.cs"
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Camera/CameraLook.cs",
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Interactable/Collect/RunAction.cs",
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Interactable/Collect/CollectAction.cs",
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Manager/InputManager.cs",
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Interactable/IInteractable.cs",
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Interactable/Box.cs",
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Manager/AudioController.cs",
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Interactable/Gift.cs",
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Character/CharacterCollect.cs",
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Manager/GameController.cs",
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Character/CharacterMotor.cs",
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Character/CharacterAnimation.cs",
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Character/CharacterRotation.cs",
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Character/FootstepAudio.cs",
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Interactable/Elevator.cs",
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Interactable/Ladder.cs",
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Input/CharacterInput.cs",
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Input/Joystick.cs",
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Input/JumpButton.cs",
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Character/GroundChecker.cs",
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Manager/TutController.cs",
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Manager/HideOnPointer.cs",
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTweenPro/DOTweenAnimation.cs",
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleUI.cs",
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/UI/CollectionScreen.cs",
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Manager/MonsterSelector.cs",
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Manager/LunaController.cs",
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Input/SelectPanel.cs",
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Interactable/Hint/Hint.cs",
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Interactable/Hint/JumpHint.cs",
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Interactable/Hint/SoundHint.cs"
     ],
     [
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Manager/ResponsiveCanvasScaler.cs"
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Interactable/AnimalWander.cs"
     ],
     [
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/MissingScriptCleanerWindow.cs"
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Interactable/Collect/RoundEffect.cs"
     ],
     [
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleAudio.cs"
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Manager/ResponsiveCanvasScaler.cs"
     ],
     [
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleEPOOutline.cs"
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/MissingScriptCleanerWindow.cs"
     ],
     [
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModulePhysics.cs"
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleAudio.cs"
     ],
     [
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModulePhysics2D.cs"
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleEPOOutline.cs"
     ],
     [
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleSprite.cs"
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModulePhysics.cs"
     ],
     [
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleUnityVersion.cs"
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModulePhysics2D.cs"
     ],
     [
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleUtils.cs"
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleSprite.cs"
     ],
     [
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTweenPro/DOTweenDeAudio.cs"
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleUnityVersion.cs"
     ],
     [
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTweenPro/DOTweenDeUnityExtended.cs"
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleUtils.cs"
     ],
     [
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTweenPro/DOTweenProShortcuts.cs"
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTweenPro/DOTweenDeAudio.cs"
     ],
     [
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTweenPro/DOTweenTextMeshPro.cs"
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTweenPro/DOTweenDeUnityExtended.cs"
     ],
     [
-      "E:/Gamew/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTweenPro/DOTweenTk2d.cs"
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTweenPro/DOTweenProShortcuts.cs"
+    ],
+    [
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTweenPro/DOTweenTextMeshPro.cs"
+    ],
+    [
+      "E:/PA_Git/PA_SBFM/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTweenPro/DOTweenTk2d.cs"
     ],
     [
       "D:/LunaVer/7.2.0/pipeline/templates/LunaCompiler/Scripts/Properties/AssemblyInfo.cs"

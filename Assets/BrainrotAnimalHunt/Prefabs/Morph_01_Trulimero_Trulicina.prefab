@@ -1,0 +1,132 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7854595853236444438
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7496471496986732255}
+  m_Layer: 0
+  m_Name: Morph_01_Trulimero_Trulicina
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7496471496986732255
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7854595853236444438}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1391757519186951621}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1502580953273375278
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7496471496986732255}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 4e962955fd881b748a64b8f4523e74ee, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.32345164
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 4e962955fd881b748a64b8f4523e74ee, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.32345164
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 4e962955fd881b748a64b8f4523e74ee, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.32345164
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 4e962955fd881b748a64b8f4523e74ee, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.00035360456
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 4e962955fd881b748a64b8f4523e74ee, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.0014678836
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 4e962955fd881b748a64b8f4523e74ee, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.057934165
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 4e962955fd881b748a64b8f4523e74ee, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 4e962955fd881b748a64b8f4523e74ee, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 4e962955fd881b748a64b8f4523e74ee, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 4e962955fd881b748a64b8f4523e74ee, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 4e962955fd881b748a64b8f4523e74ee, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 4e962955fd881b748a64b8f4523e74ee, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 4e962955fd881b748a64b8f4523e74ee, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -6286495376882687327, guid: 4e962955fd881b748a64b8f4523e74ee, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 7f35f0c99c3584942b533f1db79a8c77, type: 2}
+    - target: {fileID: -5367679260817911489, guid: 4e962955fd881b748a64b8f4523e74ee, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 7f35f0c99c3584942b533f1db79a8c77, type: 2}
+    - target: {fileID: -3560525634797453706, guid: 4e962955fd881b748a64b8f4523e74ee, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 7f35f0c99c3584942b533f1db79a8c77, type: 2}
+    - target: {fileID: -1152109399836871741, guid: 4e962955fd881b748a64b8f4523e74ee, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 7f35f0c99c3584942b533f1db79a8c77, type: 2}
+    - target: {fileID: 919132149155446097, guid: 4e962955fd881b748a64b8f4523e74ee, type: 3}
+      propertyPath: m_Name
+      value: TrulimeroTrulicina
+      objectReference: {fileID: 0}
+    - target: {fileID: 5929073155822137084, guid: 4e962955fd881b748a64b8f4523e74ee, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 7f35f0c99c3584942b533f1db79a8c77, type: 2}
+    - target: {fileID: 8780365439119176819, guid: 4e962955fd881b748a64b8f4523e74ee, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 7f35f0c99c3584942b533f1db79a8c77, type: 2}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 4e962955fd881b748a64b8f4523e74ee, type: 3}
+--- !u!4 &1391757519186951621 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 4e962955fd881b748a64b8f4523e74ee, type: 3}
+  m_PrefabInstance: {fileID: 1502580953273375278}
+  m_PrefabAsset: {fileID: 0}

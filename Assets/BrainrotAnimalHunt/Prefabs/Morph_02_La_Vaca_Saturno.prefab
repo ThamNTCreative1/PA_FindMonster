@@ -1,0 +1,140 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3327306242020895004
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3741413531810473585}
+  m_Layer: 0
+  m_Name: Morph_02_La_Vaca_Saturno
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3741413531810473585
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3327306242020895004}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 3221523763086512428}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &3116385072018437831
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 3741413531810473585}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 22351f88133dabd4ea11974ff00225ee, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.22078356
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 22351f88133dabd4ea11974ff00225ee, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.22078356
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 22351f88133dabd4ea11974ff00225ee, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.22078356
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 22351f88133dabd4ea11974ff00225ee, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.01114136
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 22351f88133dabd4ea11974ff00225ee, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.08573362
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 22351f88133dabd4ea11974ff00225ee, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.02010864
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 22351f88133dabd4ea11974ff00225ee, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 22351f88133dabd4ea11974ff00225ee, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 22351f88133dabd4ea11974ff00225ee, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 22351f88133dabd4ea11974ff00225ee, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 22351f88133dabd4ea11974ff00225ee, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 22351f88133dabd4ea11974ff00225ee, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 22351f88133dabd4ea11974ff00225ee, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7047329208456458074, guid: 22351f88133dabd4ea11974ff00225ee, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 85436b3ea3998af4d94b48c2c24bbac1, type: 2}
+    - target: {fileID: -6248224998162559961, guid: 22351f88133dabd4ea11974ff00225ee, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 85436b3ea3998af4d94b48c2c24bbac1, type: 2}
+    - target: {fileID: -5657175902849645000, guid: 22351f88133dabd4ea11974ff00225ee, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 85436b3ea3998af4d94b48c2c24bbac1, type: 2}
+    - target: {fileID: -3099103405910436442, guid: 22351f88133dabd4ea11974ff00225ee, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 85436b3ea3998af4d94b48c2c24bbac1, type: 2}
+    - target: {fileID: -862187190802523054, guid: 22351f88133dabd4ea11974ff00225ee, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 85436b3ea3998af4d94b48c2c24bbac1, type: 2}
+    - target: {fileID: 919132149155446097, guid: 22351f88133dabd4ea11974ff00225ee, type: 3}
+      propertyPath: m_Name
+      value: LaVaccaSaturnoSaturnita
+      objectReference: {fileID: 0}
+    - target: {fileID: 3076633349237013923, guid: 22351f88133dabd4ea11974ff00225ee, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 85436b3ea3998af4d94b48c2c24bbac1, type: 2}
+    - target: {fileID: 5937377190945038199, guid: 22351f88133dabd4ea11974ff00225ee, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 85436b3ea3998af4d94b48c2c24bbac1, type: 2}
+    - target: {fileID: 7106477413523370255, guid: 22351f88133dabd4ea11974ff00225ee, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 85436b3ea3998af4d94b48c2c24bbac1, type: 2}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 22351f88133dabd4ea11974ff00225ee, type: 3}
+--- !u!4 &3221523763086512428 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 22351f88133dabd4ea11974ff00225ee, type: 3}
+  m_PrefabInstance: {fileID: 3116385072018437831}
+  m_PrefabAsset: {fileID: 0}

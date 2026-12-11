@@ -2,7 +2,7 @@
     "version": "7.2.0",
     "projectId": "1cbfda1e906e7db4a9fd3c53e24fceff",
     "applicationID": 43843,
-    "creativeName": "C1_2610_DatDV_BAH_V02_HoaiTT",
+    "creativeName": "C1_2612_DatDV_BAH_V08_HoaiTT",
     "pgServer": "EU",
     "window": {
         "‐⁘": true
@@ -130,14 +130,16 @@
             ]
         },
         "scenes": [
-            "Assets/Scenes/FindWaterParkBrainrot.unity"
+            "Assets/Scenes/BAH_V08.unity"
         ],
         "disabledScenes": [
+            "Assets/Scenes/BAH_V07.unity",
             "Assets/Scenes/FindFarm.unity",
             "Assets/Scenes/FindFarmBrainrot.unity",
             "Assets/Scenes/FindLadder.unity",
             "Assets/Scenes/FindTRex.unity",
             "Assets/Scenes/FindWaterPark.unity",
+            "Assets/Scenes/FindWaterParkBrainrot.unity",
             "Assets/Scenes/SampleScene.unity"
         ],
         "startupScene": 0,
