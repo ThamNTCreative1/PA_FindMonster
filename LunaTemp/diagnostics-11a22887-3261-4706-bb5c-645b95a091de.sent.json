@@ -1,0 +1,261 @@
+{
+    "BuildID": "11a22887-3261-4706-bb5c-645b95a091de",
+    "Command": "project:deploy",
+    "ProjectID": "83b351e714daeb74c83c822ea4d255be",
+    "ProjectStateHash": "47c7ee60dede23797ec58a6cb33bd53b2e428f526f37460f6a38108d22783315",
+    "StageCompletedAt": 3,
+    "EarliestFatalError": 0,
+    "StartTime": 1797222391734,
+    "EndTime": 1797222477106,
+    "PlaygroundUserID": 42593,
+    "OperatingSystem": "win32",
+    "UnityPackageID": null,
+    "TargetPlatform": "playground",
+    "UnityVersion": "6000.0.78f1",
+    "LunaVersion": "7.2.0",
+    "LogCount": 8,
+    "Logs": [
+        {
+            "LogID": "bc0655c8-272f-47f7-b649-34841e3f3bb5",
+            "Order": 7,
+            "Timestamp": 1797222477495,
+            "Stage": 3,
+            "ErrorType": 3,
+            "ErrorCode": "LP3007",
+            "Description": "You are not using any custom events",
+            "Details": [
+                "You are not using any custom events. It is recommended to use custom events to have a better understanding of the playable."
+            ],
+            "DescriptionValues": [
+                ""
+            ],
+            "DetailsValues": [
+                ""
+            ],
+            "LogCount": 1,
+            "LinePosition": null,
+            "FilePath": "",
+            "ClassName": "",
+            "MemberName": "",
+            "Severity": 0
+        },
+        {
+            "LogID": "5a88e85e-0b97-4a01-a6ee-2a1304354fec",
+            "Order": 7,
+            "Timestamp": 1797222477495,
+            "Stage": 3,
+            "ErrorType": 3,
+            "ErrorCode": "LP3012",
+            "Description": "You are not using the minimum recommended amount of LunaPlaygroundFields attributes.",
+            "Details": [
+                "You are not using the minimum recommended amount of LunaPlaygroundFields attributes, you are using: 2 and we recommend using a minimum of: 3. It allows you to configure your playable to different concepts to find the best variation, which can drastically improve playable performance on all ad networks."
+            ],
+            "DescriptionValues": [
+                "2",
+                "3"
+            ],
+            "DetailsValues": [
+                "2",
+                "3"
+            ],
+            "LogCount": 1,
+            "LinePosition": null,
+            "FilePath": "",
+            "ClassName": "",
+            "MemberName": "",
+            "Severity": 0
+        },
+        {
+            "LogID": "d0c0b317-860c-43b8-8129-2676b25a32d4",
+            "Order": 0,
+            "Timestamp": 1797222397585,
+            "Stage": 1,
+            "ErrorType": 2,
+            "ErrorCode": "LP1001",
+            "Description": "Update shader stripping settings",
+            "Details": [
+                "Some of the scenes appear to have fog enabled and / or lightmapping data. Please modify 'Shader stripping' settings to always include required shader variants."
+            ],
+            "DescriptionValues": [],
+            "DetailsValues": [],
+            "LogCount": 1,
+            "LinePosition": 0,
+            "FilePath": "",
+            "ClassName": "",
+            "MemberName": "",
+            "Severity": 0
+        },
+        {
+            "LogID": "f5225496-0111-4b2e-9f25-834dc0555e10",
+            "Order": 1,
+            "Timestamp": 1797222425926,
+            "Stage": 1,
+            "ErrorType": 2,
+            "ErrorCode": "LP1007",
+            "Description": "Extensive use of mesh colliders",
+            "Details": [
+                "Usage of mesh colliders has negative effect on performance. You can use primitive colliders instead."
+            ],
+            "DescriptionValues": [],
+            "DetailsValues": [],
+            "LogCount": 1,
+            "LinePosition": 0,
+            "FilePath": "",
+            "ClassName": "",
+            "MemberName": "",
+            "Severity": 0
+        },
+        {
+            "LogID": "e9ba58fe-446d-4cc1-9ede-1c1be812b0e6",
+            "Order": 2,
+            "Timestamp": 1797222425926,
+            "Stage": 1,
+            "ErrorType": 2,
+            "ErrorCode": "LP1014",
+            "Description": "We recommend running Runtime Analysis to find and remove all unused code",
+            "Details": [
+                "Navigate to the Runtime Analysis → Code tab to enable code stripping. Before uploading the playable, please make sure to have played all scenario’s of the playable in a development build to make Runtime Analysis work properly."
+            ],
+            "DescriptionValues": [],
+            "DetailsValues": [],
+            "LogCount": 1,
+            "LinePosition": 0,
+            "FilePath": "",
+            "ClassName": "",
+            "MemberName": "",
+            "Severity": 0
+        },
+        {
+            "LogID": "9ee299d4-06ae-49db-8478-1701375cd841",
+            "Order": 3,
+            "Timestamp": 1797222425926,
+            "Stage": 1,
+            "ErrorType": 2,
+            "ErrorCode": "LP1016",
+            "Description": "Extensive usage of ParticleSystem Component",
+            "Details": [
+                "There is extensive usage of the ParticleSystem component.\nExcessive usage of any component can be detrimental to performance on lower and in some cases higher end devices, consider reducing the amount the component is used.\nRecommended count: 10, current count 12."
+            ],
+            "DescriptionValues": [
+                "ParticleSystem"
+            ],
+            "DetailsValues": [
+                "ParticleSystem",
+                "10",
+                "12"
+            ],
+            "LogCount": 1,
+            "LinePosition": 0,
+            "FilePath": "",
+            "ClassName": "",
+            "MemberName": "",
+            "Severity": 0
+        },
+        {
+            "LogID": "380139a3-fcd1-43f9-9851-a3b05c6b645a",
+            "Order": 4,
+            "Timestamp": 1797222425933,
+            "Stage": 1,
+            "ErrorType": 2,
+            "ErrorCode": "LP1010",
+            "Description": "Looks like a collider was scaled, this might affect performance.",
+            "Details": [
+                "terrain-world-lake",
+                "world-oasis",
+                "tile-plain_grass",
+                "farm-silo",
+                "scarecrow",
+                "hay-pile",
+                "castle-japan",
+                "sand-bucket",
+                "lounger",
+                "sunscreen",
+                "inflatable-flamingo-big",
+                "mat-inflatable-b",
+                "lifebuoy",
+                "Platform1",
+                "Platform3",
+                "Platform2",
+                "tree-bonsai",
+                "building-japan",
+                "building-japan_large",
+                "tree-bonsai (1)",
+                "japan-flag_big",
+                "japan-flag_big (1)",
+                "building-restuarant-china",
+                "gate-china",
+                "building-pagoda-china",
+                "building-temple-china",
+                "building-antique-china",
+                "cabin-beach",
+                "sunscreen-big",
+                "sunscreen-big (1)",
+                "japan-tree-tall",
+                "japan-tree-tall (1)",
+                "bamboo",
+                "bamboo-leaves",
+                "bamboo-leaves (1)",
+                "Platform",
+                "Roof Landing",
+                "roller-coaster-big",
+                "souvenir-stall (1)",
+                "burger-stall (1)",
+                "tile-plain_grass",
+                "bench-wood (3)",
+                "burger-stall",
+                "lamp-city (3)",
+                "bench-wood (7)",
+                "tent-circus-big",
+                "lamp-city (4)",
+                "bench-wood (2)",
+                "fountain",
+                "lamp-city",
+                "water-ride",
+                "roller-coaster-cart",
+                "souvenir-stall",
+                "bench-wood (5)",
+                "lamp-city (1)",
+                "bench-wood (4)",
+                "lamp-city (2)",
+                "bumper-cars-booth",
+                "bench-wood (1)",
+                "bench-wood",
+                "pizza-stall",
+                "bench-wood (6)",
+                "fountain (1)",
+                "building-haunted-house"
+            ],
+            "DescriptionValues": [],
+            "DetailsValues": [],
+            "LogCount": 64,
+            "LinePosition": 0,
+            "FilePath": "",
+            "ClassName": "",
+            "MemberName": "",
+            "Severity": 0
+        },
+        {
+            "LogID": "9c4caa19-8c45-4244-85e5-8e571dd5fcf1",
+            "Order": 5,
+            "Timestamp": 1797222425933,
+            "Stage": 1,
+            "ErrorType": 0,
+            "ErrorCode": "LP1033",
+            "Description": "Use of unsupported Character Controller detected.",
+            "Details": [
+                "Not all features of the Character Controller are implemented yet, which is found on the CharacterMovement GameObject. This can result into unexpected behaviour! Please work around this feature instead."
+            ],
+            "DescriptionValues": [],
+            "DetailsValues": [
+                "Use of unsupported Character Controller detected.",
+                "Use of unsupported Character Controller detected."
+            ],
+            "LogCount": 1,
+            "LinePosition": 0,
+            "FilePath": "",
+            "ClassName": "",
+            "MemberName": "",
+            "Severity": 0
+        }
+    ]
+}

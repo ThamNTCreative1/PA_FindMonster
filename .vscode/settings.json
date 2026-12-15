@@ -67,6 +67,6 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "FSAHM_V14.slnx",
+    "dotnet.defaultSolution": "FSAHM_V15.slnx",
     "dotnet.enableWorkspaceBasedDevelopment": false
 }

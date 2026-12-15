@@ -1,11 +1,75 @@
-if ( TRACE ) { TRACE( JSON.parse( '["BoostButton#Awake","BoostButton#OnClick","BoostButton#Activate","BoostButton#Update","CharacterFootstep#init","CharacterFootstep#Start","CharacterFootstep#Update","ControlsTutorial#Done#get","ControlsTutorial#init","ControlsTutorial#Skip","ControlsTutorial#Awake","ControlsTutorial#OnDestroy","ControlsTutorial#Begin","ControlsTutorial#Finish","ControlsTutorial#Update","ControlsTutorial#LateUpdate","FindMonsterDatabase#init","FindMonsterDatabase#GetAll","FindMonsterDatabase#GetMonster","FindMonsterDatabase#ResetData","FindMonsterEvent#DispatchBoostSpeed","FindMonsterEvent#DispatchBoostJump","FindMonsterEvent#DispatchMorph","FindMonsterEvent#DispatchResetMorph","FindMonsterEvent#DispatchMonsterFound","FindMonsterEvent#DispatchTeleported","FindMonsterEvent#DispatchTeleportStarted","FindMonsterEvent#Clear","FindMonsterManager#Database#get","FindMonsterManager#PlayerTransform#get","FindMonsterManager#PlayerTouchSize#get","FindMonsterManager#Collected#get","FindMonsterManager#Total#get","FindMonsterManager#init","FindMonsterManager#Awake","FindMonsterManager#DisableUnusedTriggers","FindMonsterManager#OnDestroy","FindMonsterManager#Start","FindMonsterManager#Register","FindMonsterManager#OnMonsterCollected","FindMonsterManager#OnTeleported","FindMonsterManager#AvailableMonsters","FindMonsterManager#ShowNearestMonster","FindMonsterManager#GetPositionRespawn","FindMonsterPlayerControl#init","FindMonsterPlayerControl#MakeSkin","FindMonsterPlayerControl#Awake","FindMonsterPlayerControl#OnDestroy","FindMonsterPlayerControl#Start","FindMonsterPlayerControl#Update","FindMonsterPlayerControl#PlayPoof","FindMonsterPlayerControl#ClearMorph","FindMonsterPlayerControl#Morph","FindMonsterPlayerControl#ResetMorph","FindMonsterPlayerControl#BoostJump","FindMonsterPlayerControl#JumpRoutine","FindMonsterPlayerControl#BoostSpeed","FindMonsterPlayerControl#SpeedRoutine","FM3rdInput#IsTurning#get","FM3rdInput#init","FM3rdInput#Awake","FM3rdInput#Start","FM3rdInput#SetView","FM3rdInput#EnablePlanet","FM3rdInput#AddControlYawInput","FM3rdInput#AddControlPitchInput","FM3rdInput#LookTowards","FM3rdInput#UpdateTurn","FM3rdInput#ResetCameraToPlayerBack","FM3rdInput#LateUpdate","FM3rdInput#HandleAutoReturn","FM3rdInput#UpdateCamera","FMAudio#IsEmpty#get","FMAudio#init","FMAudio#Play","FMAudio#PlayAtPosition","FMCharacter#init","FMCharacter#Flat","FMCharacter#maxWalkSpeed#get","FMCharacter#maxWalkSpeed#set","FMCharacter#jumpImpulse#get","FMCharacter#jumpImpulse#set","FMCharacter#speed#get","FMCharacter#RotationRate#get","FMCharacter#RotationRate#set","FMCharacter#MaxAcceleration#get","FMCharacter#BrakingDeceleration#get","FMCharacter#AirControl#get","FMCharacter#Velocity#get","FMCharacter#Camera#get","FMCharacter#InputEnabled#get","FMCharacter#InputEnabled#set","FMCharacter#IsOnPlanet#get","FMCharacter#PlanetCenter#get","FMCharacter#PlanetRadius#get","FMCharacter#init","FMCharacter#IsGrounded","FMCharacter#IsWalking","FMCharacter#Awake","FMCharacter#Jump","FMCharacter#EnablePlanet","FMCharacter#GetPosition","FMCharacter#SetPosition","FMCharacter#SetRotation","FMCharacter#ReadMoveInput","FMCharacter#Update","FMCharacter#ClipWallMovement","FMCharacter#StepUp","FMCharacter#GetPlanetUp","FMCharacter#MoveOnPlanet","FMCharacter#SetMoveAnimSpeed","GameButton#init","GameButton#SetBackground","GameButton#SetIcon","GameButton#SetTitle","GameButton#OnPointerClick","GameButton#OnPointerDown","GameButton#OnPointerUp","GameButton#OnDisable","GameButton#Update","HiddenMonster#MonsterSo#get","HiddenMonster#CheckMark#get","HiddenMonster#ClaimFx#get","HiddenMonster#Obtained#get","HiddenMonster#init","HiddenMonster#Awake","HiddenMonster#Start","HiddenMonster#ComputeVolume","HiddenMonster#Update","HiddenMonster#Collect","PlayableFrame#IsOpen#get","PlayableFrame#init","PlayableFrame#Awake","PlayableFrame#Show","PlayableFrame#Hide","PlayableFrame#OnShow","PlayableFrame#OnHide","PlayableFrame#OnDisable","PlayableFrame#Update","HideButton#Awake","HideButton#Hide","JumpButton#OnPointerDown","LunaController#PatchMeshColliderUV","LunaController#Rewarded","LunaController#Ended#get","LunaController#init","LunaController#Awake","LunaController#Start","LunaController#OnDestroy","LunaController#MonsterFound","LunaController#ShowEndCard","LunaController#ShowEndUI","LunaController#ClickCTA","LunaController#EndAfterTime","OpenFrameButton#Awake","OpenFrameButton#OnClick","MonsterItemView#SetModel","MonsterItemView#UpdateUI","MonsterItemView#Morph","MonsterProgressBar#Found#get","MonsterProgressBar#init","MonsterProgressBar#Awake","MonsterProgressBar#Start","MonsterProgressBar#Init","MonsterProgressBar#OnDestroy","MonsterProgressBar#OnMonsterFound","MonsterProgressBar#Refresh","MonsterProgressBar#Update","MonsterSO#IsOwn#get","MonsterSO#Obtain","MonsterSO#ResetData","MorphHuntStory#init","MorphHuntStory#Awake","MorphHuntStory#Start","MorphHuntStory#Guide","MorphHuntStory#Update","MorphHuntStory#HandleCollected","MorphHuntStory#FinishAfterPopup","MorphHuntStory#OnDestroy","MovingPlatform#init","MovingPlatform#Awake","MovingPlatform#FixedUpdate","PlayableAudio#Play","PlayableAudio#PlayButtonClick","PlayableAudio#Awake","PlayableAudio#OnDestroy","PlayableJoystick#init","PlayableJoystick#Awake","PlayableJoystick#OnPointerDown","PlayableJoystick#OnDrag","PlayableJoystick#OnPointerUp","PlayableJoystick#ResetInput","PlayableJoystick#OnDisable","PlayerSO#MaxSpeed#get","PlayerSO#JumpImpulse#get","PlayerSO#init","PointerHand#init","PointerHand#Sample","PointerHand#init","PointerHand#Awake","PointerHand#Point","PointerHand#Hide","PointerHand#LateUpdate","PopupSuggest#init","PopupSuggest#Start","PopupSuggest#Update","PortalGlow#Active#get","PortalGlow#init","PortalGlow#SetColor","PortalGlow#Awake","PortalGlow#Activate","PortalGlow#Deactivate","PortalGlow#Update","PortalStory#init","PortalStory#Awake","PortalStory#OnDestroy","PortalStory#Update","PortalStory#OnTeleportStarted","PortalStory#OnTeleported","PortalStory#AppearRoutine","PortalStory#HandleCollected","PortalStory#UnlockRoutine","RadarButton#init","RadarButton#Awake","RadarButton#Update","RadarButton#OnClick","RadarButton#Radar","ResetMorphButton#Awake","ScaleYoyo#IsRotate#get","ScaleYoyo#init","ScaleYoyo#Awake","ScaleYoyo#OnEnable","ScaleYoyo#OnDisable","ScaleYoyo#Restore","ScaleYoyo#Update","ScaleYoyo#Ease","ScreenDeltaInputSystem#init","ScreenDeltaInputSystem#OnPointerDown","ScreenDeltaInputSystem#OnDrag","ScreenDeltaInputSystem#OnPointerUp","ScreenDeltaInputSystem#ConsumeDelta","ScreenDeltaInputSystem#OnDisable","ScreenTransition#init","ScreenTransition#Awake","ScreenTransition#OnDestroy","ScreenTransition#FindCameraRig","ScreenTransition#Register","ScreenTransition#SetAlpha","ScreenTransition#SetScale","ScreenTransition#HideAll","ScreenTransition#Animate","ScreenTransition#Flash","ScreenTransition#Cover","ScreenTransition#Reveal","ScreenTransition.Layer#init","ShineBurst#init","ShineBurst#Awake","ShineBurst#Play","ShineBurst#Update","StoryTextView#init","StoryTextView#Awake","StoryTextView#Show","StoryTextView#Hide","StoryTextView#SetAlpha","StoryTextView#Update","TeleportPortal#init","TeleportPortal#init","TeleportPortal#Start","TeleportPortal#OnDestroy","TeleportPortal#Update","TeleportPortal#TeleportRoutine","TurtorialArrow#Active#get","TurtorialArrow#CurrentTarget#get","TurtorialArrow#init","TurtorialArrow#Awake","TurtorialArrow#OnDestroy","TurtorialArrow#StartDraw","TurtorialArrow#Update","TurtorialArrow#StopDraw","BoostJumpButton#Dispatch","BoostSpeedButton#Dispatch","HiddenMonsterPanel#Setup","HiddenMonsterPanel#Morph","ListMonsterPanel#init","ListMonsterPanel#OnShow","ListMonsterPanel#Morph","MapPanel#init","MapPanel#OnShow","PopupSuggestPanel#init","PopupSuggestPanel#OnShow","PopupSuggestPanel#Update","PopupSuggestPanel#OnHide","PopupSuggestPanel#HideButton","PopupSuggestPanel#BoostSpeed","PopupSuggestPanel#BoostJump","PopupSuggestPanel#BoostRadar"]' ) ); }
+if ( TRACE ) { TRACE( JSON.parse( '["Billboard#init","Billboard#Start","Billboard#LateUpdate","BoostButton#Awake","BoostButton#OnClick","BoostButton#Activate","BoostButton#Update","CharacterFootstep#init","CharacterFootstep#Start","CharacterFootstep#Update","ControlsTutorial#Done#get","ControlsTutorial#init","ControlsTutorial#ShowJumpPrompt","ControlsTutorial#Skip","ControlsTutorial#Awake","ControlsTutorial#OnDestroy","ControlsTutorial#Begin","ControlsTutorial#Finish","ControlsTutorial#Update","ControlsTutorial#LateUpdate","FindMonsterDatabase#init","FindMonsterDatabase#GetAll","FindMonsterDatabase#GetMonster","FindMonsterDatabase#ResetData","FindMonsterEvent#DispatchBoostSpeed","FindMonsterEvent#DispatchBoostJump","FindMonsterEvent#DispatchMorph","FindMonsterEvent#DispatchResetMorph","FindMonsterEvent#DispatchMonsterFound","FindMonsterEvent#DispatchTeleported","FindMonsterEvent#DispatchTeleportStarted","FindMonsterEvent#Clear","FindMonsterManager#Database#get","FindMonsterManager#PlayerTransform#get","FindMonsterManager#PlayerTouchSize#get","FindMonsterManager#Collected#get","FindMonsterManager#Total#get","FindMonsterManager#init","FindMonsterManager#Awake","FindMonsterManager#DisableUnusedTriggers","FindMonsterManager#OnDestroy","FindMonsterManager#Start","FindMonsterManager#Register","FindMonsterManager#OnMonsterCollected","FindMonsterManager#OnTeleported","FindMonsterManager#AvailableMonsters","FindMonsterManager#ShowNearestMonster","FindMonsterManager#GetPositionRespawn","FindMonsterPlayerControl#init","FindMonsterPlayerControl#MakeSkin","FindMonsterPlayerControl#Awake","FindMonsterPlayerControl#OnDestroy","FindMonsterPlayerControl#Start","FindMonsterPlayerControl#Update","FindMonsterPlayerControl#PlayPoof","FindMonsterPlayerControl#ClearMorph","FindMonsterPlayerControl#Morph","FindMonsterPlayerControl#ResetMorph","FindMonsterPlayerControl#BoostJump","FindMonsterPlayerControl#JumpRoutine","FindMonsterPlayerControl#BoostSpeed","FindMonsterPlayerControl#SpeedRoutine","FM3rdInput#IsTurning#get","FM3rdInput#init","FM3rdInput#Awake","FM3rdInput#Start","FM3rdInput#SetView","FM3rdInput#EnablePlanet","FM3rdInput#AddControlYawInput","FM3rdInput#AddControlPitchInput","FM3rdInput#LookTowards","FM3rdInput#UpdateTurn","FM3rdInput#ResetCameraToPlayerBack","FM3rdInput#LateUpdate","FM3rdInput#HandleAutoReturn","FM3rdInput#UpdateCamera","FMAudio#IsEmpty#get","FMAudio#init","FMAudio#Play","FMAudio#PlayAtPosition","FMCharacter#init","FMCharacter#Flat","FMCharacter#maxWalkSpeed#get","FMCharacter#maxWalkSpeed#set","FMCharacter#jumpImpulse#get","FMCharacter#jumpImpulse#set","FMCharacter#speed#get","FMCharacter#RotationRate#get","FMCharacter#RotationRate#set","FMCharacter#MaxAcceleration#get","FMCharacter#BrakingDeceleration#get","FMCharacter#AirControl#get","FMCharacter#Velocity#get","FMCharacter#Camera#get","FMCharacter#InputEnabled#get","FMCharacter#InputEnabled#set","FMCharacter#IsOnPlanet#get","FMCharacter#PlanetCenter#get","FMCharacter#PlanetRadius#get","FMCharacter#init","FMCharacter#IsGrounded","FMCharacter#IsWalking","FMCharacter#Awake","FMCharacter#Jump","FMCharacter#EnablePlanet","FMCharacter#GetPosition","FMCharacter#SetPosition","FMCharacter#SetRotation","FMCharacter#ReadMoveInput","FMCharacter#Update","FMCharacter#ClipWallMovement","FMCharacter#StepUp","FMCharacter#GetPlanetUp","FMCharacter#MoveOnPlanet","FMCharacter#SetMoveAnimSpeed","GameButton#init","GameButton#SetBackground","GameButton#SetIcon","GameButton#SetTitle","GameButton#OnPointerClick","GameButton#OnPointerDown","GameButton#OnPointerUp","GameButton#OnDisable","GameButton#Update","HiddenMonster#MonsterSo#get","HiddenMonster#CheckMark#get","HiddenMonster#ClaimFx#get","HiddenMonster#Obtained#get","HiddenMonster#init","HiddenMonster#Awake","HiddenMonster#Start","HiddenMonster#ComputeVolume","HiddenMonster#Update","HiddenMonster#Collect","PlayableFrame#IsOpen#get","PlayableFrame#init","PlayableFrame#Awake","PlayableFrame#Show","PlayableFrame#Hide","PlayableFrame#OnShow","PlayableFrame#OnHide","PlayableFrame#OnDisable","PlayableFrame#Update","HideButton#Awake","HideButton#Hide","JumpButton#OnPointerDown","LunaController#PatchMeshColliderUV","LunaController#Rewarded","LunaController#Ended#get","LunaController#init","LunaController#Awake","LunaController#Start","LunaController#OnDestroy","LunaController#MonsterFound","LunaController#ShowEndCard","LunaController#ShowEndUI","LunaController#ClickCTA","LunaController#EndAfterTime","OpenFrameButton#Awake","OpenFrameButton#OnClick","MonsterItemView#SetModel","MonsterItemView#UpdateUI","MonsterItemView#Morph","MonsterProgressBar#Found#get","MonsterProgressBar#init","MonsterProgressBar#Awake","MonsterProgressBar#Start","MonsterProgressBar#Init","MonsterProgressBar#OnDestroy","MonsterProgressBar#OnMonsterFound","MonsterProgressBar#Refresh","MonsterProgressBar#Update","MonsterSO#IsOwn#get","MonsterSO#Obtain","MonsterSO#ResetData","MorphHuntStory#init","MorphHuntStory#Awake","MorphHuntStory#Start","MorphHuntStory#Update","MorphHuntStory#SetJumpPrompt","MorphHuntStory#HandleCollected","MorphHuntStory#FinishAfterPopup","MorphHuntStory#OnDestroy","MovingPlatform#init","MovingPlatform#Awake","MovingPlatform#FixedUpdate","PlayableAudio#Play","PlayableAudio#PlayButtonClick","PlayableAudio#Awake","PlayableAudio#OnDestroy","PlayableJoystick#init","PlayableJoystick#Awake","PlayableJoystick#OnPointerDown","PlayableJoystick#OnDrag","PlayableJoystick#OnPointerUp","PlayableJoystick#ResetInput","PlayableJoystick#OnDisable","PlayerSO#MaxSpeed#get","PlayerSO#JumpImpulse#get","PlayerSO#init","PointerHand#init","PointerHand#Sample","PointerHand#init","PointerHand#Awake","PointerHand#Point","PointerHand#Hide","PointerHand#LateUpdate","PopupSuggest#init","PopupSuggest#Start","PopupSuggest#Update","PortalGlow#Active#get","PortalGlow#init","PortalGlow#SetColor","PortalGlow#Awake","PortalGlow#Activate","PortalGlow#Deactivate","PortalGlow#Update","PortalStory#init","PortalStory#Awake","PortalStory#OnDestroy","PortalStory#Update","PortalStory#OnTeleportStarted","PortalStory#OnTeleported","PortalStory#AppearRoutine","PortalStory#HandleCollected","PortalStory#UnlockRoutine","RadarButton#init","RadarButton#Awake","RadarButton#Update","RadarButton#OnClick","RadarButton#Radar","ResetMorphButton#Awake","ScaleYoyo#IsRotate#get","ScaleYoyo#init","ScaleYoyo#Awake","ScaleYoyo#OnEnable","ScaleYoyo#OnDisable","ScaleYoyo#Restore","ScaleYoyo#Update","ScaleYoyo#Ease","ScreenDeltaInputSystem#init","ScreenDeltaInputSystem#OnPointerDown","ScreenDeltaInputSystem#OnDrag","ScreenDeltaInputSystem#OnPointerUp","ScreenDeltaInputSystem#ConsumeDelta","ScreenDeltaInputSystem#OnDisable","ScreenTransition#init","ScreenTransition#Awake","ScreenTransition#OnDestroy","ScreenTransition#FindCameraRig","ScreenTransition#Register","ScreenTransition#SetAlpha","ScreenTransition#SetScale","ScreenTransition#HideAll","ScreenTransition#Animate","ScreenTransition#Flash","ScreenTransition#Cover","ScreenTransition#Reveal","ScreenTransition.Layer#init","ShineBurst#init","ShineBurst#Awake","ShineBurst#Play","ShineBurst#Update","StoryTextView#init","StoryTextView#Awake","StoryTextView#Show","StoryTextView#Hide","StoryTextView#SetAlpha","StoryTextView#Update","TeleportPortal#init","TeleportPortal#init","TeleportPortal#Start","TeleportPortal#OnDestroy","TeleportPortal#Update","TeleportPortal#TeleportRoutine","TurtorialArrow#init","TurtorialArrow#Active#get","TurtorialArrow#CurrentTarget#get","TurtorialArrow#init","TurtorialArrow#Awake","TurtorialArrow#OnDestroy","TurtorialArrow#StartDraw","TurtorialArrow#StartRoofGuide","TurtorialArrow#LateUpdate","TurtorialArrow#DrawRoofGuide","TurtorialArrow#StopDraw","BoostJumpButton#Dispatch","BoostSpeedButton#Dispatch","HiddenMonsterPanel#Setup","HiddenMonsterPanel#Morph","ListMonsterPanel#init","ListMonsterPanel#OnShow","ListMonsterPanel#Morph","MapPanel#init","MapPanel#OnShow","PopupSuggestPanel#init","PopupSuggestPanel#OnShow","PopupSuggestPanel#Update","PopupSuggestPanel#OnHide","PopupSuggestPanel#HideButton","PopupSuggestPanel#BoostSpeed","PopupSuggestPanel#BoostJump","PopupSuggestPanel#BoostRadar"]' ) ); }
 /**
- * @version 1.0.9837.28065
+ * @version 1.0.9844.20309
  * @copyright anton
  * @compiler Bridge.NET 17.9.42-luna
  */
 Bridge.assembly("UnityScriptsCompiler", function ($asm, globals) {
     "use strict";
+
+    /*Billboard start.*/
+    Bridge.define("Billboard", {
+        inherits: [UnityEngine.MonoBehaviour],
+        fields: {
+            distanceToBillborad: 0,
+            bobAmplitude: 0,
+            bobPeriod: 0,
+            cameraTransform: null,
+            sqrDistance: 0,
+            restPosition: null,
+            hasRestPosition: false
+        },
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "Billboard#init", this ); }
+
+                this.restPosition = new UnityEngine.Vector3();
+                this.distanceToBillborad = 50;
+                this.bobPeriod = 1.2;
+            }
+        },
+        methods: {
+            /*Billboard.Start start.*/
+            Start: function () {
+if ( TRACE ) { TRACE( "Billboard#Start", this ); }
+
+                if (UnityEngine.Component.op_Inequality(UnityEngine.Camera.main, null)) {
+                    this.cameraTransform = UnityEngine.Camera.main.transform;
+                }
+                this.sqrDistance = this.distanceToBillborad * this.distanceToBillborad;
+            },
+            /*Billboard.Start end.*/
+
+            /*Billboard.LateUpdate start.*/
+            LateUpdate: function () {
+if ( TRACE ) { TRACE( "Billboard#LateUpdate", this ); }
+
+                if (this.bobAmplitude > 0.0) {
+                    // The Luna player can update a newly activated marker before Start.
+                    if (!this.hasRestPosition) {
+                        this.restPosition = this.transform.localPosition.$clone();
+                        this.hasRestPosition = true;
+                    }
+                    var phase = UnityEngine.Time.time * (6.28318548 / UnityEngine.Mathf.Max(0.1, this.bobPeriod));
+                    this.transform.localPosition = this.restPosition.$clone().add( pc.Vec3.UP.clone().clone().scale( (this.bobAmplitude * Math.sin(phase)) ) );
+                }
+                if (UnityEngine.Component.op_Equality(this.cameraTransform, null)) {
+                    if (UnityEngine.Component.op_Equality(UnityEngine.Camera.main, null)) {
+                        return;
+                    }
+                    this.cameraTransform = UnityEngine.Camera.main.transform;
+                }
+                var direction = this.transform.position.$clone().sub( this.cameraTransform.position );
+                if (direction.lengthSq() <= this.sqrDistance && direction.lengthSq() > 0.0001) {
+                    this.transform.rotation = new pc.Quat().lookRotation( direction, pc.Vec3.UP );
+                }
+            },
+            /*Billboard.LateUpdate end.*/
+
+
+        }
+    });
+    /*Billboard end.*/
 
     /*BoostButton start.*/
     Bridge.define("BoostButton", {
@@ -221,6 +285,16 @@ if ( TRACE ) { TRACE( "ControlsTutorial#init", this ); }
             }
         },
         methods: {
+            /*ControlsTutorial.ShowJumpPrompt start.*/
+            ShowJumpPrompt: function () {
+if ( TRACE ) { TRACE( "ControlsTutorial#ShowJumpPrompt", this ); }
+
+                if (this.Done) {
+                    this.Begin(ControlsTutorial.Step.Jump);
+                }
+            },
+            /*ControlsTutorial.ShowJumpPrompt end.*/
+
             /*ControlsTutorial.Skip start.*/
             Skip: function () {
 if ( TRACE ) { TRACE( "ControlsTutorial#Skip", this ); }
@@ -2505,7 +2579,6 @@ if ( TRACE ) { TRACE( "LunaController#Rewarded", this ); }
             }
         },
         fields: {
-            SecretMorph: 0,
             LimitTimePlay: false,
             TimePlay: 0,
             BGM: null,
@@ -2529,7 +2602,6 @@ if ( TRACE ) { TRACE( "LunaController#Ended#get", this ); }
             init: function () {
 if ( TRACE ) { TRACE( "LunaController#init", this ); }
 
-                this.SecretMorph = LunaController.MorphChoice.HiddenCharacter34;
                 this.TimePlay = 60;
                 this.musicVolume = 0.68;
                 this.CTA = new (System.Collections.Generic.List$1(UnityEngine.UI.Button)).ctor();
@@ -2668,26 +2740,6 @@ if ( TRACE ) { TRACE( "LunaController#EndAfterTime", this ); }
         }
     });
     /*LunaController end.*/
-
-    /*LunaController+MorphChoice start.*/
-    Bridge.define("LunaController.MorphChoice", {
-        $kind: 1006,
-        statics: {
-            fields: {
-                HiddenCharacter34: 0,
-                HiddenCharacter7: 1,
-                HiddenCharacter8: 2,
-                HiddenCharacter9: 3,
-                HiddenCharacter10: 4,
-                HiddenCharacter11: 5,
-                HiddenCharacter12: 6,
-                HiddenCharacter28: 7,
-                HiddenCharacter29: 8,
-                HiddenCharacter30: 9
-            }
-        }
-    });
-    /*LunaController+MorphChoice end.*/
 
     /*OpenFrameButton start.*/
     Bridge.define("OpenFrameButton", {
@@ -2962,39 +3014,29 @@ if ( TRACE ) { TRACE( "MonsterSO#ResetData", this ); }
         fields: {
             player: null,
             look: null,
-            platform: null,
-            arrow: null,
-            roofLanding: null,
-            pickup: null,
-            choices: null,
-            rideDuration: 0,
+            openingView: null,
+            jumpPoint: null,
+            jumpPromptRadius: 0,
+            track: null,
+            bee: null,
             storyText: null,
             unlockText: null,
             shine: null,
-            hand: null,
-            introText: null,
-            foundText: null,
-            collectText: null,
-            unlockedText: null,
-            step: 0,
-            monster: null,
-            bottom: null,
-            arrowRest: null,
-            riderOffset: null,
-            elapsed: 0
+            challenge: null,
+            onTrack: false,
+            guideStarted: false,
+            showingJumpPrompt: false,
+            jumpCountAtPrompt: 0,
+            guidedJumpDone: false,
+            complete: false
         },
         ctors: {
             init: function () {
 if ( TRACE ) { TRACE( "MorphHuntStory#init", this ); }
 
-                this.bottom = new UnityEngine.Vector3();
-                this.arrowRest = new UnityEngine.Vector3();
-                this.riderOffset = new UnityEngine.Vector3();
-                this.rideDuration = 3.5;
-                this.introText = "Where is the secret elevator?";
-                this.foundText = "I found it!";
-                this.collectText = "Collect The Secret Morph";
-                this.unlockedText = "Secret Morph Unlocked!";
+                this.openingView = new UnityEngine.Vector2();
+                this.jumpPromptRadius = 1.5;
+                this.challenge = "Can You Reach The Bee?";
             }
         },
         methods: {
@@ -3004,13 +3046,8 @@ if ( TRACE ) { TRACE( "MorphHuntStory#Awake", this ); }
 
                 MorphHuntStory.Instance = this;
                 this.storyText.gameObject.SetActive(false);
-                this.arrow.gameObject.SetActive(false);
-                if (UnityEngine.Object.op_Implicit(this.unlockText)) {
-                    this.unlockText.gameObject.SetActive(false);
-                }
-                if (UnityEngine.Object.op_Implicit(this.hand)) {
-                    this.hand.gameObject.SetActive(false);
-                }
+                this.jumpPoint.gameObject.SetActive(true);
+                this.unlockText.gameObject.SetActive(false);
                 if (UnityEngine.Object.op_Implicit(this.shine)) {
                     this.shine.gameObject.SetActive(false);
                 }
@@ -3021,106 +3058,89 @@ if ( TRACE ) { TRACE( "MorphHuntStory#Awake", this ); }
             Start: function () {
 if ( TRACE ) { TRACE( "MorphHuntStory#Start", this ); }
 
-                var index = UnityEngine.Object.op_Implicit(LunaController.Instance) ? LunaController.Instance.SecretMorph : 0;
-                if (index < 0 || index >= this.choices.length) {
-                    index = 0;
-                }
-                var choice = this.choices[index];
-                var model = UnityEngine.Object.Instantiate$3(UnityEngine.GameObject, choice.prefab, this.pickup.position, this.pickup.rotation, this.pickup);
-                model.name = choice.id;
-                this.monster = model.GetComponent(HiddenMonster);
-                this.bottom = this.platform.position.$clone();
-                this.arrowRest = this.arrow.localPosition.$clone();
-                var forward = this.platform.position.$clone().sub( this.player.transform.position );
-                forward.y = 0;
-                var facing = new pc.Quat().lookRotation( forward, pc.Vec3.UP );
-                this.player.SetRotation(facing);
-                this.look.SetView(facing.getPositiveEulerAngles().y, 8.0);
+                this.look.SetView(this.openingView.x, this.openingView.y);
+                TurtorialArrow.Instance.StartDraw(this.jumpPoint, this.player.transform);
             },
             /*MorphHuntStory.Start end.*/
-
-            /*MorphHuntStory.Guide start.*/
-            Guide: function (target) {
-if ( TRACE ) { TRACE( "MorphHuntStory#Guide", this ); }
-
-                if (UnityEngine.Object.op_Implicit(TurtorialArrow.Instance)) {
-                    TurtorialArrow.Instance.StartDraw(target, this.player.transform);
-                }
-            },
-            /*MorphHuntStory.Guide end.*/
 
             /*MorphHuntStory.Update start.*/
             Update: function () {
 if ( TRACE ) { TRACE( "MorphHuntStory#Update", this ); }
 
-                if (this.step === MorphHuntStory.Step.Controls) {
+                if (this.complete || this.guidedJumpDone) {
+                    return;
+                }
+                if (!this.guideStarted) {
                     if (UnityEngine.Object.op_Implicit(ControlsTutorial.Instance) && !ControlsTutorial.Instance.Done) {
                         return;
                     }
-                    this.step = MorphHuntStory.Step.FindElevator;
-                    this.storyText.Show(this.introText);
-                    this.arrow.gameObject.SetActive(true);
-                    this.Guide(this.platform);
-                } else if (this.step === MorphHuntStory.Step.FindElevator) {
-                    this.arrow.localPosition = this.arrowRest.$clone().add( pc.Vec3.UP.clone().clone().scale( (0.55 * Math.sin(UnityEngine.Time.time * 3.0)) ) );
-                    var local = this.platform.InverseTransformPoint(this.player.transform.position);
-                    if (Math.abs(local.x) <= 2.35 && Math.abs(local.z) <= 2.35 && local.y >= -0.5 && local.y <= 1.3) {
-                        this.step = MorphHuntStory.Step.Riding;
-                        this.riderOffset = new pc.Vec3( local.x, 0.05, local.z );
-                        this.elapsed = 0;
-                        this.player.InputEnabled = false;
-                        this.arrow.gameObject.SetActive(false);
-                        this.storyText.Show(this.foundText);
-                        this.Guide(this.pickup);
-                    }
-                } else if (this.step === MorphHuntStory.Step.Riding) {
-                    this.elapsed += UnityEngine.Time.deltaTime;
-                    var t = Math.max(0, Math.min(1, this.elapsed / UnityEngine.Mathf.Max(0.1, this.rideDuration)));
-                    this.platform.position = new pc.Vec3().lerp( this.bottom, this.roofLanding.position, pc.math.smoothstep(0, 1, t) );
-                    var stance = new pc.Vec3().lerp( this.riderOffset, pc.Vec3.UP.clone().clone().scale( 0.05 ), t );
-                    this.player.SetPosition(this.platform.TransformPoint$1(stance));
-                    if (t < 1) {
-                        return;
-                    }
-                    this.step = MorphHuntStory.Step.FacingMorph;
-                    this.player.InputEnabled = true;
-                    this.look.LookTowards(this.pickup.position, 0.65);
-                    this.storyText.Hide();
-                    if (UnityEngine.Object.op_Implicit(this.hand)) {
-                        this.hand.Point(this.pickup, pc.Vec3.UP.clone().clone().scale( 1.5 ));
-                    }
-                } else if (this.step === MorphHuntStory.Step.FacingMorph && !this.look.IsTurning) {
-                    this.storyText.Show(this.collectText);
-                    this.step = MorphHuntStory.Step.FindMorph;
-                } else if (this.step === MorphHuntStory.Step.FindMorph && this.player.transform.position.y < this.bottom.y + 5.0) {
-                    this.storyText.Hide();
-                    this.platform.position = this.bottom.$clone();
-                    this.arrow.gameObject.SetActive(true);
-                    if (UnityEngine.Object.op_Implicit(this.hand)) {
-                        this.hand.Hide();
-                    }
-                    this.step = MorphHuntStory.Step.FindElevator;
-                    this.Guide(this.platform);
+                    this.guideStarted = true;
+                    this.storyText.gameObject.SetActive(true);
+                    this.storyText.Show(this.challenge);
                 }
+                if (this.showingJumpPrompt && this.player.JumpCount > this.jumpCountAtPrompt) {
+                    this.guidedJumpDone = true;
+                    this.SetJumpPrompt(false);
+                    this.jumpPoint.gameObject.SetActive(false);
+                    TurtorialArrow.Instance.StartDraw(this.bee.transform, this.player.transform);
+                    return;
+                }
+                var hit = { v : new UnityEngine.RaycastHit() };
+                var ray = new UnityEngine.Ray.$ctor1(this.player.transform.position.$clone().add( pc.Vec3.UP.clone() ), pc.Vec3.DOWN.clone());
+                var grounded = this.player.IsGrounded();
+                var landed = grounded && this.track.Raycast(ray, hit, 1.4);
+                var nearJumpPoint = (this.player.transform.position.$clone().sub( this.jumpPoint.position )).lengthSq() <= this.jumpPromptRadius * this.jumpPromptRadius;
+                this.SetJumpPrompt(grounded && !landed && nearJumpPoint);
+                if (!grounded) {
+                    return;
+                }
+                if (landed === this.onTrack) {
+                    return;
+                }
+                this.onTrack = landed;
+                this.jumpPoint.gameObject.SetActive(!this.onTrack);
+                TurtorialArrow.Instance.StartDraw(this.onTrack ? this.bee.transform : this.jumpPoint, this.player.transform);
             },
             /*MorphHuntStory.Update end.*/
+
+            /*MorphHuntStory.SetJumpPrompt start.*/
+            SetJumpPrompt: function (show) {
+if ( TRACE ) { TRACE( "MorphHuntStory#SetJumpPrompt", this ); }
+
+                var tutorial = ControlsTutorial.Instance;
+                if (!UnityEngine.Object.op_Implicit(tutorial) || this.showingJumpPrompt === show) {
+                    return;
+                }
+                this.showingJumpPrompt = show;
+                if (show) {
+                    this.jumpCountAtPrompt = this.player.JumpCount;
+                    this.storyText.gameObject.SetActive(false);
+                    tutorial.ShowJumpPrompt();
+                } else {
+                    tutorial.Skip();
+                    this.storyText.Show(this.challenge);
+                }
+            },
+            /*MorphHuntStory.SetJumpPrompt end.*/
 
             /*MorphHuntStory.HandleCollected start.*/
             HandleCollected: function (collected) {
 if ( TRACE ) { TRACE( "MorphHuntStory#HandleCollected", this ); }
 
-                if (UnityEngine.MonoBehaviour.op_Inequality(collected, this.monster) || this.step === MorphHuntStory.Step.Complete) {
+                if (UnityEngine.MonoBehaviour.op_Inequality(collected, this.bee) || this.complete) {
                     return false;
                 }
-                this.step = MorphHuntStory.Step.Complete;
-                if (UnityEngine.Object.op_Implicit(this.hand)) {
-                    this.hand.Hide();
+                this.complete = true;
+                if (UnityEngine.Object.op_Implicit(ControlsTutorial.Instance) && !ControlsTutorial.Instance.Done) {
+                    ControlsTutorial.Instance.Skip();
                 }
+                this.jumpPoint.gameObject.SetActive(false);
                 if (UnityEngine.Object.op_Implicit(this.shine)) {
-                    this.shine.Play(this.pickup.position.$clone().add( pc.Vec3.UP.clone() ));
+                    this.shine.Play(this.bee.transform.position.$clone().add( pc.Vec3.UP.clone() ));
                 }
                 this.storyText.Hide();
-                this.unlockText.Show(this.unlockedText);
+                this.unlockText.gameObject.SetActive(true);
+                this.unlockText.Show("Morph Unlocked!");
                 this.StartCoroutine$1(this.FinishAfterPopup());
                 return false;
             },
@@ -3197,22 +3217,6 @@ if ( TRACE ) { TRACE( "MorphHuntStory#OnDestroy", this ); }
         }
     });
     /*MorphHuntStory end.*/
-
-    /*MorphHuntStory+Step start.*/
-    Bridge.define("MorphHuntStory.Step", {
-        $kind: 1006,
-        statics: {
-            fields: {
-                Controls: 0,
-                FindElevator: 1,
-                Riding: 2,
-                FacingMorph: 3,
-                FindMorph: 4,
-                Complete: 5
-            }
-        }
-    });
-    /*MorphHuntStory+Step end.*/
 
     /*MovingPlatform start.*/
     Bridge.define("MovingPlatform", {
@@ -5527,21 +5531,33 @@ if ( TRACE ) { TRACE( "TeleportPortal#TeleportRoutine", this ); }
         inherits: [UnityEngine.MonoBehaviour],
         statics: {
             fields: {
+                MaxTerrainSegments: 0,
                 Instance: null
+            },
+            ctors: {
+                init: function () {
+if ( TRACE ) { TRACE( "TurtorialArrow#init", this ); }
+
+                    this.MaxTerrainSegments = 64;
+                }
             }
         },
         fields: {
             lineRenderer: null,
             offset: null,
             minimumGuideHeight: 0,
+            guideTerrain: null,
             planetSegments: 0,
             positionDraws: null,
+            terrainPathValid: false,
             arc: null,
             currentTarget: null,
             characterTrans: null,
             character: null,
             active: false,
-            baseRotation: null
+            baseRotation: null,
+            roof: null,
+            upperStop: null
         },
         props: {
             Active: {
@@ -5602,14 +5618,35 @@ if ( TRACE ) { TRACE( "TurtorialArrow#StartDraw", this ); }
                 this.active = true;
                 this.enabled = true;
                 this.currentTarget = target;
+                this.roof = null;
+                this.upperStop = null;
+                this.transform.rotation = this.baseRotation.$clone();
+                this.terrainPathValid = false;
                 this.characterTrans = start;
                 this.character = UnityEngine.Object.op_Implicit(start) ? start.GetComponent(FMCharacter) : null;
             },
             /*TurtorialArrow.StartDraw end.*/
 
-            /*TurtorialArrow.Update start.*/
-            Update: function () {
-if ( TRACE ) { TRACE( "TurtorialArrow#Update", this ); }
+            /*TurtorialArrow.StartRoofGuide start.*/
+            StartRoofGuide: function (target, start, stop, roofCollider) {
+if ( TRACE ) { TRACE( "TurtorialArrow#StartRoofGuide", this ); }
+
+                this.StartDraw(target, start);
+                this.roof = roofCollider;
+                this.upperStop = stop;
+                if (UnityEngine.Object.op_Implicit(stop)) {
+                    // A fixed tilt gives the vertical lift segment width as well as the flat rooftop segment.
+                    var heading = pc.Vec3.projectOnPlane( target.position.$clone().sub( stop.position ), pc.Vec3.UP.clone() ).clone().normalize().$clone();
+                    var normal = this.baseRotation.transformVector( new pc.Vec3( 0, 0, 1 ) );
+                    var tilt = normal.y < 0.0 ? heading.$clone() : heading.$clone().scale( -1 );
+                    this.transform.rotation = new pc.Quat().fromToQuaternion( normal, (normal.$clone().add( tilt )).clone().normalize() ).clone().mul( this.baseRotation );
+                }
+            },
+            /*TurtorialArrow.StartRoofGuide end.*/
+
+            /*TurtorialArrow.LateUpdate start.*/
+            LateUpdate: function () {
+if ( TRACE ) { TRACE( "TurtorialArrow#LateUpdate", this ); }
 
                 if (UnityEngine.Component.op_Equality(this.lineRenderer, null)) {
                     return;
@@ -5619,7 +5656,13 @@ if ( TRACE ) { TRACE( "TurtorialArrow#Update", this ); }
                     return;
                 }
 
+                if (UnityEngine.Object.op_Implicit(this.roof)) {
+                    this.DrawRoofGuide();
+                    return;
+                }
+
                 if (UnityEngine.Object.op_Implicit(this.character) && this.character.IsOnPlanet && this.character.PlanetRadius > 0) {
+                    this.terrainPathValid = false;
                     var c = this.character.PlanetCenter.$clone();
                     var r = this.character.PlanetRadius + this.offset.y;
                     var a = (this.characterTrans.position.$clone().sub( c )).clone().normalize().$clone();
@@ -5641,14 +5684,64 @@ if ( TRACE ) { TRACE( "TurtorialArrow#Update", this ); }
                 }
 
                 this.transform.rotation = this.baseRotation.$clone();
-                this.lineRenderer.positionCount = this.positionDraws.length;
-                this.positionDraws[0] = this.characterTrans.position.$clone().add( this.offset );
-                this.positionDraws[1] = this.currentTarget.position.$clone().add( this.offset );
-                this.positionDraws[0].y = UnityEngine.Mathf.Max(this.positionDraws[0].y, this.minimumGuideHeight);
-                this.positionDraws[1].y = UnityEngine.Mathf.Max(this.positionDraws[1].y, this.minimumGuideHeight);
-                this.lineRenderer.SetPositions(this.positionDraws);
+                var start = this.characterTrans.position.$clone().add( this.offset );
+                var end = this.currentTarget.position.$clone().add( this.offset );
+                start.y = UnityEngine.Mathf.Max(start.y, this.minimumGuideHeight);
+                end.y = UnityEngine.Mathf.Max(end.y, this.minimumGuideHeight);
+                if (UnityEngine.Object.op_Implicit(this.guideTerrain) && this.terrainPathValid && pc.Vec3.equals( start, this.positionDraws[0] ) && pc.Vec3.equals( end, this.positionDraws[1] )) {
+                    return;
+                }
+                this.positionDraws[0] = start.$clone();
+                this.positionDraws[1] = end.$clone();
+                if (!UnityEngine.Object.op_Implicit(this.guideTerrain)) {
+                    this.lineRenderer.positionCount = 2;
+                    this.lineRenderer.SetPositions(this.positionDraws);
+                    return;
+                }
+
+                var segments = Math.max(1, Math.min(Math.ceil(pc.Vec3.distance( start, end ) / 1.5), TurtorialArrow.MaxTerrainSegments));
+                var bounds = this.guideTerrain.bounds;
+                var rayHeight = bounds.max.y + 1.0;
+                this.lineRenderer.positionCount = (segments + 1) | 0;
+                for (var i1 = 0; i1 <= segments; i1 = (i1 + 1) | 0) {
+                    var point = new pc.Vec3().lerp( start, end, i1 / segments );
+                    var hit = { v : new UnityEngine.RaycastHit() };
+                    var ray = new UnityEngine.Ray.$ctor1(new pc.Vec3( point.x, rayHeight, point.z ), pc.Vec3.DOWN.clone());
+                    if (this.guideTerrain.Raycast(ray, hit, bounds.halfExtents.$clone().scale( 2 ).y + 2.0)) {
+                        point.y = UnityEngine.Mathf.Max(point.y, hit.v.point.y + UnityEngine.Mathf.Max(0.2, this.offset.y));
+                    }
+                    this.lineRenderer.SetPosition(i1, point);
+                }
+                this.terrainPathValid = true;
             },
-            /*TurtorialArrow.Update end.*/
+            /*TurtorialArrow.LateUpdate end.*/
+
+            /*TurtorialArrow.DrawRoofGuide start.*/
+            DrawRoofGuide: function () {
+if ( TRACE ) { TRACE( "TurtorialArrow#DrawRoofGuide", this ); }
+
+                var clearance = pc.Vec3.UP.clone().clone().scale( 0.7 );
+                var start = this.characterTrans.position.$clone().add( clearance );
+                var end = this.currentTarget.position.$clone().add( clearance );
+                var landing = UnityEngine.Object.op_Implicit(this.upperStop) ? this.upperStop.position.$clone().add( clearance ) : start.$clone();
+                var first = UnityEngine.Object.op_Implicit(this.upperStop) && pc.Vec3.distance( start, landing ) > 0.1 ? 1 : 0;
+                var segments = Math.max(1, Math.min(Math.ceil(pc.Vec3.distance( landing, end )), TurtorialArrow.MaxTerrainSegments));
+                this.lineRenderer.positionCount = (((first + segments) | 0) + 1) | 0;
+                if (first === 1) {
+                    this.lineRenderer.SetPosition(0, start);
+                }
+                var bounds = this.roof.bounds;
+                for (var i = 0; i <= segments; i = (i + 1) | 0) {
+                    var point = new pc.Vec3().lerp( landing, end, i / segments );
+                    var ray = new UnityEngine.Ray.$ctor1(new pc.Vec3( point.x, bounds.max.y + 1.0, point.z ), pc.Vec3.DOWN.clone());
+                    var hit = { v : new UnityEngine.RaycastHit() };
+                    if (this.roof.Raycast(ray, hit, bounds.halfExtents.$clone().scale( 2 ).y + 2.0)) {
+                        point.y = UnityEngine.Mathf.Max(point.y, hit.v.point.y + clearance.y);
+                    }
+                    this.lineRenderer.SetPosition(((first + i) | 0), point);
+                }
+            },
+            /*TurtorialArrow.DrawRoofGuide end.*/
 
             /*TurtorialArrow.StopDraw start.*/
             StopDraw: function () {
@@ -5969,12 +6062,16 @@ if ( TRACE ) { TRACE( "PopupSuggestPanel#BoostRadar", this ); }
     var $m = Bridge.setMetadata,
         $n = ["System","UnityEngine","System.Collections.Generic","System.Collections","UnityEngine.UI","UnityEngine.EventSystems","TMPro"];
 
+    /*Billboard start.*/
+    $m("Billboard", function () { return {"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"LateUpdate","t":8,"sn":"LateUpdate","rt":$n[0].Void},{"a":1,"n":"Start","t":8,"sn":"Start","rt":$n[0].Void},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"bobAmplitude","t":4,"rt":$n[0].Single,"sn":"bobAmplitude","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"bobPeriod","t":4,"rt":$n[0].Single,"sn":"bobPeriod","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"cameraTransform","t":4,"rt":$n[1].Transform,"sn":"cameraTransform"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"distanceToBillborad","t":4,"rt":$n[0].Single,"sn":"distanceToBillborad","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"hasRestPosition","t":4,"rt":$n[0].Boolean,"sn":"hasRestPosition","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"restPosition","t":4,"rt":$n[1].Vector3,"sn":"restPosition"},{"a":1,"n":"sqrDistance","t":4,"rt":$n[0].Single,"sn":"sqrDistance","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}}]}; }, $n);
+    /*Billboard end.*/
+
     /*CharacterFootstep start.*/
     $m("CharacterFootstep", function () { return {"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"Start","t":8,"sn":"Start","rt":$n[0].Void},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"audioSource","t":4,"rt":FMAudio,"sn":"audioSource"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"ecmCharacter","t":4,"rt":FMCharacter,"sn":"ecmCharacter"},{"a":1,"n":"remainingToNextStep","t":4,"rt":$n[0].Single,"sn":"remainingToNextStep","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"speed","t":4,"rt":$n[0].Single,"sn":"speed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}}]}; }, $n);
     /*CharacterFootstep end.*/
 
     /*ControlsTutorial start.*/
-    $m("ControlsTutorial", function () { return {"nested":[ControlsTutorial.Step],"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"Awake","t":8,"sn":"Awake","rt":$n[0].Void},{"a":1,"n":"Begin","t":8,"pi":[{"n":"s","pt":ControlsTutorial.Step,"ps":0}],"sn":"Begin","rt":$n[0].Void,"p":[ControlsTutorial.Step]},{"a":1,"n":"Finish","t":8,"pi":[{"n":"next","pt":ControlsTutorial.Step,"ps":0}],"sn":"Finish","rt":$n[0].Void,"p":[ControlsTutorial.Step]},{"a":1,"n":"LateUpdate","t":8,"sn":"LateUpdate","rt":$n[0].Void},{"a":1,"n":"OnDestroy","t":8,"sn":"OnDestroy","rt":$n[0].Void},{"a":2,"n":"Skip","t":8,"sn":"Skip","rt":$n[0].Void},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"a":2,"n":"Done","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_Done","t":8,"rt":$n[0].Boolean,"fg":"Done","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"Done"},{"a":2,"n":"Instance","is":true,"t":16,"rt":ControlsTutorial,"g":{"a":2,"n":"get_Instance","t":8,"rt":ControlsTutorial,"fg":"Instance","is":true},"s":{"a":1,"n":"set_Instance","t":8,"p":[ControlsTutorial],"rt":$n[0].Void,"fs":"Instance","is":true},"fn":"Instance"},{"a":1,"n":"canvas","t":4,"rt":$n[1].Canvas,"sn":"canvas"},{"a":1,"n":"clock","t":4,"rt":$n[0].Single,"sn":"clock","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.HeaderAttribute("UI (tutorial canvas)"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"hand","t":4,"rt":$n[1].RectTransform,"sn":"hand"},{"a":1,"n":"handScale","t":4,"rt":$n[1].Vector3,"sn":"handScale"},{"at":[new UnityEngine.HeaderAttribute("HUD targets"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"joystickRing","t":4,"rt":$n[1].RectTransform,"sn":"joystickRing"},{"at":[new UnityEngine.TooltipAttribute("Joystick swipe length, in canvas units (scaled with the canvas)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"joystickSwipe","t":4,"rt":$n[0].Single,"sn":"joystickSwipe","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"jumpButton","t":4,"rt":$n[1].RectTransform,"sn":"jumpButton"},{"a":1,"n":"jumpStart","t":4,"rt":$n[0].Int32,"sn":"jumpStart","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.TooltipAttribute("Off: the tutorial ends after the move step (the Jump button is hidden)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"jumpStep","t":4,"rt":$n[0].Boolean,"sn":"jumpStep","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"jumpText","t":4,"rt":$n[0].String,"sn":"jumpText"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"jumps","t":4,"rt":$n[0].Int32,"sn":"jumps","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"look","t":4,"rt":FM3rdInput,"sn":"look"},{"at":[new UnityEngine.HeaderAttribute("Goals"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"lookDegrees","t":4,"rt":$n[0].Single,"sn":"lookDegrees","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"lookStart","t":4,"rt":$n[0].Single,"sn":"lookStart","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"moveDistance","t":4,"rt":$n[0].Single,"sn":"moveDistance","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"moveStart","t":4,"rt":$n[0].Single,"sn":"moveStart","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"moveText","t":4,"rt":$n[0].String,"sn":"moveText"},{"a":1,"n":"nextStep","t":4,"rt":ControlsTutorial.Step,"sn":"nextStep","box":function ($v) { return Bridge.box($v, ControlsTutorial.Step, System.Enum.toStringFn(ControlsTutorial.Step));}},{"at":[new UnityEngine.HeaderAttribute("Player"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"player","t":4,"rt":FMCharacter,"sn":"player"},{"at":[new UnityEngine.HeaderAttribute("Timing"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"startDelay","t":4,"rt":$n[0].Single,"sn":"startDelay","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"step","t":4,"rt":ControlsTutorial.Step,"sn":"step","box":function ($v) { return Bridge.box($v, ControlsTutorial.Step, System.Enum.toStringFn(ControlsTutorial.Step));}},{"a":1,"n":"stepClock","t":4,"rt":$n[0].Single,"sn":"stepClock","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"stepGap","t":4,"rt":$n[0].Single,"sn":"stepGap","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"swipeDuration","t":4,"rt":$n[0].Single,"sn":"swipeDuration","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"text","t":4,"rt":StoryTextView,"sn":"text"},{"at":[new UnityEngine.TooltipAttribute("View swipe goes back and forth between these two markers."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"viewFrom","t":4,"rt":$n[1].RectTransform,"sn":"viewFrom"},{"at":[new UnityEngine.HeaderAttribute("Texts"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"viewText","t":4,"rt":$n[0].String,"sn":"viewText"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"viewTo","t":4,"rt":$n[1].RectTransform,"sn":"viewTo"},{"a":1,"backing":true,"n":"<Instance>k__BackingField","is":true,"t":4,"rt":ControlsTutorial,"sn":"Instance"}]}; }, $n);
+    $m("ControlsTutorial", function () { return {"nested":[ControlsTutorial.Step],"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"Awake","t":8,"sn":"Awake","rt":$n[0].Void},{"a":1,"n":"Begin","t":8,"pi":[{"n":"s","pt":ControlsTutorial.Step,"ps":0}],"sn":"Begin","rt":$n[0].Void,"p":[ControlsTutorial.Step]},{"a":1,"n":"Finish","t":8,"pi":[{"n":"next","pt":ControlsTutorial.Step,"ps":0}],"sn":"Finish","rt":$n[0].Void,"p":[ControlsTutorial.Step]},{"a":1,"n":"LateUpdate","t":8,"sn":"LateUpdate","rt":$n[0].Void},{"a":1,"n":"OnDestroy","t":8,"sn":"OnDestroy","rt":$n[0].Void},{"a":2,"n":"ShowJumpPrompt","t":8,"sn":"ShowJumpPrompt","rt":$n[0].Void},{"a":2,"n":"Skip","t":8,"sn":"Skip","rt":$n[0].Void},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"a":2,"n":"Done","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_Done","t":8,"rt":$n[0].Boolean,"fg":"Done","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"Done"},{"a":2,"n":"Instance","is":true,"t":16,"rt":ControlsTutorial,"g":{"a":2,"n":"get_Instance","t":8,"rt":ControlsTutorial,"fg":"Instance","is":true},"s":{"a":1,"n":"set_Instance","t":8,"p":[ControlsTutorial],"rt":$n[0].Void,"fs":"Instance","is":true},"fn":"Instance"},{"a":1,"n":"canvas","t":4,"rt":$n[1].Canvas,"sn":"canvas"},{"a":1,"n":"clock","t":4,"rt":$n[0].Single,"sn":"clock","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.HeaderAttribute("UI (tutorial canvas)"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"hand","t":4,"rt":$n[1].RectTransform,"sn":"hand"},{"a":1,"n":"handScale","t":4,"rt":$n[1].Vector3,"sn":"handScale"},{"at":[new UnityEngine.HeaderAttribute("HUD targets"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"joystickRing","t":4,"rt":$n[1].RectTransform,"sn":"joystickRing"},{"at":[new UnityEngine.TooltipAttribute("Joystick swipe length, in canvas units (scaled with the canvas)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"joystickSwipe","t":4,"rt":$n[0].Single,"sn":"joystickSwipe","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"jumpButton","t":4,"rt":$n[1].RectTransform,"sn":"jumpButton"},{"a":1,"n":"jumpStart","t":4,"rt":$n[0].Int32,"sn":"jumpStart","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.TooltipAttribute("Off: the tutorial ends after the move step (the Jump button is hidden)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"jumpStep","t":4,"rt":$n[0].Boolean,"sn":"jumpStep","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"jumpText","t":4,"rt":$n[0].String,"sn":"jumpText"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"jumps","t":4,"rt":$n[0].Int32,"sn":"jumps","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"look","t":4,"rt":FM3rdInput,"sn":"look"},{"at":[new UnityEngine.HeaderAttribute("Goals"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"lookDegrees","t":4,"rt":$n[0].Single,"sn":"lookDegrees","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"lookStart","t":4,"rt":$n[0].Single,"sn":"lookStart","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"moveDistance","t":4,"rt":$n[0].Single,"sn":"moveDistance","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"moveStart","t":4,"rt":$n[0].Single,"sn":"moveStart","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"moveText","t":4,"rt":$n[0].String,"sn":"moveText"},{"a":1,"n":"nextStep","t":4,"rt":ControlsTutorial.Step,"sn":"nextStep","box":function ($v) { return Bridge.box($v, ControlsTutorial.Step, System.Enum.toStringFn(ControlsTutorial.Step));}},{"at":[new UnityEngine.HeaderAttribute("Player"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"player","t":4,"rt":FMCharacter,"sn":"player"},{"at":[new UnityEngine.HeaderAttribute("Timing"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"startDelay","t":4,"rt":$n[0].Single,"sn":"startDelay","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"step","t":4,"rt":ControlsTutorial.Step,"sn":"step","box":function ($v) { return Bridge.box($v, ControlsTutorial.Step, System.Enum.toStringFn(ControlsTutorial.Step));}},{"a":1,"n":"stepClock","t":4,"rt":$n[0].Single,"sn":"stepClock","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"stepGap","t":4,"rt":$n[0].Single,"sn":"stepGap","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"swipeDuration","t":4,"rt":$n[0].Single,"sn":"swipeDuration","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"text","t":4,"rt":StoryTextView,"sn":"text"},{"at":[new UnityEngine.TooltipAttribute("View swipe goes back and forth between these two markers."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"viewFrom","t":4,"rt":$n[1].RectTransform,"sn":"viewFrom"},{"at":[new UnityEngine.HeaderAttribute("Texts"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"viewText","t":4,"rt":$n[0].String,"sn":"viewText"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"viewTo","t":4,"rt":$n[1].RectTransform,"sn":"viewTo"},{"a":1,"backing":true,"n":"<Instance>k__BackingField","is":true,"t":4,"rt":ControlsTutorial,"sn":"Instance"}]}; }, $n);
     /*ControlsTutorial end.*/
 
     /*ControlsTutorial+Step start.*/
@@ -6022,12 +6119,8 @@ if ( TRACE ) { TRACE( "PopupSuggestPanel#BoostRadar", this ); }
     /*MonsterSO end.*/
 
     /*MorphHuntStory start.*/
-    $m("MorphHuntStory", function () { return {"nested":[MorphHuntStory.Step],"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"Awake","t":8,"sn":"Awake","rt":$n[0].Void},{"a":1,"n":"FinishAfterPopup","t":8,"sn":"FinishAfterPopup","rt":$n[3].IEnumerator},{"a":1,"n":"Guide","t":8,"pi":[{"n":"target","pt":$n[1].Transform,"ps":0}],"sn":"Guide","rt":$n[0].Void,"p":[$n[1].Transform]},{"a":2,"n":"HandleCollected","t":8,"pi":[{"n":"collected","pt":HiddenMonster,"ps":0}],"sn":"HandleCollected","rt":$n[0].Boolean,"p":[HiddenMonster],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"OnDestroy","t":8,"sn":"OnDestroy","rt":$n[0].Void},{"a":1,"n":"Start","t":8,"sn":"Start","rt":$n[0].Void},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"a":2,"n":"Instance","is":true,"t":16,"rt":MorphHuntStory,"g":{"a":2,"n":"get_Instance","t":8,"rt":MorphHuntStory,"fg":"Instance","is":true},"s":{"a":1,"n":"set_Instance","t":8,"p":[MorphHuntStory],"rt":$n[0].Void,"fs":"Instance","is":true},"fn":"Instance"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"arrow","t":4,"rt":$n[1].Transform,"sn":"arrow"},{"a":1,"n":"arrowRest","t":4,"rt":$n[1].Vector3,"sn":"arrowRest"},{"a":1,"n":"bottom","t":4,"rt":$n[1].Vector3,"sn":"bottom"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"choices","t":4,"rt":System.Array.type(MonsterSO),"sn":"choices"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"collectText","t":4,"rt":$n[0].String,"sn":"collectText"},{"a":1,"n":"elapsed","t":4,"rt":$n[0].Single,"sn":"elapsed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"foundText","t":4,"rt":$n[0].String,"sn":"foundText"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"hand","t":4,"rt":PointerHand,"sn":"hand"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"introText","t":4,"rt":$n[0].String,"sn":"introText"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"look","t":4,"rt":FM3rdInput,"sn":"look"},{"a":1,"n":"monster","t":4,"rt":HiddenMonster,"sn":"monster"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"pickup","t":4,"rt":$n[1].Transform,"sn":"pickup"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"platform","t":4,"rt":$n[1].Transform,"sn":"platform"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"player","t":4,"rt":FMCharacter,"sn":"player"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"rideDuration","t":4,"rt":$n[0].Single,"sn":"rideDuration","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"riderOffset","t":4,"rt":$n[1].Vector3,"sn":"riderOffset"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"roofLanding","t":4,"rt":$n[1].Transform,"sn":"roofLanding"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"shine","t":4,"rt":ShineBurst,"sn":"shine"},{"a":1,"n":"step","t":4,"rt":MorphHuntStory.Step,"sn":"step","box":function ($v) { return Bridge.box($v, MorphHuntStory.Step, System.Enum.toStringFn(MorphHuntStory.Step));}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"storyText","t":4,"rt":StoryTextView,"sn":"storyText"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"unlockText","t":4,"rt":StoryTextView,"sn":"unlockText"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"unlockedText","t":4,"rt":$n[0].String,"sn":"unlockedText"},{"a":1,"backing":true,"n":"<Instance>k__BackingField","is":true,"t":4,"rt":MorphHuntStory,"sn":"Instance"}]}; }, $n);
+    $m("MorphHuntStory", function () { return {"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"Awake","t":8,"sn":"Awake","rt":$n[0].Void},{"a":1,"n":"FinishAfterPopup","t":8,"sn":"FinishAfterPopup","rt":$n[3].IEnumerator},{"a":2,"n":"HandleCollected","t":8,"pi":[{"n":"collected","pt":HiddenMonster,"ps":0}],"sn":"HandleCollected","rt":$n[0].Boolean,"p":[HiddenMonster],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"OnDestroy","t":8,"sn":"OnDestroy","rt":$n[0].Void},{"a":1,"n":"SetJumpPrompt","t":8,"pi":[{"n":"show","pt":$n[0].Boolean,"ps":0}],"sn":"SetJumpPrompt","rt":$n[0].Void,"p":[$n[0].Boolean]},{"a":1,"n":"Start","t":8,"sn":"Start","rt":$n[0].Void},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"a":2,"n":"Instance","is":true,"t":16,"rt":MorphHuntStory,"g":{"a":2,"n":"get_Instance","t":8,"rt":MorphHuntStory,"fg":"Instance","is":true},"s":{"a":1,"n":"set_Instance","t":8,"p":[MorphHuntStory],"rt":$n[0].Void,"fs":"Instance","is":true},"fn":"Instance"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"bee","t":4,"rt":HiddenMonster,"sn":"bee"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"challenge","t":4,"rt":$n[0].String,"sn":"challenge"},{"a":1,"n":"complete","t":4,"rt":$n[0].Boolean,"sn":"complete","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"guideStarted","t":4,"rt":$n[0].Boolean,"sn":"guideStarted","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"guidedJumpDone","t":4,"rt":$n[0].Boolean,"sn":"guidedJumpDone","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"jumpCountAtPrompt","t":4,"rt":$n[0].Int32,"sn":"jumpCountAtPrompt","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"jumpPoint","t":4,"rt":$n[1].Transform,"sn":"jumpPoint"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"jumpPromptRadius","t":4,"rt":$n[0].Single,"sn":"jumpPromptRadius","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"look","t":4,"rt":FM3rdInput,"sn":"look"},{"a":1,"n":"onTrack","t":4,"rt":$n[0].Boolean,"sn":"onTrack","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.SerializeFieldAttribute(),new UnityEngine.TooltipAttribute("Opening camera yaw (X) and pitch (Y), in degrees.")],"a":1,"n":"openingView","t":4,"rt":$n[1].Vector2,"sn":"openingView"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"player","t":4,"rt":FMCharacter,"sn":"player"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"shine","t":4,"rt":ShineBurst,"sn":"shine"},{"a":1,"n":"showingJumpPrompt","t":4,"rt":$n[0].Boolean,"sn":"showingJumpPrompt","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"storyText","t":4,"rt":StoryTextView,"sn":"storyText"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"track","t":4,"rt":$n[1].Collider,"sn":"track"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"unlockText","t":4,"rt":StoryTextView,"sn":"unlockText"},{"a":1,"backing":true,"n":"<Instance>k__BackingField","is":true,"t":4,"rt":MorphHuntStory,"sn":"Instance"}]}; }, $n);
     /*MorphHuntStory end.*/
-
-    /*MorphHuntStory+Step start.*/
-    $m("MorphHuntStory.Step", function () { return {"td":MorphHuntStory,"att":259,"a":1,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"Complete","is":true,"t":4,"rt":MorphHuntStory.Step,"sn":"Complete","box":function ($v) { return Bridge.box($v, MorphHuntStory.Step, System.Enum.toStringFn(MorphHuntStory.Step));}},{"a":2,"n":"Controls","is":true,"t":4,"rt":MorphHuntStory.Step,"sn":"Controls","box":function ($v) { return Bridge.box($v, MorphHuntStory.Step, System.Enum.toStringFn(MorphHuntStory.Step));}},{"a":2,"n":"FacingMorph","is":true,"t":4,"rt":MorphHuntStory.Step,"sn":"FacingMorph","box":function ($v) { return Bridge.box($v, MorphHuntStory.Step, System.Enum.toStringFn(MorphHuntStory.Step));}},{"a":2,"n":"FindElevator","is":true,"t":4,"rt":MorphHuntStory.Step,"sn":"FindElevator","box":function ($v) { return Bridge.box($v, MorphHuntStory.Step, System.Enum.toStringFn(MorphHuntStory.Step));}},{"a":2,"n":"FindMorph","is":true,"t":4,"rt":MorphHuntStory.Step,"sn":"FindMorph","box":function ($v) { return Bridge.box($v, MorphHuntStory.Step, System.Enum.toStringFn(MorphHuntStory.Step));}},{"a":2,"n":"Riding","is":true,"t":4,"rt":MorphHuntStory.Step,"sn":"Riding","box":function ($v) { return Bridge.box($v, MorphHuntStory.Step, System.Enum.toStringFn(MorphHuntStory.Step));}}]}; }, $n);
-    /*MorphHuntStory+Step end.*/
 
     /*MovingPlatform start.*/
     $m("MovingPlatform", function () { return {"att":1048577,"a":2,"at":[new UnityEngine.RequireComponent.ctor(UnityEngine.Rigidbody)],"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"Awake","t":8,"sn":"Awake","rt":$n[0].Void},{"a":1,"n":"FixedUpdate","t":8,"sn":"FixedUpdate","rt":$n[0].Void},{"a":1,"n":"body","t":4,"rt":$n[1].Rigidbody,"sn":"body"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"destination","t":4,"rt":$n[1].Transform,"sn":"destination"},{"a":1,"n":"origin","t":4,"rt":$n[1].Vector3,"sn":"origin"},{"a":1,"n":"returning","t":4,"rt":$n[0].Boolean,"sn":"returning","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"speed","t":4,"rt":$n[0].Single,"sn":"speed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}}]}; }, $n);
@@ -6076,16 +6169,12 @@ if ( TRACE ) { TRACE( "PopupSuggestPanel#BoostRadar", this ); }
     /*TeleportPortal end.*/
 
     /*TurtorialArrow start.*/
-    $m("TurtorialArrow", function () { return {"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"Awake","t":8,"sn":"Awake","rt":$n[0].Void},{"a":1,"n":"OnDestroy","t":8,"sn":"OnDestroy","rt":$n[0].Void},{"a":2,"n":"StartDraw","t":8,"pi":[{"n":"target","pt":$n[1].Transform,"ps":0},{"n":"start","pt":$n[1].Transform,"ps":1}],"sn":"StartDraw","rt":$n[0].Void,"p":[$n[1].Transform,$n[1].Transform]},{"a":2,"n":"StopDraw","t":8,"sn":"StopDraw","rt":$n[0].Void},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"a":2,"n":"Active","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_Active","t":8,"rt":$n[0].Boolean,"fg":"Active","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"Active"},{"a":2,"n":"CurrentTarget","t":16,"rt":$n[1].Transform,"g":{"a":2,"n":"get_CurrentTarget","t":8,"rt":$n[1].Transform,"fg":"CurrentTarget"},"fn":"CurrentTarget"},{"a":2,"n":"Instance","is":true,"t":4,"rt":TurtorialArrow,"sn":"Instance"},{"a":1,"n":"active","t":4,"rt":$n[0].Boolean,"sn":"active","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"arc","t":4,"rt":System.Array.type(UnityEngine.Vector3),"sn":"arc"},{"a":1,"n":"baseRotation","t":4,"rt":$n[1].Quaternion,"sn":"baseRotation"},{"a":1,"n":"character","t":4,"rt":FMCharacter,"sn":"character"},{"a":1,"n":"characterTrans","t":4,"rt":$n[1].Transform,"sn":"characterTrans"},{"a":1,"n":"currentTarget","t":4,"rt":$n[1].Transform,"sn":"currentTarget"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"lineRenderer","t":4,"rt":$n[1].LineRenderer,"sn":"lineRenderer"},{"at":[new UnityEngine.TooltipAttribute("The guide stays visible above the pool when the player is wading."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"minimumGuideHeight","t":4,"rt":$n[0].Single,"sn":"minimumGuideHeight","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"offset","t":4,"rt":$n[1].Vector3,"sn":"offset"},{"at":[new UnityEngine.TooltipAttribute("Points used for the arc on a planet."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"planetSegments","t":4,"rt":$n[0].Int32,"sn":"planetSegments","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"positionDraws","t":4,"rt":System.Array.type(UnityEngine.Vector3),"sn":"positionDraws","ro":true}]}; }, $n);
+    $m("TurtorialArrow", function () { return {"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"Awake","t":8,"sn":"Awake","rt":$n[0].Void},{"a":1,"n":"DrawRoofGuide","t":8,"sn":"DrawRoofGuide","rt":$n[0].Void},{"a":1,"n":"LateUpdate","t":8,"sn":"LateUpdate","rt":$n[0].Void},{"a":1,"n":"OnDestroy","t":8,"sn":"OnDestroy","rt":$n[0].Void},{"a":2,"n":"StartDraw","t":8,"pi":[{"n":"target","pt":$n[1].Transform,"ps":0},{"n":"start","pt":$n[1].Transform,"ps":1}],"sn":"StartDraw","rt":$n[0].Void,"p":[$n[1].Transform,$n[1].Transform]},{"a":2,"n":"StartRoofGuide","t":8,"pi":[{"n":"target","pt":$n[1].Transform,"ps":0},{"n":"start","pt":$n[1].Transform,"ps":1},{"n":"stop","pt":$n[1].Transform,"ps":2},{"n":"roofCollider","pt":$n[1].Collider,"ps":3}],"sn":"StartRoofGuide","rt":$n[0].Void,"p":[$n[1].Transform,$n[1].Transform,$n[1].Transform,$n[1].Collider]},{"a":2,"n":"StopDraw","t":8,"sn":"StopDraw","rt":$n[0].Void},{"a":2,"n":"Active","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_Active","t":8,"rt":$n[0].Boolean,"fg":"Active","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"Active"},{"a":2,"n":"CurrentTarget","t":16,"rt":$n[1].Transform,"g":{"a":2,"n":"get_CurrentTarget","t":8,"rt":$n[1].Transform,"fg":"CurrentTarget"},"fn":"CurrentTarget"},{"a":2,"n":"Instance","is":true,"t":4,"rt":TurtorialArrow,"sn":"Instance"},{"a":1,"n":"MaxTerrainSegments","is":true,"t":4,"rt":$n[0].Int32,"sn":"MaxTerrainSegments","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"active","t":4,"rt":$n[0].Boolean,"sn":"active","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"arc","t":4,"rt":System.Array.type(UnityEngine.Vector3),"sn":"arc"},{"a":1,"n":"baseRotation","t":4,"rt":$n[1].Quaternion,"sn":"baseRotation"},{"a":1,"n":"character","t":4,"rt":FMCharacter,"sn":"character"},{"a":1,"n":"characterTrans","t":4,"rt":$n[1].Transform,"sn":"characterTrans"},{"a":1,"n":"currentTarget","t":4,"rt":$n[1].Transform,"sn":"currentTarget"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"guideTerrain","t":4,"rt":$n[1].Collider,"sn":"guideTerrain"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"lineRenderer","t":4,"rt":$n[1].LineRenderer,"sn":"lineRenderer"},{"at":[new UnityEngine.TooltipAttribute("The guide stays visible above the pool when the player is wading."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"minimumGuideHeight","t":4,"rt":$n[0].Single,"sn":"minimumGuideHeight","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"offset","t":4,"rt":$n[1].Vector3,"sn":"offset"},{"at":[new UnityEngine.TooltipAttribute("Points used for the arc on a planet."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"planetSegments","t":4,"rt":$n[0].Int32,"sn":"planetSegments","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"positionDraws","t":4,"rt":System.Array.type(UnityEngine.Vector3),"sn":"positionDraws","ro":true},{"a":1,"n":"roof","t":4,"rt":$n[1].Collider,"sn":"roof"},{"a":1,"n":"terrainPathValid","t":4,"rt":$n[0].Boolean,"sn":"terrainPathValid","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"upperStop","t":4,"rt":$n[1].Transform,"sn":"upperStop"}]}; }, $n);
     /*TurtorialArrow end.*/
 
     /*LunaController start.*/
-    $m("LunaController", function () { return {"nested":[LunaController.MorphChoice],"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"Awake","t":8,"sn":"Awake","rt":$n[0].Void},{"a":2,"n":"ClickCTA","t":8,"sn":"ClickCTA","rt":$n[0].Void},{"a":1,"n":"EndAfterTime","t":8,"sn":"EndAfterTime","rt":$n[3].IEnumerator},{"a":2,"n":"MonsterFound","t":8,"pi":[{"n":"count","pt":$n[0].Int32,"ps":0}],"sn":"MonsterFound","rt":$n[0].Void,"p":[$n[0].Int32]},{"a":1,"n":"OnDestroy","t":8,"sn":"OnDestroy","rt":$n[0].Void},{"a":1,"n":"PatchMeshColliderUV","is":true,"t":8,"sn":"PatchMeshColliderUV","rt":$n[0].Void},{"a":2,"n":"Rewarded","is":true,"t":8,"pi":[{"n":"onReward","pt":Function,"ps":0}],"sn":"Rewarded","rt":$n[0].Void,"p":[Function]},{"a":2,"n":"ShowEndCard","t":8,"sn":"ShowEndCard","rt":$n[0].Void},{"a":2,"n":"ShowEndUI","t":8,"sn":"ShowEndUI","rt":$n[0].Void},{"a":1,"n":"Start","t":8,"sn":"Start","rt":$n[0].Void},{"a":2,"n":"Ended","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_Ended","t":8,"rt":$n[0].Boolean,"fg":"Ended","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"Ended"},{"a":2,"n":"Instance","is":true,"t":16,"rt":LunaController,"g":{"a":2,"n":"get_Instance","t":8,"rt":LunaController,"fg":"Instance","is":true},"s":{"a":1,"n":"set_Instance","t":8,"p":[LunaController],"rt":$n[0].Void,"fs":"Instance","is":true},"fn":"Instance"},{"at":[new UnityEngine.LunaPlaygroundAssetAttribute("BGM", 0, null)],"a":2,"n":"BGM","t":4,"rt":$n[1].AudioClip,"sn":"BGM"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"CTA","t":4,"rt":$n[2].List$1(UnityEngine.UI.Button),"sn":"CTA"},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Limit Time Play?", -1, null, false, null)],"a":2,"n":"LimitTimePlay","t":4,"rt":$n[0].Boolean,"sn":"LimitTimePlay","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Secret Morph", -1, null, false, null)],"a":2,"n":"SecretMorph","t":4,"rt":LunaController.MorphChoice,"sn":"SecretMorph","box":function ($v) { return Bridge.box($v, LunaController.MorphChoice, System.Enum.toStringFn(LunaController.MorphChoice));}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Time Play", -1, null, false, null)],"a":2,"n":"TimePlay","t":4,"rt":$n[0].Single,"sn":"TimePlay","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"endCard","t":4,"rt":$n[1].GameObject,"sn":"endCard"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"endUI","t":4,"rt":$n[1].GameObject,"sn":"endUI"},{"a":1,"n":"ended","t":4,"rt":$n[0].Boolean,"sn":"ended","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"musicSource","t":4,"rt":$n[1].AudioSource,"sn":"musicSource"},{"at":[new UnityEngine.SerializeFieldAttribute(),new UnityEngine.RangeAttribute(0.0, 1.0)],"a":1,"n":"musicVolume","t":4,"rt":$n[0].Single,"sn":"musicVolume","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"backing":true,"n":"<Instance>k__BackingField","is":true,"t":4,"rt":LunaController,"sn":"Instance"}]}; }, $n);
+    $m("LunaController", function () { return {"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"Awake","t":8,"sn":"Awake","rt":$n[0].Void},{"a":2,"n":"ClickCTA","t":8,"sn":"ClickCTA","rt":$n[0].Void},{"a":1,"n":"EndAfterTime","t":8,"sn":"EndAfterTime","rt":$n[3].IEnumerator},{"a":2,"n":"MonsterFound","t":8,"pi":[{"n":"count","pt":$n[0].Int32,"ps":0}],"sn":"MonsterFound","rt":$n[0].Void,"p":[$n[0].Int32]},{"a":1,"n":"OnDestroy","t":8,"sn":"OnDestroy","rt":$n[0].Void},{"a":1,"n":"PatchMeshColliderUV","is":true,"t":8,"sn":"PatchMeshColliderUV","rt":$n[0].Void},{"a":2,"n":"Rewarded","is":true,"t":8,"pi":[{"n":"onReward","pt":Function,"ps":0}],"sn":"Rewarded","rt":$n[0].Void,"p":[Function]},{"a":2,"n":"ShowEndCard","t":8,"sn":"ShowEndCard","rt":$n[0].Void},{"a":2,"n":"ShowEndUI","t":8,"sn":"ShowEndUI","rt":$n[0].Void},{"a":1,"n":"Start","t":8,"sn":"Start","rt":$n[0].Void},{"a":2,"n":"Ended","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_Ended","t":8,"rt":$n[0].Boolean,"fg":"Ended","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"Ended"},{"a":2,"n":"Instance","is":true,"t":16,"rt":LunaController,"g":{"a":2,"n":"get_Instance","t":8,"rt":LunaController,"fg":"Instance","is":true},"s":{"a":1,"n":"set_Instance","t":8,"p":[LunaController],"rt":$n[0].Void,"fs":"Instance","is":true},"fn":"Instance"},{"at":[new UnityEngine.LunaPlaygroundAssetAttribute("BGM", 0, null)],"a":2,"n":"BGM","t":4,"rt":$n[1].AudioClip,"sn":"BGM"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"CTA","t":4,"rt":$n[2].List$1(UnityEngine.UI.Button),"sn":"CTA"},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Limit Time Play?", -1, null, false, null)],"a":2,"n":"LimitTimePlay","t":4,"rt":$n[0].Boolean,"sn":"LimitTimePlay","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Time Play", -1, null, false, null)],"a":2,"n":"TimePlay","t":4,"rt":$n[0].Single,"sn":"TimePlay","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"endCard","t":4,"rt":$n[1].GameObject,"sn":"endCard"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"endUI","t":4,"rt":$n[1].GameObject,"sn":"endUI"},{"a":1,"n":"ended","t":4,"rt":$n[0].Boolean,"sn":"ended","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"musicSource","t":4,"rt":$n[1].AudioSource,"sn":"musicSource"},{"at":[new UnityEngine.SerializeFieldAttribute(),new UnityEngine.RangeAttribute(0.0, 1.0)],"a":1,"n":"musicVolume","t":4,"rt":$n[0].Single,"sn":"musicVolume","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"backing":true,"n":"<Instance>k__BackingField","is":true,"t":4,"rt":LunaController,"sn":"Instance"}]}; }, $n);
     /*LunaController end.*/
-
-    /*LunaController+MorphChoice start.*/
-    $m("LunaController.MorphChoice", function () { return {"td":LunaController,"att":258,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"HiddenCharacter10","is":true,"t":4,"rt":LunaController.MorphChoice,"sn":"HiddenCharacter10","box":function ($v) { return Bridge.box($v, LunaController.MorphChoice, System.Enum.toStringFn(LunaController.MorphChoice));}},{"a":2,"n":"HiddenCharacter11","is":true,"t":4,"rt":LunaController.MorphChoice,"sn":"HiddenCharacter11","box":function ($v) { return Bridge.box($v, LunaController.MorphChoice, System.Enum.toStringFn(LunaController.MorphChoice));}},{"a":2,"n":"HiddenCharacter12","is":true,"t":4,"rt":LunaController.MorphChoice,"sn":"HiddenCharacter12","box":function ($v) { return Bridge.box($v, LunaController.MorphChoice, System.Enum.toStringFn(LunaController.MorphChoice));}},{"a":2,"n":"HiddenCharacter28","is":true,"t":4,"rt":LunaController.MorphChoice,"sn":"HiddenCharacter28","box":function ($v) { return Bridge.box($v, LunaController.MorphChoice, System.Enum.toStringFn(LunaController.MorphChoice));}},{"a":2,"n":"HiddenCharacter29","is":true,"t":4,"rt":LunaController.MorphChoice,"sn":"HiddenCharacter29","box":function ($v) { return Bridge.box($v, LunaController.MorphChoice, System.Enum.toStringFn(LunaController.MorphChoice));}},{"a":2,"n":"HiddenCharacter30","is":true,"t":4,"rt":LunaController.MorphChoice,"sn":"HiddenCharacter30","box":function ($v) { return Bridge.box($v, LunaController.MorphChoice, System.Enum.toStringFn(LunaController.MorphChoice));}},{"a":2,"n":"HiddenCharacter34","is":true,"t":4,"rt":LunaController.MorphChoice,"sn":"HiddenCharacter34","box":function ($v) { return Bridge.box($v, LunaController.MorphChoice, System.Enum.toStringFn(LunaController.MorphChoice));}},{"a":2,"n":"HiddenCharacter7","is":true,"t":4,"rt":LunaController.MorphChoice,"sn":"HiddenCharacter7","box":function ($v) { return Bridge.box($v, LunaController.MorphChoice, System.Enum.toStringFn(LunaController.MorphChoice));}},{"a":2,"n":"HiddenCharacter8","is":true,"t":4,"rt":LunaController.MorphChoice,"sn":"HiddenCharacter8","box":function ($v) { return Bridge.box($v, LunaController.MorphChoice, System.Enum.toStringFn(LunaController.MorphChoice));}},{"a":2,"n":"HiddenCharacter9","is":true,"t":4,"rt":LunaController.MorphChoice,"sn":"HiddenCharacter9","box":function ($v) { return Bridge.box($v, LunaController.MorphChoice, System.Enum.toStringFn(LunaController.MorphChoice));}}]}; }, $n);
-    /*LunaController+MorphChoice end.*/
 
     /*BoostButton start.*/
     $m("BoostButton", function () { return {"att":1048705,"a":2,"m":[{"a":3,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"Activate","t":8,"sn":"Activate","rt":$n[0].Void},{"v":true,"a":3,"n":"Awake","t":8,"sn":"Awake","rt":$n[0].Void},{"ab":true,"a":3,"n":"Dispatch","t":8,"sn":"Dispatch","rt":$n[0].Void},{"a":1,"n":"OnClick","t":8,"sn":"OnClick","rt":$n[0].Void},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"a":1,"n":"activate","t":4,"rt":$n[0].Boolean,"sn":"activate","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"activeCount","t":4,"rt":$n[0].Int32,"sn":"activeCount","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":3,"n":"adIcon","t":4,"rt":$n[1].GameObject,"sn":"adIcon"},{"a":1,"n":"button","t":4,"rt":$n[4].Button,"sn":"button"},{"a":1,"n":"left","t":4,"rt":$n[0].Single,"sn":"left","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":3,"n":"slider","t":4,"rt":$n[4].Slider,"sn":"slider"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":3,"n":"txtObj","t":4,"rt":$n[1].GameObject,"sn":"txtObj"}]}; }, $n);

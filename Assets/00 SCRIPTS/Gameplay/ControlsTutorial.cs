@@ -53,6 +53,11 @@ public class ControlsTutorial : MonoBehaviour
 
     public bool Done { get { return step == Step.Done; } }
 
+    public void ShowJumpPrompt()
+    {
+        if (Done) Begin(Step.Jump);
+    }
+
     // The player went on without finishing (e.g. walked into the portal): stop the tutorial.
     public void Skip()
     {

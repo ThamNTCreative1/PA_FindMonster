@@ -9,8 +9,6 @@ public class LunaController : MonoBehaviour
 {
     public static LunaController Instance { get; private set; }
 
-    public enum MorphChoice { HiddenCharacter34, HiddenCharacter7, HiddenCharacter8, HiddenCharacter9, HiddenCharacter10, HiddenCharacter11, HiddenCharacter12, HiddenCharacter28, HiddenCharacter29, HiddenCharacter30 }
-    [LunaPlaygroundField("Secret Morph")] public MorphChoice SecretMorph = MorphChoice.HiddenCharacter34;
 
     [LunaPlaygroundField("Limit Time Play?")] public bool LimitTimePlay;
     [LunaPlaygroundField("Time Play")] public float TimePlay = 60;

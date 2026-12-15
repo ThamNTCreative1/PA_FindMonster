@@ -2,7 +2,7 @@
     "version": "7.2.0",
     "projectId": "83b351e714daeb74c83c822ea4d255be",
     "applicationID": 42700,
-    "creativeName": "C1_2612_TamNTM_FSAHM_V14_HoaiTT",
+    "creativeName": "C1_2612_TamNTM_FSAHM_V16_HoaiTT",
     "pgServer": "EU",
     "window": {
         "‐⁘": true
@@ -8172,14 +8172,6 @@
             },
             {
                 "name": "TMPro.HorizontalAlignmentOptions",
-                "excluded": false
-            },
-            {
-                "name": "MorphHuntStory.Step",
-                "excluded": false
-            },
-            {
-                "name": "LunaController.MorphChoice",
                 "excluded": false
             }
         ],
@@ -27152,7 +27144,7 @@
                     },
                     {
                         "name": "Raycast",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -31327,6 +31319,10 @@
                     {
                         "name": "LateUpdate",
                         "excluded": false
+                    },
+                    {
+                        "name": "ShowJumpPrompt",
+                        "excluded": false
                     }
                 ]
             },
@@ -32377,12 +32373,20 @@
                         "excluded": false
                     },
                     {
-                        "name": "Update",
+                        "name": "StopDraw",
                         "excluded": false
                     },
                     {
-                        "name": "StopDraw",
+                        "name": "StartRoofGuide",
+                        "excluded": true
+                    },
+                    {
+                        "name": "LateUpdate",
                         "excluded": false
+                    },
+                    {
+                        "name": "DrawRoofGuide",
+                        "excluded": true
                     }
                 ]
             },
@@ -32543,11 +32547,11 @@
                         "excluded": false
                     },
                     {
-                        "name": "Guide",
+                        "name": "FinishAfterPopup",
                         "excluded": false
                     },
                     {
-                        "name": "FinishAfterPopup",
+                        "name": "SetJumpPrompt",
                         "excluded": false
                     }
                 ]
@@ -32566,6 +32570,24 @@
                     },
                     {
                         "name": "FixedUpdate",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Billboard",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Start",
+                        "excluded": false
+                    },
+                    {
+                        "name": "LateUpdate",
                         "excluded": false
                     }
                 ]

@@ -3,9 +3,13 @@ using UnityEngine;
 public class Billboard : MonoBehaviour
 {
     [SerializeField] private float distanceToBillborad = 50;
+    [SerializeField, Min(0f)] private float bobAmplitude;
+    [SerializeField, Min(0.1f)] private float bobPeriod = 1.2f;
 
     private Transform cameraTransform;
     private float sqrDistance;
+    private Vector3 restPosition;
+    private bool hasRestPosition;
 
     private void Start()
     {
@@ -15,6 +19,17 @@ public class Billboard : MonoBehaviour
 
     private void LateUpdate()
     {
+        if (bobAmplitude > 0f)
+        {
+            // The Luna player can update a newly activated marker before Start.
+            if (!hasRestPosition)
+            {
+                restPosition = transform.localPosition;
+                hasRestPosition = true;
+            }
+            float phase = Time.time * (2f * Mathf.PI / Mathf.Max(0.1f, bobPeriod));
+            transform.localPosition = restPosition + Vector3.up * (bobAmplitude * Mathf.Sin(phase));
+        }
         if (cameraTransform == null)
         {
             if (Camera.main == null) return;
