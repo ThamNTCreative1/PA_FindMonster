@@ -35,6 +35,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/BAH_V08.unity
     guid: e08688633bbf9784ea9efa37be2de3a6
+  - enabled: 1
+    path: Assets/Scenes/BAH_V09.unity
+    guid: eeed4be6ddc943247b131ec514c9607f
+  - enabled: 1
+    path: Assets/Scenes/BAH_V10.unity
+    guid: 4d6fd9c394a0efa4e9d25bd514d7099f
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 289c1b55c9541489481df5cc06664110, type: 3}
   m_UseUCBPForAssetBundles: 0

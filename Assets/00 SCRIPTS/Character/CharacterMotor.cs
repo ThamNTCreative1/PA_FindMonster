@@ -6,6 +6,20 @@ public class CharacterMotor : MonoBehaviour
     [SerializeField] private CharacterInput characterInput;
     [SerializeField] private Transform cameraYawTransform;
     [SerializeField] private Transform _arrow;
+    [Tooltip("Optional route for the guide arrow (winding stairs): it points at these in order, then at the gift. Empty = straight at the gift.")]
+    [SerializeField] private Transform[] guidePoints = new Transform[0];
+
+    private const float GuideReachDistance = 4f;
+    private const float GuideReachHeight = 3f;
+    private int guideIndex;
+    private const float GateHalfWidth = 3.5f;
+    private Gift guideGift;
+    private Vector3 guideStart;
+    private const float SightMemory = 0.3f;
+    private float giftSeenTime = -10f;
+
+    /// <summary>Where the guide arrow points right now.</summary>
+    public Vector3 GuidePoint { get; private set; }
 
     [Header("Movement")]
     [SerializeField] private float moveSpeed = 5f;
@@ -121,8 +135,87 @@ public class CharacterMotor : MonoBehaviour
         Gift targetGift = GameController.Ins.FirstGift;
         if (targetGift == null) return;
 
-        RotateTowardsLocalY(_arrow, targetGift.transform.position);
+        if (guideGift != targetGift)
+        {
+            guideGift = targetGift;
+            guideIndex = 0;
+            guideStart = transform.position;
+            giftSeenTime = -10f;
+        }
+
+        GuidePoint = targetGift.RoutePoints.Length > 0
+            ? RouteTarget(targetGift.RoutePoints, targetGift.transform.position)
+            : GuideTarget(guidePoints, targetGift.transform.position);
+        RotateTowardsLocalY(_arrow, GuidePoint);
         RotateTowardsLocalY(targetGift.Arrow, transform.position);
+    }
+
+    private Vector3 GuideTarget(Transform[] route, Vector3 giftPosition)
+    {
+        // Reaching any later point also skips the ones before it, so shortcuts never leave the arrow pointing back.
+        for (int i = route.Length - 1; i >= guideIndex; i--)
+        {
+            Vector3 offset = route[i].position - transform.position;
+            if (Mathf.Abs(offset.y) > GuideReachHeight) continue;
+            offset.y = 0f;
+            if (offset.magnitude > GuideReachDistance) continue;
+            guideIndex = i + 1;
+            break;
+        }
+
+        return guideIndex < route.Length ? route[guideIndex].position : giftPosition;
+    }
+
+    // Straight at the gift as soon as nothing big stands in between, else at the next gate.
+    // The arrow must never disagree with a gift the player can already see.
+    private Vector3 RouteTarget(Transform[] route, Vector3 giftPosition)
+    {
+        Vector3 next = GateTarget(route, giftPosition);
+        if (InSight(giftPosition)) giftSeenTime = Time.time;
+        // Brushing past a fence end hides it for single frames: that must not flip the arrow.
+        return Time.time - giftSeenTime < SightMemory ? giftPosition : next;
+    }
+
+    // Clear for the whole body: one line along each side of it. Lines, not a sphere: a sphere that already
+    // touches a fence at the start ignores that fence.
+    private bool InSight(Vector3 point)
+    {
+        Vector3 origin = transform.position + Vector3.up * 2f;
+        Vector3 direction = point - origin;
+        Vector3 side = Vector3.Cross(Vector3.up, direction).normalized * (GetCapsuleRadius() * 0.95f);
+        int mask = groundChecker.GroundLayer;
+        return !Physics.Raycast(origin + side, direction.normalized, direction.magnitude, mask, QueryTriggerInteraction.Ignore)
+               && !Physics.Raycast(origin - side, direction.normalized, direction.magnitude, mask, QueryTriggerInteraction.Ignore);
+    }
+
+    // Open ground: each point is a gate across the way. Walking past it anywhere counts, so a player who
+    // cuts a corner is never sent back, and the arrow aims at the nearest part of the gate, not its centre.
+    private Vector3 GateTarget(Transform[] route, Vector3 giftPosition)
+    {
+        // Wandered back behind a passed gate (round the wrong side of a fence): lead through it again.
+        for (int i = 0; i < guideIndex; i++)
+            if (GateOffset(route, i, out _) < -5.5f) guideIndex = i;
+
+        while (guideIndex < route.Length)
+        {
+            if (GateOffset(route, guideIndex, out Vector3 nearest) < -2.5f) return nearest;
+            guideIndex++;
+        }
+
+        return giftPosition;
+    }
+
+    /// <summary>How far past the gate the player is (negative = still in front of it).</summary>
+    private float GateOffset(Transform[] route, int index, out Vector3 nearest)
+    {
+        Vector3 gate = route[index].position;
+        Vector3 way = gate - (index == 0 ? guideStart : route[index - 1].position);
+        way.y = 0f;
+        way.Normalize();
+        Vector3 offset = transform.position - gate;
+        Vector3 across = Vector3.Cross(Vector3.up, way);
+        nearest = gate + across * Mathf.Clamp(Vector3.Dot(offset, across), -GateHalfWidth, GateHalfWidth);
+        return Vector3.Dot(offset, way);
     }
 
     private void RotateTowardsLocalY(Transform target, Vector3 worldPosition)

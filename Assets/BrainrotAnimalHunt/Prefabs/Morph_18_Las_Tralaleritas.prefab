@@ -1,0 +1,116 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6986357278781231262
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1965745328589375897}
+  m_Layer: 0
+  m_Name: Morph_18_Las_Tralaleritas
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1965745328589375897
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6986357278781231262}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 3176194595065629406}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &3143131398313504053
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1965745328589375897}
+    m_Modifications:
+    - target: {fileID: -9074195431355683575, guid: 43c6a3c3ed12e84409bd8a6042e25af7, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: f9ce1c9b14e3e774a894b85e7634795c, type: 2}
+    - target: {fileID: -8679921383154817045, guid: 43c6a3c3ed12e84409bd8a6042e25af7, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 43c6a3c3ed12e84409bd8a6042e25af7, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 43c6a3c3ed12e84409bd8a6042e25af7, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 43c6a3c3ed12e84409bd8a6042e25af7, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 43c6a3c3ed12e84409bd8a6042e25af7, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 43c6a3c3ed12e84409bd8a6042e25af7, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 43c6a3c3ed12e84409bd8a6042e25af7, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 43c6a3c3ed12e84409bd8a6042e25af7, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 43c6a3c3ed12e84409bd8a6042e25af7, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 43c6a3c3ed12e84409bd8a6042e25af7, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -1788263953707392910, guid: 43c6a3c3ed12e84409bd8a6042e25af7, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 7368ec7546b3ead458a1c6500996f45b, type: 2}
+    - target: {fileID: -1110492387023259366, guid: 43c6a3c3ed12e84409bd8a6042e25af7, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 3b83647e9b287ee478fc58ec8c4f7485, type: 2}
+    - target: {fileID: 54187505538661596, guid: 43c6a3c3ed12e84409bd8a6042e25af7, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 2e57413e8ad392f4ab38422ff05b7c57, type: 2}
+    - target: {fileID: 919132149155446097, guid: 43c6a3c3ed12e84409bd8a6042e25af7, type: 3}
+      propertyPath: m_Name
+      value: LasTralaleritas
+      objectReference: {fileID: 0}
+    - target: {fileID: 7772398992190800001, guid: 43c6a3c3ed12e84409bd8a6042e25af7, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 4a86b20f527a87642ac43192bfce391f, type: 2}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 43c6a3c3ed12e84409bd8a6042e25af7, type: 3}
+--- !u!4 &3176194595065629406 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 43c6a3c3ed12e84409bd8a6042e25af7, type: 3}
+  m_PrefabInstance: {fileID: 3143131398313504053}
+  m_PrefabAsset: {fileID: 0}

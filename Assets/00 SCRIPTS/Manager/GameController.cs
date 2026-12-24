@@ -72,6 +72,27 @@ public class GameController : MonoBehaviour
     [SerializeField] private Button unlockCTA;
     [SerializeField] private float unlockAutoInstallDelay = 3f;
 
+    [Header("Tap To Unlock (optional)")]
+    [Tooltip("Shown while the player stands next to a gift that needs a tap.")] [SerializeField]
+    private GameObject unlockPrompt;
+
+    [SerializeField] private Button unlockPromptButton;
+
+    private Gift promptGift;
+
+    [Header("Hunt (optional)")]
+    [Tooltip("Minimum digits of the shown progress (2 shows 01/40).")] [SerializeField]
+    private int progressDigits = 1;
+
+    [Tooltip("Shown one after another after each unlock (e.g. Gotcha!, Keep Hunting!). The last unlock shows the collect text as written in the scene. Empty = the collect text as it is.")] [SerializeField]
+    private string[] unlockMessages = new string[0];
+
+    [Tooltip("If set, the camera turns the way the guide arrow points after each unlock.")] [SerializeField]
+    private CameraLook turnToNext;
+
+    private Coroutine messageRoutine;
+    private string lastUnlockText;
+
     private enum GameState
     {
         Playing,
@@ -139,8 +160,14 @@ public class GameController : MonoBehaviour
         currentProgress = 0;
         state = GameState.Playing;
         if (failUI != null) failUI.SetActive(false);
+        if (unlockPrompt != null) unlockPrompt.SetActive(false);
+        if (unlockPromptButton != null) unlockPromptButton.onClick.AddListener(UnlockPromptGift);
         if (_cta != null) _cta.SetActive(false);
-        if (collectText != null) collectText.transform.localScale = Vector3.zero;
+        if (collectText != null)
+        {
+            lastUnlockText = collectText.text;
+            collectText.transform.localScale = Vector3.zero;
+        }
         if (playerSpawn != null && playerMotor != null)
             playerMotor.Teleport(playerSpawn.position, playerSpawn.rotation);
         UpdateProgress();
@@ -198,6 +225,7 @@ public class GameController : MonoBehaviour
     {
         if (!IsPlaying) return;
         state = GameState.Failed;
+        HideUnlockPrompt();
         StopPlayer();
         PlaySfx(loseSound);
         if (failUI != null)
@@ -212,6 +240,35 @@ public class GameController : MonoBehaviour
             LunaController.Instance.EndGame(failUI);
         }
         else if (_cta != null) _cta.SetActive(true);
+    }
+
+    /// <summary>Shows the unlock button for a gift. False when this scene has no button, so the gift is collected on touch.</summary>
+    public bool ShowUnlockPrompt(Gift gift)
+    {
+        if (unlockPrompt == null || unlockPromptButton == null) return false;
+        promptGift = gift;
+        if (tut != null) tut.StopTut();
+        unlockPrompt.SetActive(true);
+        unlockPrompt.transform.DOKill();
+        unlockPrompt.transform.localScale = Vector3.zero;
+        unlockPrompt.transform.DOScale(1f, 0.3f).SetEase(Ease.OutBack);
+        return true;
+    }
+
+    public void HideUnlockPrompt()
+    {
+        promptGift = null;
+        if (unlockPrompt == null) return;
+        unlockPrompt.transform.DOKill();
+        unlockPrompt.SetActive(false);
+    }
+
+    private void UnlockPromptGift()
+    {
+        Gift gift = promptGift;
+        if (gift == null || !IsPlaying) return;
+        HideUnlockPrompt();
+        gift.Collect();
     }
 
     public void CollectGift(Gift gift)
@@ -234,8 +291,12 @@ public class GameController : MonoBehaviour
         }
         StopPlayer();
         UpdateProgress();
+        if (messageRoutine != null) StopCoroutine(messageRoutine);
         if (collectText != null)
         {
+            collectTween?.Kill();
+            hideCollectTween?.Kill();
+            collectText.text = lastUnlockText;
             collectText.transform.localScale = Vector3.zero;
             collectTween = collectText.transform.DOScale(1.2f, 0.3f).SetEase(Ease.OutCubic)
                 .OnComplete(() => collectTween = collectText.transform.DOScale(1f, 0.2f));
@@ -255,7 +316,15 @@ public class GameController : MonoBehaviour
         gifts.RemoveAt(0);
         currentProgress++;
         UpdateProgress();
-        PopCollectText();
+        if (unlockMessages.Length > 0)
+        {
+            // The opening text would sit on top of the messages.
+            if (tut != null) tut.StopTut();
+            if (messageRoutine != null) StopCoroutine(messageRoutine);
+            messageRoutine = StartCoroutine(ShowUnlockMessages());
+        }
+        else PopCollectText();
+
         StartCoroutine(WaitForCollect(gift));
 
         Gift next = FirstGift;
@@ -263,6 +332,26 @@ public class GameController : MonoBehaviour
         SetGiftArrow(next, true);
         MonsterSelector selector = next.GetComponent<MonsterSelector>();
         if (selector != null) selector.ApplyHud();
+    }
+
+    private IEnumerator ShowUnlockMessages()
+    {
+        for (int i = 0; i < unlockMessages.Length; i++)
+        {
+            if (collectText != null) collectText.text = unlockMessages[i];
+            PopCollectText();
+            if (i == 0) StartCoroutine(TurnToNext());
+            yield return new WaitForSeconds(1.1f);
+        }
+    }
+
+    private IEnumerator TurnToNext()
+    {
+        // Let the unlock effect play before looking away.
+        yield return new WaitForSeconds(1.1f);
+        if (turnToNext == null || playerMotor == null || !IsPlaying) yield break;
+        Vector3 direction = playerMotor.GuidePoint - playerMotor.transform.position;
+        turnToNext.Face(Mathf.Atan2(direction.x, direction.z) * Mathf.Rad2Deg, 10f, 0.35f);
     }
 
     private void PopCollectText()
@@ -387,7 +476,7 @@ public class GameController : MonoBehaviour
         int shown = progressOffset + currentProgress;
         int total = progressTotal > 0 ? progressTotal : target;
         if (progressText != null)
-            progressText.text = $"{shown}/{total}";
+            progressText.text = $"{shown.ToString().PadLeft(progressDigits, '0')}/{total}";
         if (progressFill != null && total > 0)
         {
             float fill = Mathf.Clamp01((float)shown / total);

@@ -2,7 +2,7 @@
     "version": "7.2.0",
     "projectId": "1cbfda1e906e7db4a9fd3c53e24fceff",
     "applicationID": 43843,
-    "creativeName": "C1_2612_DatDV_BAH_V08_HoaiTT",
+    "creativeName": "C1_2612_DatDV_BAH_V10_HoaiTT",
     "pgServer": "EU",
     "window": {
         "‐⁘": true
@@ -130,10 +130,12 @@
             ]
         },
         "scenes": [
-            "Assets/Scenes/BAH_V08.unity"
+            "Assets/Scenes/BAH_V10.unity"
         ],
         "disabledScenes": [
             "Assets/Scenes/BAH_V07.unity",
+            "Assets/Scenes/BAH_V08.unity",
+            "Assets/Scenes/BAH_V09.unity",
             "Assets/Scenes/FindFarm.unity",
             "Assets/Scenes/FindFarmBrainrot.unity",
             "Assets/Scenes/FindLadder.unity",

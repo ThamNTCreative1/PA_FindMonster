@@ -17,6 +17,15 @@ public class Gift : MonoBehaviour
     [SerializeField] private Transform checkmark;
     [SerializeField] private float idleBobHeight = 0.25f;
 
+    [Header("Tap to unlock")]
+    [Tooltip("On: walking up to the brainrot shows the unlock button and only a tap collects it. Off: touching it collects it (old behaviour).")]
+    [SerializeField] private bool requireTap;
+
+    [Tooltip("Optional way to this gift (around fences): the player's guide arrow points at these in order, then at the gift.")]
+    [SerializeField] private Transform[] routePoints = new Transform[0];
+
+    public Transform[] RoutePoints => routePoints;
+
     private Vector3 modelBasePosition;
 
     public Transform Arrow => arrow;
@@ -50,6 +59,19 @@ public class Gift : MonoBehaviour
         if (collectDone || !collision.gameObject.CompareTag("Player")) return;
         if (GameController.Ins == null || !GameController.Ins.IsPlaying ||
             GameController.Ins.FirstGift != this) return;
+        if (requireTap && GameController.Ins.ShowUnlockPrompt(this)) return;
+        Collect();
+    }
+
+    private void OnTriggerExit(Collider collision)
+    {
+        if (!requireTap || collectDone || !collision.gameObject.CompareTag("Player")) return;
+        if (GameController.Ins != null) GameController.Ins.HideUnlockPrompt();
+    }
+
+    public void Collect()
+    {
+        if (collectDone) return;
         GameController.Ins.CollectGift(this);
         collectDone = true;
         collectEffect.Play();

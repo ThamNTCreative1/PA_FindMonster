@@ -142,3 +142,4 @@ crashlytics-build.properties
 /[Tt]ool[Tt]emp/
 /[Pp]layable[Cc]aptures/
 .claude/settings.local.json
+/LunaTemp/
