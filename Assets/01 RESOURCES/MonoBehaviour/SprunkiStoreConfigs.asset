@@ -1,0 +1,213 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e3b17b33e1a4e65e5ff1db78a7b921c, type: 3}
+  m_Name: SprunkiStoreConfigs
+  m_EditorClassIdentifier:
+  Sprunki:
+  - Id: 999
+    RuLabel: Игрок
+    EnLabel: Player
+    Multiplier: 1
+    Speed: 25
+    Price: 0
+    PriceRuLabel:
+    PriceEnLabel:
+    Morph: {fileID: 1709254077376921, guid: 1343ab6f2fde3404686c5c2ce50e6562, type: 2}
+  - Id: 0
+    RuLabel: Спрунки
+    EnLabel: Sprunki
+    Multiplier: 1.2
+    Speed: 25
+    Price: 0
+    PriceRuLabel: Бесплатно
+    PriceEnLabel: Free
+    Morph: {fileID: 1709254077376921, guid: a6e889e0f5f7c5e4583892a12a2bf62c, type: 2}
+  - Id: 1
+    RuLabel: Орен
+    EnLabel: Oren
+    Multiplier: 2
+    Speed: 27
+    Price: 24
+    PriceRuLabel: 24
+    PriceEnLabel: 24
+    Morph: {fileID: 1709254077376921, guid: f7edb3b76f6264f4693ed1adfb5f8e08, type: 2}
+  - Id: 2
+    RuLabel: Радди
+    EnLabel: Raddy
+    Multiplier: 4
+    Speed: 29
+    Price: 160
+    PriceRuLabel: 160
+    PriceEnLabel: 160
+    Morph: {fileID: 1709254077376921, guid: 805ee5033e66b1d4ab5d33d28bcdfed3, type: 2}
+  - Id: 3
+    RuLabel: Клакр
+    EnLabel: Clukr
+    Multiplier: 8
+    Speed: 31
+    Price: 560
+    PriceRuLabel: 560
+    PriceEnLabel: 560
+    Morph: {fileID: 1709254077376921, guid: c7d09b79932944144b203fd3b15915d4, type: 2}
+  - Id: 4
+    RuLabel: Веселый бот
+    EnLabel: Fun Bot
+    Multiplier: 12
+    Speed: 33
+    Price: 3500
+    PriceRuLabel: 3500
+    PriceEnLabel: 3500
+    Morph: {fileID: 1709254077376921, guid: 979532618e5f15843994f26db755be2c, type: 2}
+  - Id: 5
+    RuLabel: Винерия
+    EnLabel: Vineria
+    Multiplier: 20
+    Speed: 35
+    Price: 7600
+    PriceRuLabel: 7600
+    PriceEnLabel: 7600
+    Morph: {fileID: 1709254077376921, guid: f428c343ce8a87549ab421998fee9292, type: 2}
+  - Id: 6
+    RuLabel: Серый
+    EnLabel: Gray
+    Multiplier: 25
+    Speed: 37
+    Price: 17000
+    PriceRuLabel: 17k
+    PriceEnLabel: 17k
+    Morph: {fileID: 1709254077376921, guid: a9ea55f7d2fc43c4e86c732588e0cab2, type: 2}
+  - Id: 7
+    RuLabel: Бруд
+    EnLabel: Brud
+    Multiplier: 35
+    Speed: 39
+    Price: 43000
+    PriceRuLabel: 43k
+    PriceEnLabel: 43k
+    Morph: {fileID: 1709254077376921, guid: 50c659236512ac64883d13f790f8c3bc, type: 2}
+  - Id: 8
+    RuLabel: Гарнолд
+    EnLabel: Garnold
+    Multiplier: 50
+    Speed: 41
+    Price: 77000
+    PriceRuLabel: 77k
+    PriceEnLabel: 77k
+    Morph: {fileID: 1709254077376921, guid: 7437b811e1b5407449d192fb7f24757b, type: 2}
+  - Id: 9
+    RuLabel: Лайм
+    EnLabel: Lime
+    Multiplier: 80
+    Speed: 43
+    Price: 130000
+    PriceRuLabel: 130k
+    PriceEnLabel: 130k
+    Morph: {fileID: 1709254077376921, guid: 24a2021dfd472104caa84dc27d298cdf, type: 2}
+  - Id: 10
+    RuLabel: Скай
+    EnLabel: Sky
+    Multiplier: 120
+    Speed: 45
+    Price: 350000
+    PriceRuLabel: 350k
+    PriceEnLabel: 350k
+    Morph: {fileID: 1709254077376921, guid: 10224b5f6ad4dc14cbdbe3a37ab982e9, type: 2}
+  - Id: 11
+    RuLabel: Мистер солнце
+    EnLabel: Mr. Sun
+    Multiplier: 160
+    Speed: 47
+    Price: 640000
+    PriceRuLabel: 640k
+    PriceEnLabel: 640k
+    Morph: {fileID: 1709254077376921, guid: 3e56d4eccec193e4ca41f6211efb2735, type: 2}
+  - Id: 12
+    RuLabel: Дерпл
+    EnLabel: Durple
+    Multiplier: 250
+    Speed: 49
+    Price: 1000000
+    PriceRuLabel: 1m
+    PriceEnLabel: 1m
+    Morph: {fileID: 1709254077376921, guid: 9b5d9e51693204748b0fe92fcba0cd50, type: 2}
+  - Id: 13
+    RuLabel: Мистер Дерево
+    EnLabel: Mr. Tree
+    Multiplier: 380
+    Speed: 51
+    Price: 2300000
+    PriceRuLabel: 2.3m
+    PriceEnLabel: 2.3m
+    Morph: {fileID: 1709254077376921, guid: ae570d635abd84d46971c78e2bf14a38, type: 2}
+  - Id: 14
+    RuLabel: Саймон
+    EnLabel: Simon
+    Multiplier: 500
+    Speed: 53
+    Price: 4000000
+    PriceRuLabel: 4m
+    PriceEnLabel: 4m
+    Morph: {fileID: 1709254077376921, guid: 17ac4cb465e57ab40bad3cfef41a6860, type: 2}
+  - Id: 15
+    RuLabel: Тюннер
+    EnLabel: Tunner
+    Multiplier: 900
+    Speed: 55
+    Price: 7200000
+    PriceRuLabel: 7.2m
+    PriceEnLabel: 7.2m
+    Morph: {fileID: 1709254077376921, guid: eff0bf29d11b7c74c9da5bfdacd8ea53, type: 2}
+  - Id: 16
+    RuLabel: Мистер Веселый Компьютер
+    EnLabel: Mr. Fun Computer
+    Multiplier: 1800
+    Speed: 57
+    Price: 14000000
+    PriceRuLabel: 14m
+    PriceEnLabel: 14m
+    Morph: {fileID: 1709254077376921, guid: 3304b7000863e844ba8d12fc2596c89a, type: 2}
+  - Id: 17
+    RuLabel: Венда
+    EnLabel: Venda
+    Multiplier: 4000
+    Speed: 59
+    Price: 41000000
+    PriceRuLabel: 41m
+    PriceEnLabel: 41m
+    Morph: {fileID: 1709254077376921, guid: 6fb8afa8c69f92443b895c1421c55fd0, type: 2}
+  - Id: 18
+    RuLabel: Пинки
+    EnLabel: Pinky
+    Multiplier: 6000
+    Speed: 60
+    Price: 100000000
+    PriceRuLabel: 100m
+    PriceEnLabel: 100m
+    Morph: {fileID: 1709254077376921, guid: 42246ccd168b8b941b518ffeca53a6f3, type: 2}
+  - Id: 19
+    RuLabel: Джевин
+    EnLabel: Jevin
+    Multiplier: 8000
+    Speed: 63
+    Price: 220000000
+    PriceRuLabel: 220m
+    PriceEnLabel: 220m
+    Morph: {fileID: 1709254077376921, guid: 57661243bb481ae468c39249a932a354, type: 2}
+  - Id: 20
+    RuLabel: Черный
+    EnLabel: Black
+    Multiplier: 10000
+    Speed: 65
+    Price: 330000000
+    PriceRuLabel: 330m
+    PriceEnLabel: 330m
+    Morph: {fileID: 1709254077376921, guid: 910dc883366ad404793d6e9b56b8dc95, type: 2}

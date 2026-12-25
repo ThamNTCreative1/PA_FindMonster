@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Handle - Zoom
+  m_Controller: {fileID: 9100000, guid: 08da3aaf88c114643979de6763193fd8, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 96cc05376c3fe3f4c867ef678b5b3e51, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 96cc05376c3fe3f4c867ef678b5b3e51, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 7e78b71a902f4a94ba94c0a44c34a6da, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 976fe6576eac62e46a14b4001690c6fb, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: e5451b81a55fa2340b6da2547d1810d8, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: ea1760d6592eec046b9fe0631087e62d, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: e1ba77a877813cf419e0d6cbf29bd37e, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: e1ba77a877813cf419e0d6cbf29bd37e, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 9b0db5591485edd40844e65a597fca89, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 9b0db5591485edd40844e65a597fca89, type: 2}

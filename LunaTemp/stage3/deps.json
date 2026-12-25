@@ -1,0 +1,44 @@
+{
+  "ignores": [],
+  "groups": [
+    [
+      "F:/UnityProjects/MCGH_V01/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/GameController.cs",
+      "F:/UnityProjects/MCGH_V01/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/GameplayPointer.cs",
+      "F:/UnityProjects/MCGH_V01/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/HuntHUD.cs",
+      "F:/UnityProjects/MCGH_V01/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/HuntUIEffect.cs",
+      "F:/UnityProjects/MCGH_V01/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/LayoutController.cs",
+      "F:/UnityProjects/MCGH_V01/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/HuntWorld.cs",
+      "F:/UnityProjects/MCGH_V01/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/HuntVoice.cs",
+      "F:/UnityProjects/MCGH_V01/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/MCGHData/MusicTick.cs",
+      "F:/UnityProjects/MCGH_V01/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/MCGHData/SprunkiCharacterView.cs",
+      "F:/UnityProjects/MCGH_V01/LunaTemp/stage3/processed-scripts/Assets/V01/Scripts/V01HuntVoice.cs",
+      "F:/UnityProjects/MCGH_V01/LunaTemp/stage3/processed-scripts/Assets/V01/Scripts/V01GameController.cs",
+      "F:/UnityProjects/MCGH_V01/LunaTemp/stage3/processed-scripts/Assets/V01/Scripts/V01GameplayPointer.cs",
+      "F:/UnityProjects/MCGH_V01/LunaTemp/stage3/processed-scripts/Assets/V01/Scripts/V01HuntHUD.cs",
+      "F:/UnityProjects/MCGH_V01/LunaTemp/stage3/processed-scripts/Assets/V01/Scripts/V01HuntUIEffect.cs",
+      "F:/UnityProjects/MCGH_V01/LunaTemp/stage3/processed-scripts/Assets/V01/Scripts/V01LayoutController.cs",
+      "F:/UnityProjects/MCGH_V01/LunaTemp/stage3/processed-scripts/Assets/V01/Scripts/V01HuntWorld.cs",
+      "F:/UnityProjects/MCGH_V01/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/MCGHData/SprunkiStoreConfig.cs",
+      "F:/UnityProjects/MCGH_V01/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/MCGHData/SprunkiStoreConfigs.cs",
+      "F:/UnityProjects/MCGH_V01/LunaTemp/stage3/processed-scripts/Assets/V01/Scripts/V01LunaController.cs"
+    ],
+    [
+      "F:/UnityProjects/MCGH_V01/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/LunaController.cs"
+    ],
+    [
+      "F:/UnityProjects/MCGH_V01/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/MCGHData/RarityEnum.cs",
+      "F:/UnityProjects/MCGH_V01/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/MCGHData/SprunkiConfig.cs",
+      "F:/UnityProjects/MCGH_V01/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/MCGHData/SprunkiConfigs.cs",
+      "F:/UnityProjects/MCGH_V01/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/MCGHData/RarityLabel.cs"
+    ],
+    [
+      "F:/LunaPlayworks/7.2.0/pipeline/templates/LunaCompiler/Scripts/Properties/AssemblyInfo.cs"
+    ],
+    [
+      "F:/LunaPlayworks/7.2.0/pipeline/templates/LunaCompiler/Scripts/Sources/OtherDummyScript.cs"
+    ],
+    [
+      "F:/LunaPlayworks/7.2.0/pipeline/templates/LunaCompiler/Scripts/obj/Debug/.NETFramework,Version=v4.7.AssemblyAttributes.cs"
+    ]
+  ]
+}

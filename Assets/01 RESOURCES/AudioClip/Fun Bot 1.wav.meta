@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: a49a4df3116781e40a13a8dd37759b97
+AudioImporter:
+  serializedVersion: 7
+  defaultSettings:
+    serializedVersion: 2
+    loadType: 0
+    sampleRateSetting: 0
+    sampleRateOverride: 44100
+    compressionFormat: 1
+    quality: 1
+    conversionMode: 0
+  preloadAudioData: 1
