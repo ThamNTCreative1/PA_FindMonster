@@ -14,6 +14,7 @@ public class GameController : MonoBehaviour
     [SerializeField] private TMP_Text progressText;
     [SerializeField] private TMP_Text collectText;
     [SerializeField] private RectTransform completeScene;
+    [SerializeField] private LunaController luna;
     [SerializeField] private List<Gift> gifts;
     [SerializeField] private CharacterCollect collect;
     [SerializeField] private TutController tut;
@@ -105,7 +106,7 @@ public class GameController : MonoBehaviour
     private void Complete()
     {
         tut.StopTut();
-        completeScene.gameObject.SetActive(true);
+        luna.ShowEndCard(completeScene.gameObject);
     }
 
     private IEnumerator ShowComplete()

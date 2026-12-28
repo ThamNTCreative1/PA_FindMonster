@@ -81,7 +81,7 @@
             "externalJSLibraries": [],
             "scriptingDefines": [],
             "msbuildVersion": "18.9",
-            "monoVersion": "9.0.18",
+            "monoVersion": "9.0.3",
             "dotnetVersion": ""
         },
         "assets": {
@@ -34547,6 +34547,18 @@
                     },
                     {
                         "name": "EndGame",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDestroy",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ShowEndCard",
+                        "excluded": true
+                    },
+                    {
+                        "name": "LateUpdate",
                         "excluded": false
                     }
                 ]

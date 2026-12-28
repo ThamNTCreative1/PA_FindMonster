@@ -12,30 +12,39 @@ public class LunaController : MonoBehaviour
     [LunaPlaygroundField("Time Play")] public float TimePlay;
     [SerializeField] private List<Image> images;
     [SerializeField] private Button CTA;
+    [SerializeField] private Button endCardButton;
+    private bool ended;
 
     private void Awake()
     {
-        CTA.onClick.AddListener(ClickCTA);
+        endCardButton.gameObject.SetActive(false);
+        endCardButton.onClick.AddListener(ClickCTA);
     }
 
     private void Start()
     {
-        StartCoroutine(EndGame());
+        if (LimitTimePlay) StartCoroutine(EndGame());
     }
 
-    private void ClickCTA()
+    private void OnDestroy()
     {
-        Luna.Unity.Playable.InstallFullGame();
+        if (endCardButton != null) endCardButton.onClick.RemoveListener(ClickCTA);
     }
 
     private IEnumerator EndGame()
     {
-        if (CTA.gameObject.activeSelf) yield break;
         yield return new WaitForSeconds(TimePlay);
-        Luna.Unity.LifeCycle.GameEnded();
-        if (LimitTimePlay)
+        ShowEndCard(CTA.gameObject);
+    }
+
+    public void ShowEndCard(GameObject card)
+    {
+        if (ended) return;
+        ended = true;
+        StopAllCoroutines();
+        card.SetActive(true);
+        if (card == CTA.gameObject)
         {
-            CTA.gameObject.SetActive(true);
             CTA.transform.localScale = Vector3.zero;
             CTA.transform.DOScale(1.2f, 0.3f).SetEase(Ease.OutCubic).OnComplete(() =>
             {
@@ -43,7 +52,21 @@ public class LunaController : MonoBehaviour
             });
         }
 
-        yield return new WaitForSeconds(1.5f);
-        ClickCTA();
+        endCardButton.interactable = false;
+        endCardButton.gameObject.SetActive(true);
+        Luna.Unity.LifeCycle.GameEnded();
+    }
+
+    private void LateUpdate()
+    {
+        // Finish any gameplay gesture before accepting a new tap on the card.
+        if (ended && !endCardButton.interactable && Input.touchCount == 0 && !Input.GetMouseButton(0))
+            endCardButton.interactable = true;
+    }
+
+    private void ClickCTA()
+    {
+        if (!ended || !endCardButton.interactable) return;
+        Luna.Unity.Playable.InstallFullGame();
     }
 }
