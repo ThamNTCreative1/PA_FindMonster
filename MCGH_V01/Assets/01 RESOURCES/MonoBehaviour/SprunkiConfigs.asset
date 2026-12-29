@@ -1,0 +1,306 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ae0321596234f82f3d6a57bb38998ee, type: 3}
+  m_Name: SprunkiConfigs
+  m_EditorClassIdentifier:
+  Sprunki:
+  - Id: 0
+    RarityEnum: 1
+    DarkVersion: 0
+    RuLabel: Орен
+    EnLabel: Oren
+    Sprite: {fileID: 21300000, guid: 3ce3876587e92864fb217f1a36f2ffec, type: 2}
+    Morph: {fileID: 1709254077376921, guid: f7edb3b76f6264f4693ed1adfb5f8e08, type: 2}
+  - Id: 1
+    RarityEnum: 1
+    DarkVersion: 1
+    RuLabel: Орен Ужас
+    EnLabel: Oren Dark
+    Sprite: {fileID: 21300000, guid: acdc09c174274d146a5e1dfdfecb6dbd, type: 2}
+    Morph: {fileID: 1709254077376921, guid: 168890a5a662083489c3426ecedd7617, type: 2}
+  - Id: 2
+    RarityEnum: 2
+    DarkVersion: 0
+    RuLabel: Радди
+    EnLabel: Raddy
+    Sprite: {fileID: 21300000, guid: e452bb5dae0756c468ffa5a9b4ff4a8a, type: 2}
+    Morph: {fileID: 1709254077376921, guid: 805ee5033e66b1d4ab5d33d28bcdfed3, type: 2}
+  - Id: 3
+    RarityEnum: 1
+    DarkVersion: 1
+    RuLabel: Радди Ужас
+    EnLabel: Raddy Dark
+    Sprite: {fileID: 21300000, guid: ba4b489f98b5c1749823c723f818330f, type: 2}
+    Morph: {fileID: 1709254077376921, guid: 58c92a9a83579a0428fc30cb3dd1260d, type: 2}
+  - Id: 4
+    RarityEnum: 1
+    DarkVersion: 0
+    RuLabel: Клакр
+    EnLabel: Clukr
+    Sprite: {fileID: 21300000, guid: 95419cc147d98b74b808ecd6e627c9ec, type: 2}
+    Morph: {fileID: 1709254077376921, guid: c7d09b79932944144b203fd3b15915d4, type: 2}
+  - Id: 5
+    RarityEnum: 0
+    DarkVersion: 1
+    RuLabel: Клакр Ужас
+    EnLabel: Clukr Dark
+    Sprite: {fileID: 21300000, guid: 883fa347b9a556b44bffba24b0d533bb, type: 2}
+    Morph: {fileID: 1709254077376921, guid: 3c6d5538cb9cb64489e807a8ac11cf0d, type: 2}
+  - Id: 6
+    RarityEnum: 3
+    DarkVersion: 0
+    RuLabel: Веселый Бот
+    EnLabel: Fun Bot
+    Sprite: {fileID: 21300000, guid: 310293e736b52b14da45b7aacab7566e, type: 2}
+    Morph: {fileID: 1709254077376921, guid: 979532618e5f15843994f26db755be2c, type: 2}
+  - Id: 7
+    RarityEnum: 1
+    DarkVersion: 1
+    RuLabel: Веселый Бот Ужас
+    EnLabel: Fun Bot Dark
+    Sprite: {fileID: 21300000, guid: c8bc7c0350925b941aa7127e2fc15e03, type: 2}
+    Morph: {fileID: 1709254077376921, guid: 8e700181c6ae3a9429da22941228ad2e, type: 2}
+  - Id: 8
+    RarityEnum: 1
+    DarkVersion: 0
+    RuLabel: Винерия
+    EnLabel: Vineria
+    Sprite: {fileID: 21300000, guid: 17cbaa5c4facb4447bc90364f0ae80fe, type: 2}
+    Morph: {fileID: 1709254077376921, guid: f428c343ce8a87549ab421998fee9292, type: 2}
+  - Id: 9
+    RarityEnum: 2
+    DarkVersion: 1
+    RuLabel: Винерия Ужас
+    EnLabel: Vineria Dark
+    Sprite: {fileID: 21300000, guid: a5e41f0bcda1ea844a89fe30766da5f4, type: 2}
+    Morph: {fileID: 1709254077376921, guid: a3f80ce910fceb746b98ac6ef7010b09, type: 2}
+  - Id: 10
+    RarityEnum: 0
+    DarkVersion: 0
+    RuLabel: Серый
+    EnLabel: Gray
+    Sprite: {fileID: 21300000, guid: fd92a8fd4428ac74193015651e8a5c74, type: 2}
+    Morph: {fileID: 1709254077376921, guid: a9ea55f7d2fc43c4e86c732588e0cab2, type: 2}
+  - Id: 11
+    RarityEnum: 0
+    DarkVersion: 1
+    RuLabel: Серый Ужас
+    EnLabel: Gray Dark
+    Sprite: {fileID: 21300000, guid: 9fed994691e6d8b4a919727e883d463d, type: 2}
+    Morph: {fileID: 1709254077376921, guid: 0843f029c150ae54395affe983916ec4, type: 2}
+  - Id: 12
+    RarityEnum: 1
+    DarkVersion: 0
+    RuLabel: Бруд
+    EnLabel: Brud
+    Sprite: {fileID: 21300000, guid: b2b67bab0bd596141a976918508f6634, type: 2}
+    Morph: {fileID: 1709254077376921, guid: 50c659236512ac64883d13f790f8c3bc, type: 2}
+  - Id: 13
+    RarityEnum: 0
+    DarkVersion: 1
+    RuLabel: Бруд Ужас
+    EnLabel: Brud Dark
+    Sprite: {fileID: 21300000, guid: 019f1010e728fd14f862278b0b8a9679, type: 2}
+    Morph: {fileID: 1709254077376921, guid: b6087fae125c68848bd60bf546cdb8d9, type: 2}
+  - Id: 14
+    RarityEnum: 1
+    DarkVersion: 0
+    RuLabel: Гарнолд
+    EnLabel: Garnold
+    Sprite: {fileID: 21300000, guid: 146e9fceb29d4af4187f25bad97b6356, type: 2}
+    Morph: {fileID: 1709254077376921, guid: 7437b811e1b5407449d192fb7f24757b, type: 2}
+  - Id: 15
+    RarityEnum: 0
+    DarkVersion: 1
+    RuLabel: Гарнолд Ужас
+    EnLabel: Garnold Dark
+    Sprite: {fileID: 21300000, guid: 40eda15a75af42f43a78e3bd21eda350, type: 2}
+    Morph: {fileID: 1709254077376921, guid: 6ec072efe38f4074eb73bb78735a6e49, type: 2}
+  - Id: 16
+    RarityEnum: 1
+    DarkVersion: 0
+    RuLabel: Лайм
+    EnLabel: Lime
+    Sprite: {fileID: 21300000, guid: bb53a39916345c44bacd9a2418772f36, type: 2}
+    Morph: {fileID: 1709254077376921, guid: 24a2021dfd472104caa84dc27d298cdf, type: 2}
+  - Id: 17
+    RarityEnum: 0
+    DarkVersion: 1
+    RuLabel: Лайм Ужас
+    EnLabel: Lime Dark
+    Sprite: {fileID: 21300000, guid: 70d268ad27c22784285325f746de8956, type: 2}
+    Morph: {fileID: 1709254077376921, guid: a70edf78c6e08c045b94bf10bb96f8bb, type: 2}
+  - Id: 18
+    RarityEnum: 0
+    DarkVersion: 0
+    RuLabel: Голубое Небо
+    EnLabel: Sky Blue
+    Sprite: {fileID: 21300000, guid: 401980eaf8ac00844977a462b556749e, type: 2}
+    Morph: {fileID: 1709254077376921, guid: 10224b5f6ad4dc14cbdbe3a37ab982e9, type: 2}
+  - Id: 19
+    RarityEnum: 2
+    DarkVersion: 1
+    RuLabel: Голубое Небо Ужас
+    EnLabel: Sky Blue Dark
+    Sprite: {fileID: 21300000, guid: 35d3a48bac191234aa0b60547641b203, type: 2}
+    Morph: {fileID: 1709254077376921, guid: 34a941bfb263d8a47aa81a0884a3384a, type: 2}
+  - Id: 20
+    RarityEnum: 2
+    DarkVersion: 0
+    RuLabel: Мистер Солнце
+    EnLabel: Mr. Sun
+    Sprite: {fileID: 21300000, guid: d8e598b389e51f24a8c7b506fd900e96, type: 2}
+    Morph: {fileID: 1709254077376921, guid: 3e56d4eccec193e4ca41f6211efb2735, type: 2}
+  - Id: 21
+    RarityEnum: 3
+    DarkVersion: 1
+    RuLabel: Мистер Солнце Ужас
+    EnLabel: Mr. Sun Dark
+    Sprite: {fileID: 21300000, guid: f1bce9b4f37134e4fabc59ad7d1b8d4c, type: 2}
+    Morph: {fileID: 1709254077376921, guid: 0c5148ec6b1c92f459b1d76e201e1509, type: 2}
+  - Id: 22
+    RarityEnum: 1
+    DarkVersion: 0
+    RuLabel: Дерпл
+    EnLabel: Durple
+    Sprite: {fileID: 21300000, guid: 36fde8c987dd30b43a649df6ef669aeb, type: 2}
+    Morph: {fileID: 1709254077376921, guid: 9b5d9e51693204748b0fe92fcba0cd50, type: 2}
+  - Id: 23
+    RarityEnum: 0
+    DarkVersion: 1
+    RuLabel: Дерпл Ужас
+    EnLabel: Durple Dark
+    Sprite: {fileID: 21300000, guid: eac67ea1258133047b49716fc0e69b8d, type: 2}
+    Morph: {fileID: 1709254077376921, guid: 5e7717857751d8949a620fd8d27d857b, type: 2}
+  - Id: 24
+    RarityEnum: 2
+    DarkVersion: 0
+    RuLabel: Мистер Дерево
+    EnLabel: Mr. Tree
+    Sprite: {fileID: 21300000, guid: a7266382101f87b4cb917b1251acaea3, type: 2}
+    Morph: {fileID: 1709254077376921, guid: ae570d635abd84d46971c78e2bf14a38, type: 2}
+  - Id: 25
+    RarityEnum: 1
+    DarkVersion: 1
+    RuLabel: Мистер Дерево Ужас
+    EnLabel: Mr. Tree Dark
+    Sprite: {fileID: 21300000, guid: 03a43c0ce1178ce46ae0bee18414ca67, type: 2}
+    Morph: {fileID: 1709254077376921, guid: 475094d0836d2dd449e8866fddf8f615, type: 2}
+  - Id: 26
+    RarityEnum: 0
+    DarkVersion: 0
+    RuLabel: Саймон
+    EnLabel: Simon
+    Sprite: {fileID: 21300000, guid: d256e2ccdabfd9c4285c9eedf896778c, type: 2}
+    Morph: {fileID: 1709254077376921, guid: 17ac4cb465e57ab40bad3cfef41a6860, type: 2}
+  - Id: 27
+    RarityEnum: 2
+    DarkVersion: 1
+    RuLabel: Саймон Ужас
+    EnLabel: Simon Dark
+    Sprite: {fileID: 21300000, guid: 4c263b560af2b724886e145b1e4991b4, type: 2}
+    Morph: {fileID: 1709254077376921, guid: 1baa12d116f6f5d428cc5a8ad195f3b5, type: 2}
+  - Id: 28
+    RarityEnum: 1
+    DarkVersion: 0
+    RuLabel: Тюннер
+    EnLabel: Tunner
+    Sprite: {fileID: 21300000, guid: 31dcb82c3b36ff34a9e1249fa546992c, type: 2}
+    Morph: {fileID: 1709254077376921, guid: eff0bf29d11b7c74c9da5bfdacd8ea53, type: 2}
+  - Id: 29
+    RarityEnum: 0
+    DarkVersion: 1
+    RuLabel: Тюннер Ужас
+    EnLabel: Tunner Dark
+    Sprite: {fileID: 21300000, guid: a8fd3c51ba30d7b4c8f3623ef0755fc6, type: 2}
+    Morph: {fileID: 1709254077376921, guid: bed1fb01b0244a940aa998127d0a7f84, type: 2}
+  - Id: 30
+    RarityEnum: 3
+    DarkVersion: 0
+    RuLabel: Мистер Веселый Компьютер
+    EnLabel: Mr. Fun Computer
+    Sprite: {fileID: 21300000, guid: 1ada084c9c80aa84c9cb6ce041722640, type: 2}
+    Morph: {fileID: 1709254077376921, guid: 3304b7000863e844ba8d12fc2596c89a, type: 2}
+  - Id: 31
+    RarityEnum: 2
+    DarkVersion: 1
+    RuLabel: Мистер Веселый Компьютер Ужас
+    EnLabel: Mr. Fun Computer Dark
+    Sprite: {fileID: 21300000, guid: 52ae5491e531b4b4b9a145f12149e96a, type: 2}
+    Morph: {fileID: 1709254077376921, guid: 10c94e00631e37f438a3662beae16ce2, type: 2}
+  - Id: 32
+    RarityEnum: 0
+    DarkVersion: 0
+    RuLabel: Венда
+    EnLabel: Wenda
+    Sprite: {fileID: 21300000, guid: 111ef58bfd61d604ca00afb69ff762a5, type: 2}
+    Morph: {fileID: 1709254077376921, guid: 6fb8afa8c69f92443b895c1421c55fd0, type: 2}
+  - Id: 33
+    RarityEnum: 2
+    DarkVersion: 1
+    RuLabel: Венда Ужас
+    EnLabel: Wenda Dark
+    Sprite: {fileID: 21300000, guid: e3f6fb90fd8c6d2478971a2b1ee96260, type: 2}
+    Morph: {fileID: 1709254077376921, guid: c8a6c62f01d329749bf59f77f9d704fa, type: 2}
+  - Id: 34
+    RarityEnum: 1
+    DarkVersion: 0
+    RuLabel: Пинки
+    EnLabel: Pinki
+    Sprite: {fileID: 21300000, guid: 6976c0cf847631c4288eea8c7cfa3647, type: 2}
+    Morph: {fileID: 1709254077376921, guid: 42246ccd168b8b941b518ffeca53a6f3, type: 2}
+  - Id: 35
+    RarityEnum: 3
+    DarkVersion: 1
+    RuLabel: Пинки Ужас
+    EnLabel: Pinki Dark
+    Sprite: {fileID: 21300000, guid: 69e773b2131426948a5a3383e8f6afd9, type: 2}
+    Morph: {fileID: 1709254077376921, guid: c5d28f487d5b6504f9623bb7b2cab2c8, type: 2}
+  - Id: 36
+    RarityEnum: 1
+    DarkVersion: 0
+    RuLabel: Джевин
+    EnLabel: Jevin
+    Sprite: {fileID: 21300000, guid: 8563006466f1d4346badb89b2eb253a0, type: 2}
+    Morph: {fileID: 1709254077376921, guid: 57661243bb481ae468c39249a932a354, type: 2}
+  - Id: 37
+    RarityEnum: 0
+    DarkVersion: 1
+    RuLabel: Джевин Ужас
+    EnLabel: Jevin Dark
+    Sprite: {fileID: 21300000, guid: 3a696e96c13b13a46b0d048844d4236b, type: 2}
+    Morph: {fileID: 1709254077376921, guid: 542c8bc7a438b3f4d9d3b719f14d7b21, type: 2}
+  - Id: 38
+    RarityEnum: 2
+    DarkVersion: 0
+    RuLabel: Черный
+    EnLabel: Black
+    Sprite: {fileID: 21300000, guid: dd60ab316365a3a488c3d7ae29488cff, type: 2}
+    Morph: {fileID: 1709254077376921, guid: 910dc883366ad404793d6e9b56b8dc95, type: 2}
+  - Id: 39
+    RarityEnum: 4
+    DarkVersion: 1
+    RuLabel: Черный Ужас
+    EnLabel: Black Dark
+    Sprite: {fileID: 21300000, guid: b7917c7ddd75413409aae3d7827695d2, type: 2}
+    Morph: {fileID: 1709254077376921, guid: a21959e8b90d1654b80e8c405bd388bf, type: 2}
+  Rarities:
+  - RuLabel: Редкий
+    EnLabel: Rare
+  - RuLabel: Эпический
+    EnLabel: Epic
+  - RuLabel: Легендарный
+    EnLabel: Legendary
+  - RuLabel: Мифический
+    EnLabel: Mythical
+  - RuLabel: Пустота
+    EnLabel: Void

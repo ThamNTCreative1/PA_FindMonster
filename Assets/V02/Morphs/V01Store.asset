@@ -1,0 +1,214 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e3b17b33e1a4e65e5ff1db78a7b921c, type: 3}
+  m_Name: V01Store
+  m_EditorClassIdentifier: 
+  Sprunki:
+  - Id: 999
+    RuLabel: "\u0418\u0433\u0440\u043E\u043A"
+    EnLabel: Player
+    Multiplier: 1
+    Speed: 25
+    Price: 0
+    PriceRuLabel: 
+    PriceEnLabel: 
+    Morph: {fileID: 1709254077376921, guid: 1343ab6f2fde3404686c5c2ce50e6562, type: 3}
+  - Id: 0
+    RuLabel: "\u0421\u043F\u0440\u0443\u043D\u043A\u0438"
+    EnLabel: Sprunki
+    Multiplier: 1.2
+    Speed: 25
+    Price: 0
+    PriceRuLabel: "\u0411\u0435\u0441\u043F\u043B\u0430\u0442\u043D\u043E"
+    PriceEnLabel: Free
+    Morph: {fileID: 1709254077376921, guid: 96a34163b3994d645b34aa9aa4122019, type: 3}
+  - Id: 1
+    RuLabel: "\u041E\u0440\u0435\u043D"
+    EnLabel: Oren
+    Multiplier: 2
+    Speed: 27
+    Price: 24
+    PriceRuLabel: 24
+    PriceEnLabel: 24
+    Morph: {fileID: 1709254077376921, guid: d35b855269297854fa9dd7ee134b96b5, type: 3}
+  - Id: 2
+    RuLabel: "\u0420\u0430\u0434\u0434\u0438"
+    EnLabel: Raddy
+    Multiplier: 4
+    Speed: 29
+    Price: 160
+    PriceRuLabel: 160
+    PriceEnLabel: 160
+    Morph: {fileID: 1709254077376921, guid: 193b5d7939dd2324eba383910b46dea8, type: 3}
+  - Id: 3
+    RuLabel: "\u041A\u043B\u0430\u043A\u0440"
+    EnLabel: Clukr
+    Multiplier: 8
+    Speed: 31
+    Price: 560
+    PriceRuLabel: 560
+    PriceEnLabel: 560
+    Morph: {fileID: 1709254077376921, guid: 7634340aced0e9344bda14db78bec4a5, type: 3}
+  - Id: 4
+    RuLabel: "\u0412\u0435\u0441\u0435\u043B\u044B\u0439 \u0431\u043E\u0442"
+    EnLabel: Fun Bot
+    Multiplier: 12
+    Speed: 33
+    Price: 3500
+    PriceRuLabel: 3500
+    PriceEnLabel: 3500
+    Morph: {fileID: 1709254077376921, guid: 917d6308965caff449c3e52146c37c42, type: 3}
+  - Id: 5
+    RuLabel: "\u0412\u0438\u043D\u0435\u0440\u0438\u044F"
+    EnLabel: Vineria
+    Multiplier: 20
+    Speed: 35
+    Price: 7600
+    PriceRuLabel: 7600
+    PriceEnLabel: 7600
+    Morph: {fileID: 1709254077376921, guid: 43728c6be4a46774597d0f35bdfe9e35, type: 3}
+  - Id: 6
+    RuLabel: "\u0421\u0435\u0440\u044B\u0439"
+    EnLabel: Gray
+    Multiplier: 25
+    Speed: 37
+    Price: 17000
+    PriceRuLabel: 17k
+    PriceEnLabel: 17k
+    Morph: {fileID: 1709254077376921, guid: 2c21ba3916cb1dd4189b848b5d3b7b60, type: 3}
+  - Id: 7
+    RuLabel: "\u0411\u0440\u0443\u0434"
+    EnLabel: Brud
+    Multiplier: 35
+    Speed: 39
+    Price: 43000
+    PriceRuLabel: 43k
+    PriceEnLabel: 43k
+    Morph: {fileID: 1709254077376921, guid: 8cfb6db3590e19241b91e2a610fc8d87, type: 3}
+  - Id: 8
+    RuLabel: "\u0413\u0430\u0440\u043D\u043E\u043B\u0434"
+    EnLabel: Garnold
+    Multiplier: 50
+    Speed: 41
+    Price: 77000
+    PriceRuLabel: 77k
+    PriceEnLabel: 77k
+    Morph: {fileID: 1709254077376921, guid: ca732178e84c15c4c8c15f8402164e15, type: 3}
+  - Id: 9
+    RuLabel: "\u041B\u0430\u0439\u043C"
+    EnLabel: Lime
+    Multiplier: 80
+    Speed: 43
+    Price: 130000
+    PriceRuLabel: 130k
+    PriceEnLabel: 130k
+    Morph: {fileID: 1709254077376921, guid: bd6ac46b03d8366418dcbd9735d415df, type: 3}
+  - Id: 10
+    RuLabel: "\u0421\u043A\u0430\u0439"
+    EnLabel: Sky
+    Multiplier: 120
+    Speed: 45
+    Price: 350000
+    PriceRuLabel: 350k
+    PriceEnLabel: 350k
+    Morph: {fileID: 1709254077376921, guid: cdd4ab27a883ce642b04505a80c1590b, type: 3}
+  - Id: 11
+    RuLabel: "\u041C\u0438\u0441\u0442\u0435\u0440 \u0441\u043E\u043B\u043D\u0446\u0435"
+    EnLabel: Mr. Sun
+    Multiplier: 160
+    Speed: 47
+    Price: 640000
+    PriceRuLabel: 640k
+    PriceEnLabel: 640k
+    Morph: {fileID: 1709254077376921, guid: 82791b9cf744ff64d8de8ddf14e54399, type: 3}
+  - Id: 12
+    RuLabel: "\u0414\u0435\u0440\u043F\u043B"
+    EnLabel: Durple
+    Multiplier: 250
+    Speed: 49
+    Price: 1000000
+    PriceRuLabel: 1m
+    PriceEnLabel: 1m
+    Morph: {fileID: 1709254077376921, guid: 1ce8939a64790ae4e9dbf4147485defd, type: 3}
+  - Id: 13
+    RuLabel: "\u041C\u0438\u0441\u0442\u0435\u0440 \u0414\u0435\u0440\u0435\u0432\u043E"
+    EnLabel: Mr. Tree
+    Multiplier: 380
+    Speed: 51
+    Price: 2300000
+    PriceRuLabel: 2.3m
+    PriceEnLabel: 2.3m
+    Morph: {fileID: 1709254077376921, guid: a20f75b70e7fada4782c86a612b10aa6, type: 3}
+  - Id: 14
+    RuLabel: "\u0421\u0430\u0439\u043C\u043E\u043D"
+    EnLabel: Simon
+    Multiplier: 500
+    Speed: 53
+    Price: 4000000
+    PriceRuLabel: 4m
+    PriceEnLabel: 4m
+    Morph: {fileID: 1709254077376921, guid: ef105f4240285544595da934fc2790f2, type: 3}
+  - Id: 15
+    RuLabel: "\u0422\u044E\u043D\u043D\u0435\u0440"
+    EnLabel: Tunner
+    Multiplier: 900
+    Speed: 55
+    Price: 7200000
+    PriceRuLabel: 7.2m
+    PriceEnLabel: 7.2m
+    Morph: {fileID: 1709254077376921, guid: e8dda8f55e85e4d498f67593e4cd87dd, type: 3}
+  - Id: 16
+    RuLabel: "\u041C\u0438\u0441\u0442\u0435\u0440 \u0412\u0435\u0441\u0435\u043B\u044B\u0439
+      \u041A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440"
+    EnLabel: Mr. Fun Computer
+    Multiplier: 1800
+    Speed: 57
+    Price: 14000000
+    PriceRuLabel: 14m
+    PriceEnLabel: 14m
+    Morph: {fileID: 1709254077376921, guid: fb318bd9a1b0bf64486e2b1d3c67c9ea, type: 3}
+  - Id: 17
+    RuLabel: "\u0412\u0435\u043D\u0434\u0430"
+    EnLabel: Venda
+    Multiplier: 4000
+    Speed: 59
+    Price: 41000000
+    PriceRuLabel: 41m
+    PriceEnLabel: 41m
+    Morph: {fileID: 1709254077376921, guid: 9fe3b5f53a3ab0e409439b85d096a48b, type: 3}
+  - Id: 18
+    RuLabel: "\u041F\u0438\u043D\u043A\u0438"
+    EnLabel: Pinky
+    Multiplier: 6000
+    Speed: 60
+    Price: 100000000
+    PriceRuLabel: 100m
+    PriceEnLabel: 100m
+    Morph: {fileID: 1709254077376921, guid: 89ee73fb0fdb0eb448680a5d7d937c2e, type: 3}
+  - Id: 19
+    RuLabel: "\u0414\u0436\u0435\u0432\u0438\u043D"
+    EnLabel: Jevin
+    Multiplier: 8000
+    Speed: 63
+    Price: 220000000
+    PriceRuLabel: 220m
+    PriceEnLabel: 220m
+    Morph: {fileID: 1709254077376921, guid: 524671b4b29794449ba7218f6830d8a8, type: 3}
+  - Id: 20
+    RuLabel: "\u0427\u0435\u0440\u043D\u044B\u0439"
+    EnLabel: Black
+    Multiplier: 10000
+    Speed: 65
+    Price: 330000000
+    PriceRuLabel: 330m
+    PriceEnLabel: 330m
+    Morph: {fileID: 1709254077376921, guid: b15d9f2a3bcc2ae48ab4ac3217d3b3ad, type: 3}

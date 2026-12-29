@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" width="640" height="260" role="img" aria-label="Sprunki Monster Collector">
+  <!-- Code-native vector identity for the WebView loading screen (hand-written SVG, no bitmap generator).
+       Mascot modelled on the in-game "Oren" Sprunki (orange, headphones); gem = in-game crystal currency. -->
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff27a"/>
+      <stop offset="0.55" stop-color="#ffd23a"/>
+      <stop offset="1" stop-color="#ff9f1c"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffb347"/>
+      <stop offset="1" stop-color="#ff7a12"/>
+    </linearGradient>
+    <linearGradient id="pill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a45cff"/>
+      <stop offset="1" stop-color="#6a2fd6"/>
+    </linearGradient>
+    <style>
+      .ink { stroke: #241337; stroke-width: 5; stroke-linejoin: round; stroke-linecap: round; }
+      .word { font-family: "Arial Black", "Arial Rounded MT Bold", "Roboto", sans-serif; font-weight: 900; paint-order: stroke; stroke: #241337; stroke-linejoin: round; }
+      .mascot { animation: bob 1.6s ease-in-out infinite; transform-origin: 112px 250px; }
+      .eyes { animation: blink 4.2s infinite; transform-origin: 112px 102px; }
+      .note { animation: float 2.4s ease-in-out infinite; }
+      .note.n2 { animation-delay: -0.8s; }
+      .note.n3 { animation-delay: -1.6s; }
+      .gem { animation: shine 2s ease-in-out infinite; transform-origin: 596px 40px; }
+      @keyframes bob { 0%, 100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-8px) rotate(2deg); } }
+      @keyframes blink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(0.1); } }
+      @keyframes float { 0%, 100% { transform: translateY(0); opacity: 1; } 50% { transform: translateY(-10px); opacity: 0.75; } }
+      @keyframes shine { 0%, 100% { transform: scale(1) rotate(0deg); } 50% { transform: scale(1.12) rotate(8deg); } }
+      @media (prefers-reduced-motion: reduce) { .mascot, .eyes, .note, .gem { animation: none; } }
+    </style>
+  </defs>
+
+  <!-- music notes -->
+  <g class="note" fill="#ff3b5c">
+    <path class="ink" d="M20 70 v-38 l22 -6 v34" fill="none"/>
+    <ellipse class="ink" cx="14" cy="72" rx="9" ry="7"/>
+    <ellipse class="ink" cx="36" cy="62" rx="9" ry="7"/>
+  </g>
+  <g class="note n2" fill="#3ddc5a">
+    <path class="ink" d="M192 44 v-30" fill="none"/>
+    <path class="ink" d="M192 14 q12 6 10 18" fill="none"/>
+    <ellipse class="ink" cx="185" cy="46" rx="9" ry="7"/>
+  </g>
+  <g class="note n3" fill="#2f8bff">
+    <path class="ink" d="M200 150 v-26" fill="none"/>
+    <ellipse class="ink" cx="193" cy="152" rx="8" ry="6"/>
+  </g>
+
+  <!-- mascot -->
+  <g class="mascot">
+    <path class="ink" d="M56 250 Q68 172 100 150 L124 150 Q156 172 168 250 Z" fill="url(#orange)"/>
+    <circle class="ink" cx="52" cy="196" r="17" fill="#ff9a2a"/>
+    <circle class="ink" cx="172" cy="196" r="17" fill="#ff9a2a"/>
+    <path class="ink" d="M84 52 L70 22 M140 52 L154 22" fill="none"/>
+    <circle class="ink" cx="68" cy="19" r="12" fill="#ffb347"/>
+    <circle class="ink" cx="156" cy="19" r="12" fill="#ffb347"/>
+    <circle class="ink" cx="112" cy="100" r="62" fill="url(#orange)"/>
+    <path d="M42 106 A70 70 0 0 1 182 106" fill="none" stroke="#241337" stroke-width="18" stroke-linecap="round"/>
+    <path d="M42 106 A70 70 0 0 1 182 106" fill="none" stroke="#ffd23a" stroke-width="9" stroke-linecap="round"/>
+    <rect class="ink" x="30" y="86" width="24" height="46" rx="11" fill="#ffd23a"/>
+    <rect class="ink" x="170" y="86" width="24" height="46" rx="11" fill="#ffd23a"/>
+    <g class="eyes">
+      <ellipse class="ink" cx="89" cy="102" rx="19" ry="15" fill="#fff"/>
+      <ellipse class="ink" cx="135" cy="102" rx="19" ry="15" fill="#fff"/>
+      <circle cx="91" cy="107" r="8" fill="#241337"/>
+      <circle cx="137" cy="107" r="8" fill="#241337"/>
+      <path class="ink" d="M70 100 Q89 88 108 100 Z M116 100 Q135 88 154 100 Z" fill="#ff8a1f"/>
+    </g>
+    <ellipse cx="112" cy="136" rx="6" ry="8" fill="#241337"/>
+  </g>
+
+  <!-- wordmark -->
+  <text class="word" x="214" y="122" font-size="92" fill="url(#gold)" stroke-width="12" textLength="404" lengthAdjust="spacingAndGlyphs">SPRUNKI</text>
+  <rect class="ink" x="214" y="140" width="404" height="56" rx="28" fill="url(#pill)"/>
+  <text class="word" x="416" y="179" font-size="31" fill="#fff" stroke-width="6" text-anchor="middle" textLength="364" lengthAdjust="spacingAndGlyphs">MONSTER COLLECTOR</text>
+
+  <!-- crystal -->
+  <g class="gem">
+    <path class="ink" d="M596 14 L620 34 L596 68 L572 34 Z" fill="#ffcf3a"/>
+    <path d="M572 34 L620 34 M584 24 L596 34 L608 24 M596 34 L596 68" fill="none" stroke="#c96a00" stroke-width="2.5"/>
+    <path d="M588 22 L594 18 L590 30 Z" fill="#fffbe0"/>
+  </g>
+</svg>
