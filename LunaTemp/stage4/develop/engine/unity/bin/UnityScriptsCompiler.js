@@ -1,6 +1,6 @@
-if ( TRACE ) { TRACE( JSON.parse( '["GameController#init","GameController#PlayBurst","GameController#Goal#get","GameController#Bonus#get","GameController#Next#get","GameController#Area#get","GameController#MusicEnabled#get","GameController#init","GameController#Skin","GameController#Start","GameController#PlayOn","GameController#Play","GameController#PlayEvent","GameController#GoHome","GameController#ReturnHome","GameController#MoveHome","GameController#Respawn","GameController#RecoverFromFall","GameController#Caught","GameController#ShowDeath","GameController#PoseDeathArms","GameController#ReleaseDeathFrame","GameController#EndDeath","GameController#ResetRespawnZoom","GameController#OnDisable","GameController#TickDeath","GameController#Jump","GameController#Orbit","GameController#Move","GameController#BlockingNormal","GameController#KeepOutside","GameController#Integrate","GameController#IntegrateVertical","GameController#UpdateCamera","GameController#LateUpdate","GameController#Update","GameController#CheckPad","GameController#UpdateGuide","GameController#RewardFor","GameController#Credit","GameController#Earn","GameController#Buy","GameController#PlayBurstAtFeet","GameController#Equip","GameController#SetStage","GameController#SetMusic","GameController#ApplySong","GameController#Rebirth","GameplayPointer#init","GameplayPointer#OnPointerDown","GameplayPointer#OnDrag","GameplayPointer#UpdateStick","GameplayPointer#OnPointerUp","GameplayPointer#OnDisable","GameplayPointer#Release","HuntHUD#init","HuntHUD#Amount","HuntHUD#Clock","HuntHUD#init","HuntHUD#Bind","HuntHUD#ShowSong","HuntHUD#ClearShortage","HuntHUD#OnMorph","HuntHUD#HideMusicHint","HuntHUD#NotEnough","HuntHUD#ShowPanel","HuntHUD#ClosePanel","HuntHUD#Toggle","HuntHUD#Boost","HuntHUD#Notice","HuntHUD#ShowRebirth","HuntHUD#AnimateRebirth","HuntHUD#Reward","HuntHUD#Gain","HuntHUD#DrawPickup","HuntHUD#UpdatePickups","HuntHUD#Show","HuntHUD#Animate","HuntHUD#AnimateRays","HuntHUD#Refresh","HuntHUD#Roll","HuntHUD#UpdateBoost","HuntHUD#RefreshClock","HuntHUD#Update","HuntHUD.CrystalPopup#init","HuntUIEffect#init","HuntUIEffect#OnPointerDown","HuntUIEffect#Open","HuntUIEffect#Close","HuntUIEffect#Begin","HuntUIEffect#LateUpdate","HuntUIEffect#OnDisable","HuntVoice#HasClip#get","HuntVoice#init","HuntVoice#ctor","HuntVoice#TickAtDistance","HuntVoice#Tick","HuntVoice#TickVoice","HuntWorld#Begin","HuntWorld#TouchGround","HuntWorld#FaceSigns","HuntWorld#Tick","HuntWorld#Collect","HuntWorld#Chase","HuntWorld#Patrol","HuntWorld#Course","HuntWorld.Bot#init","HuntWorld.Zone#init","LayoutController#GetPopupScale","LayoutController#Update","MCGH.Imported.SprunkiCharacterView#Tracks#get","MCGH.Imported.SprunkiCharacterView#TickFor","V01GameController#init","V01GameController#PlayBurst","V01GameController#Goal#get","V01GameController#Bonus#get","V01GameController#Next#get","V01GameController#Area#get","V01GameController#MusicEnabled#get","V01GameController#init","V01GameController#Skin","V01GameController#Start","V01GameController#PlayOn","V01GameController#Play","V01GameController#PlayEvent","V01GameController#ReturnHome","V01GameController#MoveHome","V01GameController#Respawn","V01GameController#RecoverFromFall","V01GameController#Caught","V01GameController#ShowDeath","V01GameController#PoseDeathArms","V01GameController#ReleaseDeathFrame","V01GameController#EndDeath","V01GameController#ResetRespawnZoom","V01GameController#OnDisable","V01GameController#TickDeath","V01GameController#Retry","V01GameController#Jump","V01GameController#Orbit","V01GameController#Move","V01GameController#BlockingNormal","V01GameController#KeepOutside","V01GameController#Integrate","V01GameController#IntegrateVertical","V01GameController#UpdateCamera","V01GameController#LateUpdate","V01GameController#Update","V01GameController#CheckPad","V01GameController#UpdateGuide","V01GameController#RewardFor","V01GameController#Credit","V01GameController#Earn","V01GameController#Buy","V01GameController#PlayBurstAtFeet","V01GameController#Equip","V01GameController#SetStage","V01GameController#SetMusic","V01GameController#ApplySong","V01GameplayPointer#init","V01GameplayPointer#OnPointerDown","V01GameplayPointer#OnDrag","V01GameplayPointer#UpdateStick","V01GameplayPointer#OnPointerUp","V01GameplayPointer#OnDisable","V01GameplayPointer#Release","V01HuntHUD#init","V01HuntHUD#Amount","V01HuntHUD#Clock","V01HuntHUD#init","V01HuntHUD#OpenDownload","V01HuntHUD#ShowLoss","V01HuntHUD#HideLoss","V01HuntHUD#UpdateHints","V01HuntHUD#Bind","V01HuntHUD#ShowSong","V01HuntHUD#ClearShortage","V01HuntHUD#OnMorph","V01HuntHUD#ShowMusicHint","V01HuntHUD#HideMusicHint","V01HuntHUD#NotEnough","V01HuntHUD#ShowPanel","V01HuntHUD#ClosePanel","V01HuntHUD#Toggle","V01HuntHUD#Notice","V01HuntHUD#Reward","V01HuntHUD#Gain","V01HuntHUD#DrawPickup","V01HuntHUD#UpdatePickups","V01HuntHUD#Show","V01HuntHUD#Animate","V01HuntHUD#AnimateRays","V01HuntHUD#Refresh","V01HuntHUD#Update","V01HuntHUD.CrystalPopup#init","V01HuntUIEffect#init","V01HuntUIEffect#OnPointerDown","V01HuntUIEffect#Open","V01HuntUIEffect#Close","V01HuntUIEffect#Begin","V01HuntUIEffect#LateUpdate","V01HuntUIEffect#OnDisable","V01HuntVoice#HasClip#get","V01HuntVoice#init","V01HuntVoice#ctor","V01HuntVoice#TickAtDistance","V01HuntVoice#Tick","V01HuntVoice#TickVoice","V01HuntWorld#Begin","V01HuntWorld#TouchGround","V01HuntWorld#FaceSigns","V01HuntWorld#Tick","V01HuntWorld#Collect","V01HuntWorld#Chase","V01HuntWorld#Patrol","V01HuntWorld#Course","V01HuntWorld.Bot#init","V01HuntWorld.Zone#init","V01LayoutController#GetPopupScale","V01LayoutController#Update","V01LunaController#init","V01LunaController#Awake","V01LunaController#OnRetry","V01LunaController#CoinCollected","V01LunaController#Update","V01LunaController#EnterDownloadPad","V01LunaController#Install"]' ) ); }
+if ( TRACE ) { TRACE( JSON.parse( '["GameController#init","GameController#PlayBurst","GameController#Goal#get","GameController#Bonus#get","GameController#Next#get","GameController#Area#get","GameController#MusicEnabled#get","GameController#init","GameController#Skin","GameController#Start","GameController#PlayOn","GameController#Play","GameController#PlayEvent","GameController#GoHome","GameController#ReturnHome","GameController#MoveHome","GameController#Respawn","GameController#RecoverFromFall","GameController#Caught","GameController#ShowDeath","GameController#PoseDeathArms","GameController#ReleaseDeathFrame","GameController#EndDeath","GameController#ResetRespawnZoom","GameController#OnDisable","GameController#TickDeath","GameController#Jump","GameController#Orbit","GameController#Move","GameController#BlockingNormal","GameController#KeepOutside","GameController#Integrate","GameController#IntegrateVertical","GameController#UpdateCamera","GameController#LateUpdate","GameController#Update","GameController#CheckPad","GameController#UpdateGuide","GameController#RewardFor","GameController#Credit","GameController#Earn","GameController#Buy","GameController#PlayBurstAtFeet","GameController#Equip","GameController#SetStage","GameController#SetMusic","GameController#ApplySong","GameController#Rebirth","GameplayPointer#init","GameplayPointer#OnPointerDown","GameplayPointer#OnDrag","GameplayPointer#UpdateStick","GameplayPointer#OnPointerUp","GameplayPointer#OnDisable","GameplayPointer#Release","HuntHUD#init","HuntHUD#Amount","HuntHUD#Clock","HuntHUD#init","HuntHUD#Bind","HuntHUD#ShowSong","HuntHUD#ClearShortage","HuntHUD#OnMorph","HuntHUD#HideMusicHint","HuntHUD#NotEnough","HuntHUD#ShowPanel","HuntHUD#ClosePanel","HuntHUD#Toggle","HuntHUD#Boost","HuntHUD#Notice","HuntHUD#ShowRebirth","HuntHUD#AnimateRebirth","HuntHUD#Reward","HuntHUD#Gain","HuntHUD#DrawPickup","HuntHUD#UpdatePickups","HuntHUD#Show","HuntHUD#Animate","HuntHUD#AnimateRays","HuntHUD#Refresh","HuntHUD#Roll","HuntHUD#UpdateBoost","HuntHUD#RefreshClock","HuntHUD#Update","HuntHUD.CrystalPopup#init","HuntUIEffect#init","HuntUIEffect#OnPointerDown","HuntUIEffect#Open","HuntUIEffect#Close","HuntUIEffect#Begin","HuntUIEffect#LateUpdate","HuntUIEffect#OnDisable","HuntVoice#HasClip#get","HuntVoice#init","HuntVoice#ctor","HuntVoice#TickAtDistance","HuntVoice#Tick","HuntVoice#TickVoice","HuntWorld#Begin","HuntWorld#TouchGround","HuntWorld#FaceSigns","HuntWorld#Tick","HuntWorld#Collect","HuntWorld#Chase","HuntWorld#Patrol","HuntWorld#Course","HuntWorld.Bot#init","HuntWorld.Zone#init","LayoutController#GetPopupScale","LayoutController#Update","MCGH.Imported.SprunkiCharacterView#Tracks#get","MCGH.Imported.SprunkiCharacterView#TickFor","V01CardPopup#init","V01CardPopup#init","V01CardPopup#Bind","V01CardPopup#EnlargeTall","V01CardPopup#Arrange","V01CardPopup#Pick","V01CardPopup#ShakeDenied","V01CardPopup#Update","V01CardStats#getDefaultValue","V01CardStats#ctor","V01CardStats#getHashCode","V01CardStats#equals","V01CardStats#$clone","V01Confetti#init","V01Confetti#init","V01Confetti#Fire","V01Confetti#Build","V01Confetti#Update","V01Confetti.Piece#init","V01GameController#init","V01GameController#PlayBurst","V01GameController#Goal#get","V01GameController#Bonus#get","V01GameController#Area#get","V01GameController#CanCollectCoins#get","V01GameController#Locked#get","V01GameController#MusicEnabled#get","V01GameController#init","V01GameController#Skin","V01GameController#Start","V01GameController#SpeedOf","V01GameController#MultiplierOf","V01GameController#Pay","V01GameController#ChooseCard","V01GameController#TickMorph","V01GameController#StartQuest","V01GameController#CheckWin","V01GameController#TickWin","V01GameController#PlayOn","V01GameController#Play","V01GameController#PlayEvent","V01GameController#ReturnHome","V01GameController#MoveHome","V01GameController#Respawn","V01GameController#RecoverFromFall","V01GameController#Caught","V01GameController#ShowDeath","V01GameController#PoseDeathArms","V01GameController#ReleaseDeathFrame","V01GameController#EndDeath","V01GameController#ResetRespawnZoom","V01GameController#OnDisable","V01GameController#TickDeath","V01GameController#Retry","V01GameController#Jump","V01GameController#Orbit","V01GameController#Move","V01GameController#BlockingNormal","V01GameController#KeepOutside","V01GameController#Integrate","V01GameController#IntegrateVertical","V01GameController#UpdateCamera","V01GameController#LateUpdate","V01GameController#Update","V01GameController#CheckPad","V01GameController#UpdateGuide","V01GameController#RewardFor","V01GameController#Credit","V01GameController#Earn","V01GameController#UsePad","V01GameController#PlayBurstAtFeet","V01GameController#Equip","V01GameController#SetStage","V01GameController#SetMusic","V01GameController#ApplySong","V01GameplayPointer#init","V01GameplayPointer#OnPointerDown","V01GameplayPointer#OnDrag","V01GameplayPointer#UpdateStick","V01GameplayPointer#OnPointerUp","V01GameplayPointer#OnDisable","V01GameplayPointer#Release","V01HuntHUD#init","V01HuntHUD#Amount","V01HuntHUD#Clock","V01HuntHUD#init","V01HuntHUD#OpenDownload","V01HuntHUD#ShowLoss","V01HuntHUD#ShowCards","V01HuntHUD#ShowQuest","V01HuntHUD#HideQuest","V01HuntHUD#ShowSideButtons","V01HuntHUD#ShowWin","V01HuntHUD#HideLoss","V01HuntHUD#UpdateHints","V01HuntHUD#Bind","V01HuntHUD#ShowSong","V01HuntHUD#ClearShortage","V01HuntHUD#OnMorph","V01HuntHUD#ShowMusicHint","V01HuntHUD#HideMusicHint","V01HuntHUD#ShowLocked","V01HuntHUD#ShowPanel","V01HuntHUD#ClosePanel","V01HuntHUD#Toggle","V01HuntHUD#Notice","V01HuntHUD#Reward","V01HuntHUD#Gain","V01HuntHUD#DrawPickup","V01HuntHUD#UpdatePickups","V01HuntHUD#Show","V01HuntHUD#Animate","V01HuntHUD#ShowWallet","V01HuntHUD#CountDown","V01HuntHUD#UpdateWallet","V01HuntHUD#Refresh","V01HuntHUD#Update","V01HuntHUD.CrystalPopup#init","V01HuntUIEffect#init","V01HuntUIEffect#OnPointerDown","V01HuntUIEffect#Open","V01HuntUIEffect#Close","V01HuntUIEffect#ShowBackdrop","V01HuntUIEffect#Begin","V01HuntUIEffect#LateUpdate","V01HuntUIEffect#OnDisable","V01HuntVoice#HasClip#get","V01HuntVoice#init","V01HuntVoice#ctor","V01HuntVoice#TickAtDistance","V01HuntVoice#Tick","V01HuntVoice#TickVoice","V01HuntWorld#Begin","V01HuntWorld#TouchGround","V01HuntWorld#FaceSigns","V01HuntWorld#Tick","V01HuntWorld#Collect","V01HuntWorld#Chase","V01HuntWorld#Patrol","V01HuntWorld#Course","V01HuntWorld.Bot#init","V01HuntWorld.Zone#init","V01LayoutController#GetPopupScale","V01LayoutController#Update","V01LunaController#init","V01LunaController#Awake","V01LunaController#OnRetry","V01LunaController#CoinCollected","V01LunaController#Update","V01LunaController#EndGame","V01LunaController#CardStats","V01LunaController#Stats","V01LunaController#EnterDownloadPad","V01LunaController#Install","V01QuestIntro#init","V01QuestIntro#init","V01QuestIntro#Open","V01QuestIntro#Continue","V01QuestIntro#LateUpdate","V01QuestIntro#Draw","V01QuestIntro#OnDestroy"]' ) ); }
 /**
- * @version 1.0.9855.31870
+ * @version 1.0.9860.30659
  * @copyright anton
  * @compiler Bridge.NET 17.9.42-luna
  */
@@ -2614,6 +2614,452 @@ if ( TRACE ) { TRACE( "MCGH.Imported.SprunkiCharacterView#TickFor", this ); }
     });
     /*MCGH.Imported.SprunkiStoreConfigs end.*/
 
+    /*V01CardPopup start.*/
+    Bridge.define("V01CardPopup", {
+        inherits: [UnityEngine.MonoBehaviour],
+        statics: {
+            fields: {
+                ClickTime: 0,
+                DenyTime: 0
+            },
+            ctors: {
+                init: function () {
+if ( TRACE ) { TRACE( "V01CardPopup#init", this ); }
+
+                    this.ClickTime = 0.45;
+                    this.DenyTime = 0.4;
+                }
+            }
+        },
+        fields: {
+            effect: null,
+            title: null,
+            cards: null,
+            portraitSize: null,
+            landscapeSize: null,
+            portraitStep: null,
+            landscapeStep: 0,
+            titleHeight: 0,
+            tallScale: 0,
+            game: null,
+            stats: null,
+            expensive: null,
+            affordable: null,
+            chosen: 0,
+            denied: 0,
+            clicked: 0,
+            deniedAt: 0
+        },
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "V01CardPopup#init", this ); }
+
+                this.portraitSize = new UnityEngine.Vector2();
+                this.landscapeSize = new UnityEngine.Vector2();
+                this.portraitStep = new UnityEngine.Vector2();
+                this.expensive = new UnityEngine.Color();
+                this.portraitSize = new pc.Vec2( 940, 1430 );
+                this.landscapeSize = new pc.Vec2( 1800, 790 );
+                this.portraitStep = new pc.Vec2( 460, 630 );
+                this.landscapeStep = 450;
+                this.titleHeight = 150;
+                this.tallScale = 1.0;
+                this.expensive = new pc.Color( 1.0, 0.2, 0.15, 1 );
+                this.chosen = -1;
+                this.denied = -1;
+            }
+        },
+        methods: {
+            /*V01CardPopup.Bind start.*/
+            Bind: function (owner) {
+if ( TRACE ) { TRACE( "V01CardPopup#Bind", this ); }
+
+                var $t;
+                this.game = owner;
+                this.stats = System.Array.init(this.cards.length, function (){
+                    return new V01CardStats();
+                }, V01CardStats);
+                this.affordable = System.Array.init(this.cards.length, false, System.Boolean);
+                var any = false;
+                for (var i = 0; i < this.cards.length; i = (i + 1) | 0) {
+                    var card = this.cards[i];
+                    var s = this.game.luna.CardStats(i);
+                    this.stats[i] = s.$clone();
+                    this.affordable[i] = System.Int64(s.price).lte(this.game.coins);
+                    any = !!(any | this.affordable[i]);
+                    card.icon.sprite = ($t = this.game.hud.icons)[s.id].GetComponent(UnityEngine.UI.Image).sprite;
+                    this.EnlargeTall(card.icon, s.id === V01Sprunki.FunBot);
+                    card.title.text = s.label;
+                    card.coin.text = "x" + (System.Single.format(s.coin, "0.##") || "") + " COIN";
+                    card.speed.text = "+" + (System.Single.format(s.speed, "0.##") || "") + " SPEED";
+                    card.price.text = s.price > 0 ? "<sprite=0> " + (V01HuntHUD.Amount(System.Int64(s.price)) || "") : "FREE";
+                    card.flash.color = new pc.Color( 1, 1, 1, 0 );
+                    var index = { v : i };
+                    card.button.onClick.AddListener((function ($me, index) {
+                        return Bridge.fn.bind($me, function () {
+                            this.Pick(index.v);
+                        });
+                    })(this, index));
+                }
+                // Never trap the player: with too little money for every card, all stay open.
+                for (var i1 = 0; i1 < this.cards.length; i1 = (i1 + 1) | 0) {
+                    if (!any) {
+                        this.affordable[i1] = true;
+                    }
+                    if (!this.affordable[i1]) {
+                        this.cards[i1].price.color = this.expensive.$clone();
+                    }
+                }
+            },
+            /*V01CardPopup.Bind end.*/
+
+            /*V01CardPopup.EnlargeTall start.*/
+            EnlargeTall: function (icon, tall) {
+if ( TRACE ) { TRACE( "V01CardPopup#EnlargeTall", this ); }
+
+                if (!tall) {
+                    return;
+                }
+                var area = icon.rectTransform;
+                var extra = area.sizeDelta.y * (this.tallScale - 1);
+                area.sizeDelta = area.sizeDelta.$clone().scale( this.tallScale );
+                area.anchoredPosition = area.anchoredPosition.$clone().add( pc.Vec2.UP.clone().scale( (extra * 0.5) ) );
+            },
+            /*V01CardPopup.EnlargeTall end.*/
+
+            /*V01CardPopup.Arrange start.*/
+            Arrange: function (landscape) {
+if ( TRACE ) { TRACE( "V01CardPopup#Arrange", this ); }
+
+                var panel = Bridge.cast(this.transform, UnityEngine.RectTransform);
+                panel.sizeDelta = landscape ? this.landscapeSize.$clone() : this.portraitSize.$clone();
+                this.title.anchoredPosition = new pc.Vec2( 0, (panel.sizeDelta.y - this.titleHeight) * 0.5 );
+                for (var i = 0; i < this.cards.length; i = (i + 1) | 0) {
+                    var point = landscape ? new pc.Vec2( (i - (((this.cards.length - 1) | 0)) * 0.5) * this.landscapeStep, 0 ) : new pc.Vec2( (i % 2 - 0.5) * this.portraitStep.x, (0.5 - ((Bridge.Int.div(i, 2)) | 0)) * this.portraitStep.y );
+                    this.cards[i].root.anchoredPosition = point.$clone().add( new pc.Vec2( pc.Vec2.UP.x, -pc.Vec2.UP.y ).scale( (this.titleHeight * 0.5) ) );
+                }
+            },
+            /*V01CardPopup.Arrange end.*/
+
+            /*V01CardPopup.Pick start.*/
+            Pick: function (index) {
+if ( TRACE ) { TRACE( "V01CardPopup#Pick", this ); }
+
+                if (this.chosen >= 0) {
+                    return;
+                }
+                if (!this.affordable[index]) {
+                    if (this.denied >= 0) {
+                        this.cards[this.denied].root.localRotation = pc.Quat.IDENTITY.clone();
+                    }
+                    this.denied = index;
+                    this.deniedAt = UnityEngine.Time.time;
+                    if (!this.game.muted) {
+                        this.game.world.warning.Play();
+                    }
+                    return;
+                }
+                this.chosen = index;
+                this.clicked = UnityEngine.Time.time;
+                // Only the cards stay for the click animation.
+                this.effect.ShowBackdrop(false);
+                this.title.gameObject.SetActive(false);
+                this.cards[index].root.SetAsLastSibling();
+                this.game.Play(this.game.hud.popupSound);
+                this.game.Pay(this.stats[index].price);
+            },
+            /*V01CardPopup.Pick end.*/
+
+            /*V01CardPopup.ShakeDenied start.*/
+            ShakeDenied: function () {
+if ( TRACE ) { TRACE( "V01CardPopup#ShakeDenied", this ); }
+
+                if (this.denied < 0) {
+                    return;
+                }
+                var t = (UnityEngine.Time.time - this.deniedAt) / V01CardPopup.DenyTime;
+                var angle = t < 1 ? 5.0 * (1 - t) * Math.sin(t * 30.0) : 0;
+                this.cards[this.denied].root.localRotation = new pc.Quat().setFromEulerAngles_Unity( 0, 0, angle );
+                if (t >= 1) {
+                    this.denied = -1;
+                }
+            },
+            /*V01CardPopup.ShakeDenied end.*/
+
+            /*V01CardPopup.Update start.*/
+            Update: function () {
+if ( TRACE ) { TRACE( "V01CardPopup#Update", this ); }
+
+                if (UnityEngine.MonoBehaviour.op_Equality(this.game, null)) {
+                    return;
+                }
+                this.ShakeDenied();
+                if (this.chosen < 0) {
+                    // A small wave across the cards invites the first tap.
+                    for (var i = 0; i < this.cards.length; i = (i + 1) | 0) {
+                        this.cards[i].root.localScale = new pc.Vec3( 1, 1, 1 ).clone().scale( (1 + 0.025 * Math.sin(UnityEngine.Time.time * 4 - i * 0.9)) );
+                    }
+                    return;
+                }
+                var t = Math.max(0, Math.min(1, (UnityEngine.Time.time - this.clicked) / V01CardPopup.ClickTime));
+                for (var i1 = 0; i1 < this.cards.length; i1 = (i1 + 1) | 0) {
+                    if (i1 !== this.chosen) {
+                        this.cards[i1].root.localScale = new pc.Vec3( 1, 1, 1 ).clone().scale( (1 - pc.math.smoothstep(0, 1, t * 1.6)) );
+                        continue;
+                    }
+                    // Press in, then punch out.
+                    var scale = t < 0.25 ? pc.math.lerp(1, 0.86, t / 0.25) : pc.math.lerp(0.86, 1.15, pc.math.smoothstep(0, 1, (t - 0.25) / 0.45));
+                    this.cards[i1].root.localScale = new pc.Vec3( 1, 1, 1 ).clone().scale( scale );
+                    var flash = t < 0.25 ? t / 0.25 : 1 - (t - 0.25) / 0.75;
+                    this.cards[i1].flash.color = new pc.Color( 1, 1, 1, 0.85 * flash );
+                }
+                if (t < 1 || !this.game.Choosing) {
+                    return;
+                }
+                this.effect.Close();
+                this.game.ChooseCard(this.stats[this.chosen]);
+            },
+            /*V01CardPopup.Update end.*/
+
+
+        }
+    });
+    /*V01CardPopup end.*/
+
+    /*V01CardPopup+Card start.*/
+    Bridge.define("V01CardPopup.Card", {
+        $kind: 1002,
+        fields: {
+            root: null,
+            button: null,
+            icon: null,
+            flash: null,
+            title: null,
+            coin: null,
+            speed: null,
+            price: null
+        }
+    });
+    /*V01CardPopup+Card end.*/
+
+    /*V01CardStats start.*/
+    Bridge.define("V01CardStats", {
+        $kind: 4,
+        statics: {
+            methods: {
+                getDefaultValue: function () {
+if ( TRACE ) { TRACE( "V01CardStats#getDefaultValue", this ); }
+ return new V01CardStats(); }
+            }
+        },
+        fields: {
+            id: 0,
+            label: null,
+            coin: 0,
+            speed: 0,
+            price: 0
+        },
+        ctors: {
+            ctor: function () {
+if ( TRACE ) { TRACE( "V01CardStats#ctor", this ); }
+
+                this.$initialize();
+            }
+        },
+        methods: {
+            getHashCode: function () {
+if ( TRACE ) { TRACE( "V01CardStats#getHashCode", this ); }
+
+                var h = Bridge.addHash([4463395883, this.id, this.label, this.coin, this.speed, this.price]);
+                return h;
+            },
+            equals: function (o) {
+if ( TRACE ) { TRACE( "V01CardStats#equals", this ); }
+
+                if (!Bridge.is(o, V01CardStats)) {
+                    return false;
+                }
+                return Bridge.equals(this.id, o.id) && Bridge.equals(this.label, o.label) && Bridge.equals(this.coin, o.coin) && Bridge.equals(this.speed, o.speed) && Bridge.equals(this.price, o.price);
+            },
+            $clone: function (to) {
+if ( TRACE ) { TRACE( "V01CardStats#$clone", this ); }
+
+                var s = to || new V01CardStats();
+                s.id = this.id;
+                s.label = this.label;
+                s.coin = this.coin;
+                s.speed = this.speed;
+                s.price = this.price;
+                return s;
+            }
+        }
+    });
+    /*V01CardStats end.*/
+
+    /*V01Confetti start.*/
+    Bridge.define("V01Confetti", {
+        inherits: [UnityEngine.MonoBehaviour],
+        statics: {
+            fields: {
+                Drag: 0
+            },
+            ctors: {
+                init: function () {
+if ( TRACE ) { TRACE( "V01Confetti#init", this ); }
+
+                    this.Drag = 2.4;
+                }
+            }
+        },
+        fields: {
+            colors: null,
+            piecesPerShot: 0,
+            pieces: null,
+            next: 0
+        },
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "V01Confetti#init", this ); }
+
+                this.piecesPerShot = 80;
+            }
+        },
+        methods: {
+            /*V01Confetti.Fire start.*/
+            Fire: function () {
+if ( TRACE ) { TRACE( "V01Confetti#Fire", this ); }
+
+                if (this.pieces == null) {
+                    this.Build();
+                }
+                this.gameObject.SetActive(true);
+                // The parent canvas is always active, so its size is valid on the first frame.
+                var size = Bridge.cast(this.transform.parent, UnityEngine.RectTransform).rect.size.$clone();
+                for (var i = 0; i < this.piecesPerShot; i = (i + 1) | 0) {
+                    var p = this.pieces[this.next];
+                    this.next = (((this.next + 1) | 0)) % this.pieces.length;
+                    var side = i % 2 === 0 ? -1 : 1;
+                    p.from = new pc.Vec2( side * size.x * 0.52, -size.y * 0.42 );
+                    p.reach = new pc.Vec2( -side * size.x * UnityEngine.Random.Range$1(0.05, 0.95), size.y * UnityEngine.Random.Range$1(0.55, 1.15) );
+                    p.start = UnityEngine.Time.time + UnityEngine.Random.Range$1(0.0, 0.12);
+                    p.life = UnityEngine.Random.Range$1(2.4, 3.6);
+                    p.spin = UnityEngine.Random.Range$1(-260.0, 260.0);
+                    p.flip = UnityEngine.Random.Range$1(5.0, 11.0);
+                    p.sway = UnityEngine.Random.Range$1(0.0, 6.28);
+                    p.body.sizeDelta = new pc.Vec2( UnityEngine.Random.Range$1(22.0, 36.0), UnityEngine.Random.Range$1(36.0, 56.0) );
+                    p.image.color = this.colors[UnityEngine.Random.Range(0, this.colors.length)].$clone();
+                }
+            },
+            /*V01Confetti.Fire end.*/
+
+            /*V01Confetti.Build start.*/
+            Build: function () {
+if ( TRACE ) { TRACE( "V01Confetti#Build", this ); }
+
+                var $t, $t1;
+                // Room for two overlapping shots.
+                this.pieces = System.Array.init(Bridge.Int.mul(this.piecesPerShot, 2), null, V01Confetti.Piece);
+                for (var i = 0; i < this.pieces.length; i = (i + 1) | 0) {
+                    var item = new UnityEngine.GameObject.$ctor3("Paper", UnityEngine.RectTransform);
+                    item.layer = this.gameObject.layer;
+                    item.transform.SetParent(this.transform, false);
+                    var p = new V01Confetti.Piece();
+                    p.body = Bridge.cast(item.transform, UnityEngine.RectTransform);
+                    // Luna creates runtime RectTransforms anchored to the bottom left corner, Unity to the centre.
+                    p.body.anchorMin = ($t = ($t1 = new pc.Vec2( 0.5, 0.5 ), p.body.pivot = $t1.$clone(), $t1), p.body.anchorMax = $t.$clone(), $t);
+                    p.body.anchoredPosition = pc.Vec2.ZERO.clone();
+                    p.image = item.AddComponent(UnityEngine.UI.Image);
+                    p.image.raycastTarget = false;
+                    p.image.enabled = false;
+                    this.pieces[i] = p;
+                }
+            },
+            /*V01Confetti.Build end.*/
+
+            /*V01Confetti.Update start.*/
+            Update: function () {
+if ( TRACE ) { TRACE( "V01Confetti#Update", this ); }
+
+                var $t;
+                if (this.pieces == null) {
+                    return;
+                }
+                var fall = Bridge.cast(this.transform.parent, UnityEngine.RectTransform).rect.height * 0.42;
+                var alive = false;
+                $t = Bridge.getEnumerator(this.pieces);
+                try {
+                    while ($t.moveNext()) {
+                        var p = $t.Current;
+                        if (p.start < 0) {
+                            continue;
+                        }
+                        alive = true;
+                        var t = UnityEngine.Time.time - p.start;
+                        if (t < 0) {
+                            continue;
+                        }
+                        if (t >= p.life) {
+                            p.start = -1;
+                            p.image.enabled = false;
+                            continue;
+                        }
+                        // Fast launch slowed by air, then a steady flutter down.
+                        var launch = 1 - UnityEngine.Mathf.Exp(-2.4 * t);
+                        var drop = fall * (t - launch / V01Confetti.Drag);
+                        var point = p.from.$clone().add( p.reach.$clone().scale( launch ) ).add( new pc.Vec2( pc.Vec2.UP.x, -pc.Vec2.UP.y ).scale( drop ) );
+                        point.x += 26 * Math.sin(t * 3 + p.sway) * launch;
+                        p.body.anchoredPosition = point.$clone();
+                        p.body.localRotation = new pc.Quat().setFromEulerAngles_Unity( 0, 0, p.sway * 57 + p.spin * t );
+                        p.body.localScale = new pc.Vec3( 1, Math.cos(t * p.flip + p.sway), 1 );
+                        var c = p.image.color.$clone();
+                        c.a = Math.max(0, Math.min(1, (p.life - t) / 0.5));
+                        p.image.color = c.$clone();
+                        if (!p.image.enabled) {
+                            p.image.enabled = true;
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+                if (!alive) {
+                    this.gameObject.SetActive(false);
+                }
+            },
+            /*V01Confetti.Update end.*/
+
+
+        }
+    });
+    /*V01Confetti end.*/
+
+    /*V01Confetti+Piece start.*/
+    Bridge.define("V01Confetti.Piece", {
+        $kind: 1002,
+        fields: {
+            body: null,
+            image: null,
+            from: null,
+            reach: null,
+            start: 0,
+            life: 0,
+            spin: 0,
+            flip: 0,
+            sway: 0
+        },
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "V01Confetti.Piece#init", this ); }
+
+                this.from = new UnityEngine.Vector2();
+                this.reach = new UnityEngine.Vector2();
+                this.start = -1;
+            }
+        }
+    });
+    /*V01Confetti+Piece end.*/
+
     /*V01GameController start.*/
     Bridge.define("V01GameController", {
         inherits: [UnityEngine.MonoBehaviour],
@@ -2622,9 +3068,11 @@ if ( TRACE ) { TRACE( "MCGH.Imported.SprunkiCharacterView#TickFor", this ); }
                 GroundMask: 0,
                 SolidMask: 0,
                 Radius: 0,
+                MorphOut: 0,
+                MorphIn: 0,
+                WinDelay: 0,
                 TutorialOrbitDegrees: 0,
-                OrenPad: 0,
-                FunBotPad: 0
+                OrenPad: 0
             },
             ctors: {
                 init: function () {
@@ -2633,9 +3081,11 @@ if ( TRACE ) { TRACE( "V01GameController#init", this ); }
                     this.GroundMask = 1;
                     this.SolidMask = 257;
                     this.Radius = 0.62;
+                    this.MorphOut = 0.35;
+                    this.MorphIn = 0.5;
+                    this.WinDelay = 0.6;
                     this.TutorialOrbitDegrees = 8.0;
                     this.OrenPad = 1;
-                    this.FunBotPad = 4;
                 }
             },
             methods: {
@@ -2664,6 +3114,7 @@ if ( TRACE ) { TRACE( "V01GameController#PlayBurst", this ); }
             eastWall: null,
             northWall: null,
             zoneWall: null,
+            groundHeight: 0,
             shopEdge: null,
             zoneEdge: null,
             parkourEdge: null,
@@ -2756,6 +3207,17 @@ if ( TRACE ) { TRACE( "V01GameController#PlayBurst", this ); }
             insideDownloadPad: false,
             WaitingForRetry: false,
             TutorialStep: 0,
+            Choosing: false,
+            Won: false,
+            QuestShown: false,
+            questOpen: false,
+            card: null,
+            cardChosen: false,
+            morphSwapped: false,
+            morphStart: 0,
+            winAt: 0,
+            morphScale: null,
+            morphRotation: null,
             tutorialOrbit: null,
             guideTarget: null
         },
@@ -2774,18 +3236,6 @@ if ( TRACE ) { TRACE( "V01GameController#Bonus#get", this ); }
                     return 1 + 0.5 * this.prestige;
                 }
             },
-            Next: {
-                get: function () {
-if ( TRACE ) { TRACE( "V01GameController#Next#get", this ); }
-
-                    for (var i = 1; i < this.owned.length; i = (i + 1) | 0) {
-                        if (!this.owned[i]) {
-                            return i;
-                        }
-                    }
-                    return -1;
-                }
-            },
             Area: {
                 get: function () {
 if ( TRACE ) { TRACE( "V01GameController#Area#get", this ); }
@@ -2795,6 +3245,20 @@ if ( TRACE ) { TRACE( "V01GameController#Area#get", this ); }
                         a = (a + 1) | 0;
                     }
                     return a;
+                }
+            },
+            CanCollectCoins: {
+                get: function () {
+if ( TRACE ) { TRACE( "V01GameController#CanCollectCoins#get", this ); }
+
+                    return !this.Dying && !this.Locked && (this.cardChosen || this.TutorialStep === V01Tutorial.Collect || this.TutorialStep === V01Tutorial.Complete);
+                }
+            },
+            Locked: {
+                get: function () {
+if ( TRACE ) { TRACE( "V01GameController#Locked#get", this ); }
+
+                    return this.Choosing || this.Won || this.questOpen || this.morphStart >= 0;
                 }
             },
             MusicEnabled: {
@@ -2822,10 +3286,16 @@ if ( TRACE ) { TRACE( "V01GameController#init", this ); }
                 this.start = new UnityEngine.Vector3();
                 this.velocity = new UnityEngine.Vector3();
                 this.homePlayerRotation = new UnityEngine.Quaternion();
+                this.card = new V01CardStats();
+                this.morphScale = new UnityEngine.Vector3();
+                this.morphRotation = new UnityEngine.Quaternion();
                 this.tutorialOrbit = new UnityEngine.Vector2();
+                this.groundHeight = -21.13;
                 this.respawnZoomStart = -1.0;
                 this.owned = System.Array.init(21, false, System.Boolean);
                 this.lastPad = -1;
+                this.morphStart = -1;
+                this.winAt = -1;
             }
         },
         methods: {
@@ -2856,10 +3326,12 @@ if ( TRACE ) { TRACE( "V01GameController#Start", this ); }
                 this.east = this.eastWall.bounds.min.x - V01GameController.Radius;
                 this.north = this.northWall.bounds.min.z - V01GameController.Radius;
                 this.playerName.text = "Player" + UnityEngine.Random.Range(1000, 10000);
+                // Free skins start unlocked. ChooseCard unlocks the picked one.
                 for (var i = 0; i < this.owned.length; i = (i + 1) | 0) {
-                    this.owned[i] = i <= V01GameController.FunBotPad;
+                    this.owned[i] = this.Skin(i).Price <= 0;
                 }
                 this.unlocked = 1;
+                this.coins = System.Int64(this.luna.StartCoin);
                 this.jumpTime = -2;
                 this.sound.volume = ($t = ($t1 = (this.eventSource.volume = 1.0, 1.0), this.jumpSource.volume = $t1, $t1), this.pickupSource.volume = $t, $t);
                 this.hud.Bind(this);
@@ -2868,8 +3340,141 @@ if ( TRACE ) { TRACE( "V01GameController#Start", this ); }
                 this.ReturnHome();
                 this.hud.Refresh();
                 this.UpdateCamera();
+                this.Choosing = true;
+                this.hud.ShowCards();
             },
             /*V01GameController.Start end.*/
+
+            /*V01GameController.SpeedOf start.*/
+            SpeedOf: function (id) {
+if ( TRACE ) { TRACE( "V01GameController#SpeedOf", this ); }
+
+                return this.cardChosen && id === this.card.id ? this.Skin(-1).Speed + this.card.speed : this.Skin(id).Speed;
+            },
+            /*V01GameController.SpeedOf end.*/
+
+            /*V01GameController.MultiplierOf start.*/
+            MultiplierOf: function (id) {
+if ( TRACE ) { TRACE( "V01GameController#MultiplierOf", this ); }
+
+                return this.cardChosen && id === this.card.id ? this.card.coin : this.Skin(id).Multiplier;
+            },
+            /*V01GameController.MultiplierOf end.*/
+
+            /*V01GameController.Pay start.*/
+            Pay: function (price) {
+if ( TRACE ) { TRACE( "V01GameController#Pay", this ); }
+
+                var before = this.coins;
+                this.coins = System.Int64.max(System.Int64(0), this.coins.sub(System.Int64(price)));
+                this.hud.Refresh();
+                this.hud.CountDown(before);
+            },
+            /*V01GameController.Pay end.*/
+
+            /*V01GameController.ChooseCard start.*/
+            ChooseCard: function (stats) {
+if ( TRACE ) { TRACE( "V01GameController#ChooseCard", this ); }
+
+                if (!this.Choosing) {
+                    return;
+                }
+                this.Choosing = false;
+                this.card = stats.$clone();
+                this.cardChosen = true;
+                this.owned[this.card.id] = true;
+                this.morphSwapped = false;
+                this.morphStart = UnityEngine.Time.time;
+                this.morphScale = this.model.transform.localScale.$clone();
+                this.morphRotation = this.model.transform.localRotation.$clone();
+                this.Play(this.morph);
+            },
+            /*V01GameController.ChooseCard end.*/
+
+            /*V01GameController.TickMorph start.*/
+            TickMorph: function () {
+if ( TRACE ) { TRACE( "V01GameController#TickMorph", this ); }
+
+                if (this.morphStart < 0) {
+                    return;
+                }
+                var age = UnityEngine.Time.time - this.morphStart;
+                if (!this.morphSwapped) {
+                    var t = Math.max(0, Math.min(1, age / V01GameController.MorphOut));
+                    this.model.transform.localScale = this.morphScale.$clone().clone().scale( UnityEngine.Mathf.Max(0.05, 1 - t * t) );
+                    this.model.transform.localRotation = this.morphRotation.clone().mul( new pc.Quat().setFromEulerAngles_Unity( 0, 540 * t * t, 0 ) );
+                    if (t < 1) {
+                        return;
+                    }
+                    this.model.transform.localScale = this.morphScale.$clone();
+                    this.model.transform.localRotation = this.morphRotation.$clone();
+                    this.Equip(this.card.id);
+                    this.morphSwapped = true;
+                    this.morphScale = this.model.transform.localScale.$clone();
+                    this.morphRotation = this.model.transform.localRotation.$clone();
+                    V01GameController.PlayBurst(this.poof, this.player.position);
+                    this.PlayBurstAtFeet();
+                    this.hud.OnMorph();
+                    this.hud.Refresh();
+                }
+                var grow = Math.max(0, Math.min(1, (age - V01GameController.MorphOut) / V01GameController.MorphIn));
+                var back = grow - 1;
+                var size = 1 + 2.7 * back * back * back + 1.7 * back * back;
+                this.model.transform.localScale = this.morphScale.$clone().clone().scale( UnityEngine.Mathf.Max(0.05, size) );
+                this.model.transform.localRotation = this.morphRotation.clone().mul( new pc.Quat().setFromEulerAngles_Unity( 0, -360 * (1 - grow) * (1 - grow), 0 ) );
+                if (grow < 1) {
+                    return;
+                }
+                this.model.transform.localScale = this.morphScale.$clone();
+                this.model.transform.localRotation = this.morphRotation.$clone();
+                this.morphStart = -1;
+                this.QuestShown = true;
+                this.questOpen = this.luna.TargetCoin > 0;
+                this.hud.Refresh();
+                if (this.questOpen) {
+                    this.hud.ShowQuest();
+                }
+            },
+            /*V01GameController.TickMorph end.*/
+
+            /*V01GameController.StartQuest start.*/
+            StartQuest: function () {
+if ( TRACE ) { TRACE( "V01GameController#StartQuest", this ); }
+
+                this.questOpen = false;
+                this.hud.HideQuest();
+            },
+            /*V01GameController.StartQuest end.*/
+
+            /*V01GameController.CheckWin start.*/
+            CheckWin: function () {
+if ( TRACE ) { TRACE( "V01GameController#CheckWin", this ); }
+
+                if (this.Won || this.luna.TargetCoin <= 0 || this.coins.lt(System.Int64(this.luna.TargetCoin))) {
+                    return;
+                }
+                this.Won = true;
+                this.winAt = UnityEngine.Time.time + V01GameController.WinDelay;
+                this.velocity = pc.Vec3.ZERO.clone();
+                // The win clip is recorded much quieter than the other events.
+                this.PlayOn(this.eventSource, this.win, 0.9);
+                this.hud.confetti.Fire();
+            },
+            /*V01GameController.CheckWin end.*/
+
+            /*V01GameController.TickWin start.*/
+            TickWin: function () {
+if ( TRACE ) { TRACE( "V01GameController#TickWin", this ); }
+
+                if (this.winAt < 0 || UnityEngine.Time.time < this.winAt) {
+                    return;
+                }
+                this.winAt = -1;
+                this.hud.ShowWin();
+                this.hud.confetti.Fire();
+                this.luna.EndGame();
+            },
+            /*V01GameController.TickWin end.*/
 
             /*V01GameController.PlayOn start.*/
             PlayOn: function (source, clip, gain) {
@@ -2957,7 +3562,7 @@ if ( TRACE ) { TRACE( "V01GameController#RecoverFromFall", this ); }
 if ( TRACE ) { TRACE( "V01GameController#Caught", this ); }
 
                 var $t;
-                if (this.Dying || UnityEngine.Time.time < this.safety) {
+                if (this.Dying || this.Locked || UnityEngine.Time.time < this.safety) {
                     return;
                 }
                 this.ResetRespawnZoom();
@@ -3163,7 +3768,7 @@ if ( TRACE ) { TRACE( "V01GameController#Retry", this ); }
             Jump: function () {
 if ( TRACE ) { TRACE( "V01GameController#Jump", this ); }
 
-                if (!this.Dying) {
+                if (!this.Dying && !this.Locked) {
                     this.jumpTime = UnityEngine.Time.time;
                 }
             },
@@ -3191,6 +3796,9 @@ if ( TRACE ) { TRACE( "V01GameController#Orbit", this ); }
 if ( TRACE ) { TRACE( "V01GameController#Move", this ); }
 
                 var input = this.stick.Move.$clone();
+                if (this.TutorialStep === V01Tutorial.Move && this.stick.HasMoved) {
+                    this.TutorialStep = this.cardChosen ? V01Tutorial.Collect : V01Tutorial.Skin;
+                }
                 if (UnityEngine.Input.GetKey(UnityEngine.KeyCode.W) || UnityEngine.Input.GetKey(UnityEngine.KeyCode.UpArrow)) {
                     input.y++;
                 }
@@ -3207,21 +3815,18 @@ if ( TRACE ) { TRACE( "V01GameController#Move", this ); }
                     this.Jump();
                 }
                 this.distance = Math.max(2, Math.min(this.distance - UnityEngine.Input.GetAxis("Mouse ScrollWheel") * 5, 15));
-                input = pc.Vec2.lengthClamp( input, 1 );
-                if (this.TutorialStep === V01Tutorial.Move && this.stick.Move.lengthSq() > 0.045) {
-                    this.TutorialStep = V01Tutorial.Jump;
+                if (this.Locked) {
+                    input = pc.Vec2.ZERO.clone();
                 }
+                input = pc.Vec2.lengthClamp( input, 1 );
                 var direction = new pc.Quat().setFromEulerAngles_Unity( 0, this.yaw, 0 ).transformVector( new pc.Vec3( input.x, 0, input.y ) );
-                var speed = this.world.inParkour ? 15 : this.Skin(this.equipped).Speed;
+                var speed = this.world.inParkour ? 15 : this.SpeedOf(this.equipped);
                 this.velocity = new pc.Vec3().lerp( this.velocity, direction.$clone().clone().scale( speed ), 1 - UnityEngine.Mathf.Exp(-15 * dt) );
                 if (input.lengthSq() > 0.01) {
                     this.player.rotation = new pc.Quat().slerpUnclamped( this.player.rotation, new pc.Quat().lookRotation( direction, pc.Vec3.UP ), pc.math.clamp( 1 - UnityEngine.Mathf.Exp(-12 * dt), 0, 1 ) );
 
                 }
                 if (UnityEngine.Time.time - this.jumpTime < 0.15 && (this.grounded || UnityEngine.Time.time - this.groundTime < 0.12)) {
-                    if (this.TutorialStep === V01Tutorial.Jump) {
-                        this.TutorialStep = this.equipped >= 0 ? V01Tutorial.Collect : V01Tutorial.Skin;
-                    }
                     this.vertical = 20;
                     this.jumpTime = -2;
                     this.groundTime = -2;
@@ -3326,7 +3931,7 @@ if ( TRACE ) { TRACE( "V01GameController#Integrate", this ); }
                 // The second gate is a permanent boundary, including while jumping.
                 pos.x = UnityEngine.Mathf.Min(pos.x, this.gates[1].position.x - 3.85);
                 pos = this.IntegrateVertical(pos.$clone(), dt);
-                if (!this.world.inParkour && pos.z > 20 && pos.y < this.start.y - 1.0) {
+                if (!this.world.inParkour && pos.z > 20 && pos.y < this.groundHeight - 1.0) {
                     pos = this.safePosition.$clone();
                     this.vertical = 0;
                     this.velocity = pc.Vec3.ZERO.clone();
@@ -3358,7 +3963,7 @@ if ( TRACE ) { TRACE( "V01GameController#IntegrateVertical", this ); }
                     this.groundTime = UnityEngine.Time.time;
                     if (!this.Dying) {
                         this.world.TouchGround(hit.v.collider);
-                        if (!this.world.inParkour && pos.z > 20 && pos.y >= this.start.y - 0.2) {
+                        if (!this.world.inParkour && pos.z > 20 && pos.y >= this.groundHeight - 0.2) {
                             this.safePosition = pos.$clone();
                         }
                     }
@@ -3413,6 +4018,7 @@ if ( TRACE ) { TRACE( "V01GameController#LateUpdate", this ); }
                 if (this.Dying && this.deathDrop > 0) {
                     this.PoseDeathArms();
                 }
+                this.TickMorph();
                 this.UpdateCamera();
                 this.world.FaceSigns();
                 this.hud.UpdateHints();
@@ -3434,6 +4040,7 @@ if ( TRACE ) { TRACE( "V01GameController#Update", this ); }
                 if (!this.Dying) {
                     this.CheckPad();
                 }
+                this.TickWin();
                 this.UpdateGuide();
                 this.voice.Tick(this.singing, false);
             },
@@ -3451,8 +4058,8 @@ if ( TRACE ) { TRACE( "V01GameController#CheckPad", this ); }
                         break;
                     }
                 }
-                if (near >= 0 && (near !== this.lastPad || (!this.owned[near] && this.coins.gte(System.Int64(this.Skin(near).Price))))) {
-                    this.Buy(near);
+                if (near >= 0 && near !== this.lastPad) {
+                    this.UsePad(near);
                 }
                 this.lastPad = near;
             },
@@ -3464,7 +4071,7 @@ if ( TRACE ) { TRACE( "V01GameController#UpdateGuide", this ); }
 
                 var $t, $t1;
                 this.guideTarget = null;
-                if (!this.Dying && !this.world.inParkour) {
+                if (!this.Dying && !this.Locked && !this.world.inParkour) {
                     if (this.TutorialStep === V01Tutorial.Skin) {
                         this.guideTarget = this.pads[V01GameController.OrenPad];
                     } else {
@@ -3489,8 +4096,6 @@ if ( TRACE ) { TRACE( "V01GameController#UpdateGuide", this ); }
                                     $t.System$IDisposable$Dispose();
                                 }
                             }
-                        } else if (this.TutorialStep === V01Tutorial.Complete && this.Next >= 0 && this.coins.gte(System.Int64(this.Skin(this.Next).Price))) {
-                            this.guideTarget = this.pads[this.Next];
                         }
                     }
                 }
@@ -3512,7 +4117,7 @@ if ( TRACE ) { TRACE( "V01GameController#UpdateGuide", this ); }
             RewardFor: function (value) {
 if ( TRACE ) { TRACE( "V01GameController#RewardFor", this ); }
 
-                return Bridge.Int.clip64(UnityEngine.Mathf.Max(1, Math.round(value * this.Skin(this.equipped).Multiplier * this.Bonus)));
+                return Bridge.Int.clip64(UnityEngine.Mathf.Max(1, Math.round(value * this.MultiplierOf(this.equipped) * this.Bonus)));
             },
             /*V01GameController.RewardFor end.*/
 
@@ -3522,6 +4127,7 @@ if ( TRACE ) { TRACE( "V01GameController#Credit", this ); }
 
                 this.coins = this.coins.add(add);
                 this.hud.Refresh();
+                this.CheckWin();
             },
             /*V01GameController.Credit end.*/
 
@@ -3530,7 +4136,8 @@ if ( TRACE ) { TRACE( "V01GameController#Credit", this ); }
 if ( TRACE ) { TRACE( "V01GameController#Earn", this ); }
 
                 var add = this.RewardFor(value);
-                if (this.TutorialStep === V01Tutorial.Collect) {
+                // Collecting early also finishes the camera and move hints.
+                if (this.TutorialStep !== V01Tutorial.Complete) {
                     this.TutorialStep = V01Tutorial.Complete;
                     this.hud.ShowMusicHint();
                 }
@@ -3541,17 +4148,14 @@ if ( TRACE ) { TRACE( "V01GameController#Earn", this ); }
             },
             /*V01GameController.Earn end.*/
 
-            /*V01GameController.Buy start.*/
-            Buy: function (id) {
-if ( TRACE ) { TRACE( "V01GameController#Buy", this ); }
+            /*V01GameController.UsePad start.*/
+            UsePad: function (id) {
+if ( TRACE ) { TRACE( "V01GameController#UsePad", this ); }
 
                 if (!this.owned[id]) {
-                    if (this.coins.lt(System.Int64(this.Skin(id).Price))) {
-                        this.hud.NotEnough();
-                        return;
-                    }
-                    this.coins = this.coins.sub(System.Int64(this.Skin(id).Price));
-                    this.owned[id] = true;
+                    // Paid skins only unlock from the cards, coins are never spent.
+                    this.hud.ShowLocked();
+                    return;
                 }
                 if (id !== this.equipped) {
                     this.Equip(id);
@@ -3564,7 +4168,7 @@ if ( TRACE ) { TRACE( "V01GameController#Buy", this ); }
                 }
                 this.hud.Refresh();
             },
-            /*V01GameController.Buy end.*/
+            /*V01GameController.UsePad end.*/
 
             /*V01GameController.PlayBurstAtFeet start.*/
             PlayBurstAtFeet: function () {
@@ -3654,7 +4258,8 @@ if ( TRACE ) { TRACE( "V01GameController#ApplySong", this ); }
             thumb: null,
             jump: false,
             finger: 0,
-            Move: null
+            Move: null,
+            HasMoved: false
         },
         alias: [
             "OnPointerDown", "UnityEngine$EventSystems$IPointerDownHandler$OnPointerDown",
@@ -3716,6 +4321,9 @@ if ( TRACE ) { TRACE( "V01GameplayPointer#UpdateStick", this ); }
                     return;
                 }
                 this.Move = pc.Vec2.lengthClamp( p.v.$clone().scale( 1.0 / ( radius ) ), 1 );
+                if (this.Move.lengthSq() > 0.01) {
+                    this.HasMoved = true;
+                }
                 this.thumb.anchoredPosition = this.Move.$clone().scale( radius );
             },
             /*V01GameplayPointer.UpdateStick end.*/
@@ -3760,6 +4368,7 @@ if ( TRACE ) { TRACE( "V01GameplayPointer#Release", this ); }
         inherits: [UnityEngine.MonoBehaviour],
         statics: {
             fields: {
+                CountTime: 0,
                 PickupHold: 0,
                 PickupFade: 0
             },
@@ -3767,6 +4376,7 @@ if ( TRACE ) { TRACE( "V01GameplayPointer#Release", this ); }
                 init: function () {
 if ( TRACE ) { TRACE( "V01HuntHUD#init", this ); }
 
+                    this.CountTime = 0.45;
                     this.PickupHold = 0.5;
                     this.PickupFade = 0.3;
                 }
@@ -3803,8 +4413,6 @@ if ( TRACE ) { TRACE( "V01HuntHUD#Clock", this ); }
         },
         fields: {
             wallet: null,
-            nextName: null,
-            nextCost: null,
             message: null,
             spinTime: null,
             progress: null,
@@ -3825,17 +4433,16 @@ if ( TRACE ) { TRACE( "V01HuntHUD#Clock", this ); }
             offIcons: null,
             onIcons: null,
             game: null,
+            multipliers: null,
+            speeds: null,
+            countFrom: System.Int64(0),
+            countStart: 0,
             reward: null,
-            rayLayer: null,
-            rewardRays: null,
-            raysStarted: 0,
             popupSound: null,
             closeSound: null,
             spinnerIcon: null,
             musicHint: null,
             shortage: null,
-            readyColor: null,
-            progressColor: null,
             layout: null,
             openFrames: null,
             closeFrames: null,
@@ -3849,9 +4456,12 @@ if ( TRACE ) { TRACE( "V01HuntHUD#Clock", this ); }
             pickups: null,
             crystalRange: 0,
             nextPickup: 0,
-            sparkle: false,
             until: 0,
             lossPanel: null,
+            winPanel: null,
+            cardPopup: null,
+            quest: null,
+            confetti: null,
             hand: null,
             wallOffer: null,
             canvasRect: null,
@@ -3859,17 +4469,14 @@ if ( TRACE ) { TRACE( "V01HuntHUD#Clock", this ); }
             instruction: null,
             view: null,
             joystick: null,
-            jumpControl: null,
             hints: null
         },
         ctors: {
             init: function () {
 if ( TRACE ) { TRACE( "V01HuntHUD#init", this ); }
 
-                this.readyColor = new UnityEngine.Color();
-                this.progressColor = new UnityEngine.Color();
                 this.hintBase = new UnityEngine.Vector2();
-                this.readyColor = new pc.Color( 0.16, 1.0, 0.04, 1 );
+                this.countStart = -1;
                 this.pendingRewards = new (System.Collections.Generic.Queue$1(System.String)).ctor();
                 this.crystalRange = 300;
             }
@@ -3898,6 +4505,53 @@ if ( TRACE ) { TRACE( "V01HuntHUD#ShowLoss", this ); }
             },
             /*V01HuntHUD.ShowLoss end.*/
 
+            /*V01HuntHUD.ShowCards start.*/
+            ShowCards: function () {
+if ( TRACE ) { TRACE( "V01HuntHUD#ShowCards", this ); }
+
+                this.cardPopup.Bind(this.game);
+                this.ShowPanel(this.cardPopup.gameObject);
+            },
+            /*V01HuntHUD.ShowCards end.*/
+
+            /*V01HuntHUD.ShowQuest start.*/
+            ShowQuest: function () {
+if ( TRACE ) { TRACE( "V01HuntHUD#ShowQuest", this ); }
+
+                this.ShowSideButtons(false);
+                this.game.Play(this.popupSound);
+                this.quest.Open(this.game);
+            },
+            /*V01HuntHUD.ShowQuest end.*/
+
+            /*V01HuntHUD.HideQuest start.*/
+            HideQuest: function () {
+if ( TRACE ) { TRACE( "V01HuntHUD#HideQuest", this ); }
+
+                this.ShowSideButtons(true);
+            },
+            /*V01HuntHUD.HideQuest end.*/
+
+            /*V01HuntHUD.ShowSideButtons start.*/
+            ShowSideButtons: function (visible) {
+if ( TRACE ) { TRACE( "V01HuntHUD#ShowSideButtons", this ); }
+
+                this.home.gameObject.SetActive(visible);
+                this.reset.gameObject.SetActive(visible);
+                this.spin.gameObject.SetActive(visible);
+            },
+            /*V01HuntHUD.ShowSideButtons end.*/
+
+            /*V01HuntHUD.ShowWin start.*/
+            ShowWin: function () {
+if ( TRACE ) { TRACE( "V01HuntHUD#ShowWin", this ); }
+
+                this.wheelWindow.SetActive(false);
+                this.HideMusicHint();
+                this.ShowPanel(this.winPanel);
+            },
+            /*V01HuntHUD.ShowWin end.*/
+
             /*V01HuntHUD.HideLoss start.*/
             HideLoss: function () {
 if ( TRACE ) { TRACE( "V01HuntHUD#HideLoss", this ); }
@@ -3911,12 +4565,13 @@ if ( TRACE ) { TRACE( "V01HuntHUD#HideLoss", this ); }
 if ( TRACE ) { TRACE( "V01HuntHUD#UpdateHints", this ); }
 
                 var $t, $t1;
-                var show = !this.game.Dying && !this.wheelWindow.activeSelf;
+                var show = !this.game.Dying && !this.game.Locked && !this.wheelWindow.activeSelf;
                 var point = this.view.WorldToViewportPoint(this.wallOffer.position);
                 var atWall = this.game.Area === 1 && point.z > 0 && point.z < 75 && point.x > 0 && point.x < 1 && point.y > 0 && point.y < 1;
                 var step = this.game.TutorialStep;
                 var visible = show && !atWall && !this.game.world.inParkour && step !== V01Tutorial.Complete;
-                this.hand.gameObject.SetActive(visible && step <= V01Tutorial.Jump);
+                var showHand = step === V01Tutorial.RotateCamera || step === V01Tutorial.Move;
+                this.hand.gameObject.SetActive(visible && showHand);
                 this.tutorialCaption.gameObject.SetActive(visible);
                 if (!visible) {
                     return;
@@ -3924,7 +4579,7 @@ if ( TRACE ) { TRACE( "V01HuntHUD#UpdateHints", this ); }
                 if (!Bridge.referenceEquals(this.instruction.text, this.hints[step])) {
                     this.instruction.text = this.hints[step];
                 }
-                if (step >= V01Tutorial.Skin) {
+                if (!showHand) {
                     return;
                 }
                 var wave = 0.5 - 0.5 * Math.cos(UnityEngine.Time.time * 5.0);
@@ -3934,14 +4589,12 @@ if ( TRACE ) { TRACE( "V01HuntHUD#UpdateHints", this ); }
                     this.hand.localScale = new pc.Vec3( 1, 1, 1 ).clone().scale( 1.15 );
                     return;
                 }
-                var target = step === V01Tutorial.Move ? this.joystick : this.jumpControl;
+                var target = this.joystick;
                 var offset = target.anchoredPosition.$clone().add( new pc.Vec2( (0.5 - target.pivot.x) * target.sizeDelta.x, (0.5 - target.pivot.y) * target.sizeDelta.y ) );
-                if (step === V01Tutorial.Move) {
-                    offset = offset.$clone().add( new pc.Vec2( 46, 100 ).scale( wave ) );
-                }
+                offset = offset.$clone().add( new pc.Vec2( 46, 100 ).scale( wave ) );
                 this.hand.anchorMin = ($t1 = target.anchorMin.$clone(), this.hand.anchorMax = $t1.$clone(), $t1);
                 this.hand.anchoredPosition = offset.$clone().add( new pc.Vec2( 24, -52 ) );
-                this.hand.localScale = new pc.Vec3( 1, 1, 1 ).clone().scale( (step === V01Tutorial.Jump ? 1.3 - 0.35 * wave : 1.15) );
+                this.hand.localScale = new pc.Vec3( 1, 1, 1 ).clone().scale( 1.15 );
             },
             /*V01HuntHUD.UpdateHints end.*/
 
@@ -3950,7 +4603,16 @@ if ( TRACE ) { TRACE( "V01HuntHUD#UpdateHints", this ); }
 if ( TRACE ) { TRACE( "V01HuntHUD#Bind", this ); }
 
                 this.game = owner;
-                this.progressColor = this.progress.color.$clone();
+                // Each pad sign keeps its Multiplier and Speed labels next to the price.
+                this.multipliers = System.Array.init(this.prices.length, null, TMPro.TMP_Text);
+                this.speeds = System.Array.init(this.prices.length, null, TMPro.TMP_Text);
+                for (var i = 0; i < this.prices.length; i = (i + 1) | 0) {
+                    var sign = this.prices[i].transform$1.parent;
+                    this.multipliers[i] = sign.Find("Multiplier").GetComponent(TMPro.TMP_Text);
+                    this.speeds[i] = sign.Find("Speed").GetComponent(TMPro.TMP_Text);
+                }
+                // Skins cannot be bought, so the next skin widget stays hidden.
+                this.progress.transform.parent.gameObject.SetActive(false);
                 this.hintBase = this.musicHint.anchoredPosition.$clone();
                 this.home.onClick.AddListener(Bridge.fn.bind(this, function () {
                     this.game.Play(this.game.home);
@@ -4032,17 +4694,17 @@ if ( TRACE ) { TRACE( "V01HuntHUD#HideMusicHint", this ); }
             },
             /*V01HuntHUD.HideMusicHint end.*/
 
-            /*V01HuntHUD.NotEnough start.*/
-            NotEnough: function () {
-if ( TRACE ) { TRACE( "V01HuntHUD#NotEnough", this ); }
+            /*V01HuntHUD.ShowLocked start.*/
+            ShowLocked: function () {
+if ( TRACE ) { TRACE( "V01HuntHUD#ShowLocked", this ); }
 
                 if (Bridge.referenceEquals(this.shortage.text, "") && !this.game.muted) {
                     this.game.world.warning.Play();
                 }
                 this.shortageEnd = UnityEngine.Time.time + 2.3;
-                this.Show(this.shortage, "NOT ENOUGH CRYSTAL");
+                this.Show(this.shortage, "LOCKED");
             },
-            /*V01HuntHUD.NotEnough end.*/
+            /*V01HuntHUD.ShowLocked end.*/
 
             /*V01HuntHUD.ShowPanel start.*/
             ShowPanel: function (panel) {
@@ -4203,78 +4865,59 @@ if ( TRACE ) { TRACE( "V01HuntHUD#Animate", this ); }
             },
             /*V01HuntHUD.Animate end.*/
 
-            /*V01HuntHUD.AnimateRays start.*/
-            AnimateRays: function () {
-if ( TRACE ) { TRACE( "V01HuntHUD#AnimateRays", this ); }
+            /*V01HuntHUD.ShowWallet start.*/
+            ShowWallet: function (value) {
+if ( TRACE ) { TRACE( "V01HuntHUD#ShowWallet", this ); }
 
-                var $t, $t1;
-                if (!this.sparkle) {
+                var target = System.Int64(this.game.luna.TargetCoin);
+                this.wallet.text = target.gt(System.Int64(0)) && this.game.QuestShown ? (V01HuntHUD.Amount(value) || "") + "/" + (V01HuntHUD.Amount(target) || "") : V01HuntHUD.Amount(value);
+            },
+            /*V01HuntHUD.ShowWallet end.*/
+
+            /*V01HuntHUD.CountDown start.*/
+            CountDown: function (from) {
+if ( TRACE ) { TRACE( "V01HuntHUD#CountDown", this ); }
+
+                if (from.lte(this.game.coins)) {
                     return;
                 }
-                var elapsed = UnityEngine.Time.time - this.raysStarted;
-                var period = this.rewardRays.length / 24.0;
-                for (var i = 0; i < this.rewardRays.length; i = (i + 1) | 0) {
-                    var ray = this.rewardRays[i];
-                    var age = elapsed - i / 24.0;
-                    if (age < 0) {
-                        continue;
-                    }
-                    var cycle = Math.floor(age / period);
-                    var seed = (i + Bridge.Int.mul(cycle, this.rewardRays.length)) | 0;
-                    var life = 0.7 + ($t = seed * 0.381966, $t - Math.floor($t / 1) * 1);
-                    var t = (age - cycle * period) / life;
-                    if (t >= 1) {
-                        if (ray.enabled) {
-                            ray.enabled = false;
-                        }
-                        continue;
-                    }
-                    ray.enabled = true;
-                    var fade = 1 - Math.abs(t * 2 - 1);
-                    ray.color = new pc.Color( 1, 0.88, 0.48, fade );
-                    ray.rectTransform.localRotation = new pc.Quat().setFromEulerAngles_Unity( 0, 0, seed * 137.508 + 12 * t );
-                    ray.rectTransform.localScale = new pc.Vec3( 1, 1, 1 ).clone().scale( (0.5 + 0.5 * ($t1 = seed * 0.75488, $t1 - Math.floor($t1 / 1) * 1)) );
+                this.countFrom = from;
+                this.countStart = UnityEngine.Time.time;
+                this.ShowWallet(from);
+            },
+            /*V01HuntHUD.CountDown end.*/
+
+            /*V01HuntHUD.UpdateWallet start.*/
+            UpdateWallet: function () {
+if ( TRACE ) { TRACE( "V01HuntHUD#UpdateWallet", this ); }
+
+                if (this.countStart < 0) {
+                    return;
+                }
+                var t = Math.max(0, Math.min(1, (UnityEngine.Time.time - this.countStart) / V01HuntHUD.CountTime));
+                this.ShowWallet(this.game.coins.add(Bridge.Int.clip64((System.Int64.toNumber((this.countFrom.sub(this.game.coins))) * (1 - t)))));
+                if (t >= 1) {
+                    this.countStart = -1;
                 }
             },
-            /*V01HuntHUD.AnimateRays end.*/
+            /*V01HuntHUD.UpdateWallet end.*/
 
             /*V01HuntHUD.Refresh start.*/
             Refresh: function () {
 if ( TRACE ) { TRACE( "V01HuntHUD#Refresh", this ); }
 
-                var $t, $t1;
-                this.wallet.text = V01HuntHUD.Amount(this.game.coins);
-                var next = this.game.Next;
-                this.nextName.text = next < 0 ? "MAX" : this.game.Skin(next).EnLabel;
-                this.nextCost.text = next < 0 ? "" : "<sprite=0> " + (V01HuntHUD.Amount(System.Int64(this.game.Skin(next).Price)) || "");
-                this.progress.fillAmount = next < 0 ? 1 : Math.max(0, Math.min(1, this.game.coins / this.game.Skin(next).Price));
-                var ready = next >= 0 && this.game.coins.gte(System.Int64(this.game.Skin(next).Price));
-                if (ready && !this.sparkle) {
-                    this.raysStarted = UnityEngine.Time.time - 1.7;
-                    $t = Bridge.getEnumerator(this.rewardRays);
-                    try {
-                        while ($t.moveNext()) {
-                            var ray = $t.Current;
-                            ray.enabled = false;
-                        }
-                    } finally {
-                        if (Bridge.is($t, System.IDisposable)) {
-                            $t.System$IDisposable$Dispose();
-                        }
-                    }
-                }
-                this.progress.color = ready || next < 0 ? this.readyColor.$clone() : this.progressColor.$clone();
-                this.sparkle = ready;
-                if (this.rayLayer.gameObject.activeSelf !== ready) {
-                    this.rayLayer.gameObject.SetActive(ready);
-                }
-                for (var i = 0; i < this.icons.length; i = (i + 1) | 0) {
-                    this.icons[i].SetActive(i === next);
-                    var bought = ($t1 = this.game.owned)[i], affordable = this.game.coins.gte(System.Int64(this.game.Skin(i).Price));
-                    this.red[i].SetActive(!bought && !affordable);
+                var $t;
+                this.countStart = -1;
+                this.ShowWallet(this.game.coins);
+                for (var i = 0; i < this.prices.length; i = (i + 1) | 0) {
+                    var bought = ($t = this.game.owned)[i];
+                    this.red[i].SetActive(!bought);
                     this.gray[i].SetActive(bought && i !== this.game.equipped);
-                    this.yellow[i].SetActive((!bought && affordable) || i === this.game.equipped);
-                    this.prices[i].text = bought ? (i === this.game.equipped ? "Equipped" : "Free") : "<sprite=0>" + (V01HuntHUD.Amount(System.Int64(this.game.Skin(i).Price)) || "");
+                    this.yellow[i].SetActive(i === this.game.equipped);
+                    // Paid skins hide their stats until they are unlocked.
+                    this.prices[i].text = bought ? (i === this.game.equipped ? "Equipped" : "Free") : "<sprite=0>LOCK";
+                    this.multipliers[i].text = bought ? "X" + (System.Single.format(this.game.MultiplierOf(i), "0.##") || "") : "X???";
+                    this.speeds[i].text = bought ? (System.Single.format(this.game.SpeedOf(i), "0.##") || "") + " speed" : "??? speed";
                 }
             },
             /*V01HuntHUD.Refresh end.*/
@@ -4305,7 +4948,7 @@ if ( TRACE ) { TRACE( "V01HuntHUD#Update", this ); }
                 }
                 this.Animate(this.reward, this.rewardUntil, 2);
                 this.UpdatePickups();
-                this.AnimateRays();
+                this.UpdateWallet();
 
             },
             /*V01HuntHUD.Update end.*/
@@ -4370,6 +5013,7 @@ if ( TRACE ) { TRACE( "V01HuntUIEffect#OnPointerDown", this ); }
 if ( TRACE ) { TRACE( "V01HuntUIEffect#Open", this ); }
 
                 this.closing = false;
+                this.ShowBackdrop(true);
                 this.Begin(this.hud.openFrames);
             },
             /*V01HuntUIEffect.Open end.*/
@@ -4382,9 +5026,21 @@ if ( TRACE ) { TRACE( "V01HuntUIEffect#Close", this ); }
                     return;
                 }
                 this.closing = true;
+                this.ShowBackdrop(false);
                 this.Begin(this.hud.closeFrames);
             },
             /*V01HuntUIEffect.Close end.*/
+
+            /*V01HuntUIEffect.ShowBackdrop start.*/
+            ShowBackdrop: function (visible) {
+if ( TRACE ) { TRACE( "V01HuntUIEffect#ShowBackdrop", this ); }
+
+                var backdrop = this.transform.Find("Backdrop");
+                if (UnityEngine.Component.op_Inequality(backdrop, null)) {
+                    backdrop.gameObject.SetActive(visible);
+                }
+            },
+            /*V01HuntUIEffect.ShowBackdrop end.*/
 
             /*V01HuntUIEffect.Begin start.*/
             Begin: function (samples) {
@@ -4709,7 +5365,7 @@ if ( TRACE ) { TRACE( "V01HuntWorld#Tick", this ); }
                         c.rotation = face.$clone();
                         pos.y = -19.73 + 0.25 * (1 - Math.cos(UnityEngine.Time.time * 6.283));
                         c.position = pos.$clone();
-                        if (!this.game.Dying && i === area && Math.abs(delta.x) < 3.15 && Math.abs(delta.z) < 3.15 && delta.y < 2.6 && delta.y > -5) {
+                        if (this.game.CanCollectCoins && i === area && Math.abs(delta.x) < 3.15 && Math.abs(delta.z) < 3.15 && delta.y < 2.6 && delta.y > -5) {
                             this.Collect(z, j);
                             this.game.Earn(z.value);
                         }
@@ -5021,6 +5677,7 @@ if ( TRACE ) { TRACE( "V01HuntWorld.Zone#init", this ); }
         fields: {
             scaler: null,
             popups: null,
+            cardPopup: null,
             width: 0,
             height: 0
         },
@@ -5034,7 +5691,8 @@ if ( TRACE ) { TRACE( "V01LayoutController#GetPopupScale", this ); }
                 var reference = this.scaler.referenceResolution.$clone();
                 var canvasWidth = Math.sqrt(reference.x * reference.y * ratio);
                 var margin = panel.sizeDelta.x > reference.x ? 100.0 : 60.0;
-                return UnityEngine.Mathf.Min(1.0, canvasWidth / (panel.sizeDelta.x + margin), Math.sqrt(2.7 / ratio));
+                var fitHeight = canvasWidth / ratio / (panel.sizeDelta.y + 60.0);
+                return UnityEngine.Mathf.Min(1.0, canvasWidth / (panel.sizeDelta.x + margin), UnityEngine.Mathf.Min(fitHeight, Math.sqrt(2.7 / ratio)));
             },
             /*V01LayoutController.GetPopupScale end.*/
 
@@ -5048,6 +5706,7 @@ if ( TRACE ) { TRACE( "V01LayoutController#Update", this ); }
                 this.width = UnityEngine.Screen.width;
                 this.height = UnityEngine.Screen.height;
                 this.scaler.matchWidthOrHeight = 0.5;
+                this.cardPopup.Arrange(this.width > this.height);
                 for (var i = 0; i < this.popups.length; i = (i + 1) | 0) {
                     this.popups[i].localScale = new pc.Vec3( 1, 1, 1 ).clone().scale( this.GetPopupScale(this.popups[i]) );
                 }
@@ -5063,10 +5722,29 @@ if ( TRACE ) { TRACE( "V01LayoutController#Update", this ); }
     Bridge.define("V01LunaController", {
         inherits: [UnityEngine.MonoBehaviour],
         fields: {
+            TargetCoin: 0,
+            StartCoin: 0,
+            FakeClick: false,
             LimitCoin: 0,
             LimitTimePlay: false,
             TimePlay: 0,
             LimitTryAgain: 0,
+            Card1Sprunki: 0,
+            Card1Coin: 0,
+            Card1Speed: 0,
+            Card1Price: 0,
+            Card2Sprunki: 0,
+            Card2Coin: 0,
+            Card2Speed: 0,
+            Card2Price: 0,
+            Card3Sprunki: 0,
+            Card3Coin: 0,
+            Card3Speed: 0,
+            Card3Price: 0,
+            Card4Sprunki: 0,
+            Card4Coin: 0,
+            Card4Speed: 0,
+            Card4Price: 0,
             game: null,
             CTA: null,
             tryAgain: null,
@@ -5074,16 +5752,36 @@ if ( TRACE ) { TRACE( "V01LayoutController#Update", this ); }
             collected: System.Int64(0),
             retries: 0,
             elapsed: 0,
-            expired: false
+            expired: false,
+            ended: false
         },
         ctors: {
             init: function () {
 if ( TRACE ) { TRACE( "V01LunaController#init", this ); }
 
+                this.TargetCoin = 50;
+                this.StartCoin = 120;
+                this.FakeClick = false;
                 this.LimitCoin = 0;
                 this.LimitTimePlay = false;
                 this.TimePlay = 30;
                 this.LimitTryAgain = 2;
+                this.Card1Sprunki = V01Sprunki.Oren;
+                this.Card1Coin = 0;
+                this.Card1Speed = -1;
+                this.Card1Price = -1;
+                this.Card2Sprunki = V01Sprunki.Raddy;
+                this.Card2Coin = 0;
+                this.Card2Speed = -1;
+                this.Card2Price = -1;
+                this.Card3Sprunki = V01Sprunki.FunBot;
+                this.Card3Coin = 0;
+                this.Card3Speed = -1;
+                this.Card3Price = -1;
+                this.Card4Sprunki = V01Sprunki.Vineria;
+                this.Card4Coin = 0;
+                this.Card4Speed = -1;
+                this.Card4Price = -1;
             }
         },
         methods: {
@@ -5092,7 +5790,8 @@ if ( TRACE ) { TRACE( "V01LunaController#init", this ); }
 if ( TRACE ) { TRACE( "V01LunaController#Awake", this ); }
 
                 var $t;
-                this.endCard.SetActive(false);
+                // The end card is an invisible full screen store button above the running game.
+                this.endCard.SetActive(this.FakeClick);
                 $t = Bridge.getEnumerator(this.CTA);
                 try {
                     while ($t.moveNext()) {
@@ -5152,12 +5851,57 @@ if ( TRACE ) { TRACE( "V01LunaController#Update", this ); }
                     return;
                 }
                 this.expired = true;
-                Luna.Unity.LifeCycle.GameEnded();
+                this.EndGame();
                 if (this.LimitTimePlay) {
                     this.endCard.SetActive(true);
                 }
             },
             /*V01LunaController.Update end.*/
+
+            /*V01LunaController.EndGame start.*/
+            EndGame: function () {
+if ( TRACE ) { TRACE( "V01LunaController#EndGame", this ); }
+
+                if (this.ended) {
+                    return;
+                }
+                this.ended = true;
+                Luna.Unity.LifeCycle.GameEnded();
+            },
+            /*V01LunaController.EndGame end.*/
+
+            /*V01LunaController.CardStats start.*/
+            CardStats: function (card) {
+if ( TRACE ) { TRACE( "V01LunaController#CardStats", this ); }
+
+                switch (card) {
+                    case 0: 
+                        return this.Stats(this.Card1Sprunki, this.Card1Coin, this.Card1Speed, this.Card1Price);
+                    case 1: 
+                        return this.Stats(this.Card2Sprunki, this.Card2Coin, this.Card2Speed, this.Card2Price);
+                    case 2: 
+                        return this.Stats(this.Card3Sprunki, this.Card3Coin, this.Card3Speed, this.Card3Price);
+                    default: 
+                        return this.Stats(this.Card4Sprunki, this.Card4Coin, this.Card4Speed, this.Card4Price);
+                }
+            },
+            /*V01LunaController.CardStats end.*/
+
+            /*V01LunaController.Stats start.*/
+            Stats: function (sprunki, coin, speed, price) {
+if ( TRACE ) { TRACE( "V01LunaController#Stats", this ); }
+
+                var s = new V01CardStats();
+                s.id = sprunki;
+                var skin = this.game.Skin(s.id);
+                s.label = skin.EnLabel;
+                s.coin = coin > 0 ? coin : skin.Multiplier;
+                // The buff is added to the speed of the default Player skin.
+                s.speed = speed >= 0 ? speed : ((skin.Speed - this.game.Skin(-1).Speed) | 0);
+                s.price = price >= 0 ? price : skin.Price;
+                return s.$clone();
+            },
+            /*V01LunaController.Stats end.*/
 
             /*V01LunaController.EnterDownloadPad start.*/
             EnterDownloadPad: function () {
@@ -5182,6 +5926,151 @@ if ( TRACE ) { TRACE( "V01LunaController#Install", this ); }
     });
     /*V01LunaController end.*/
 
+    /*V01QuestIntro start.*/
+    Bridge.define("V01QuestIntro", {
+        inherits: [UnityEngine.MonoBehaviour],
+        statics: {
+            fields: {
+                FocusTime: 0
+            },
+            ctors: {
+                init: function () {
+if ( TRACE ) { TRACE( "V01QuestIntro#init", this ); }
+
+                    this.FocusTime = 0.45;
+                }
+            }
+        },
+        fields: {
+            shade: null,
+            button: null,
+            title: null,
+            tap: null,
+            padding: 0,
+            game: null,
+            material: null,
+            opened: 0
+        },
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "V01QuestIntro#init", this ); }
+
+                this.padding = 34;
+            }
+        },
+        methods: {
+            /*V01QuestIntro.Open start.*/
+            Open: function (owner) {
+if ( TRACE ) { TRACE( "V01QuestIntro#Open", this ); }
+
+                this.game = owner;
+                this.opened = UnityEngine.Time.time;
+                if (this.material == null) {
+                    this.material = new UnityEngine.Material.$ctor1(this.shade.material);
+                    this.shade.material = this.material;
+                    this.button.onClick.AddListener(Bridge.fn.cacheBind(this, this.Continue));
+                }
+                this.gameObject.SetActive(true);
+                this.Draw();
+            },
+            /*V01QuestIntro.Open end.*/
+
+            /*V01QuestIntro.Continue start.*/
+            Continue: function () {
+if ( TRACE ) { TRACE( "V01QuestIntro#Continue", this ); }
+
+                // Ignore a tap left over from choosing the card.
+                if (UnityEngine.Time.time - this.opened < V01QuestIntro.FocusTime) {
+                    return;
+                }
+                this.gameObject.SetActive(false);
+                this.game.StartQuest();
+            },
+            /*V01QuestIntro.Continue end.*/
+
+            /*V01QuestIntro.LateUpdate start.*/
+            LateUpdate: function () {
+if ( TRACE ) { TRACE( "V01QuestIntro#LateUpdate", this ); }
+
+                if (UnityEngine.MonoBehaviour.op_Inequality(this.game, null)) {
+                    this.Draw();
+                }
+            },
+            /*V01QuestIntro.LateUpdate end.*/
+
+            /*V01QuestIntro.Draw start.*/
+            Draw: function () {
+if ( TRACE ) { TRACE( "V01QuestIntro#Draw", this ); }
+
+                var age = UnityEngine.Time.time - this.opened;
+                var area = Bridge.cast(this.transform, UnityEngine.RectTransform);
+                var size = area.rect.size.$clone();
+                if (size.y <= 0) {
+                    return;
+                }
+                // Fit the circle around the coin icon and the current text.
+                var wallet = this.game.hud.wallet;
+                var box = wallet.rectTransform$1.rect.$clone();
+                var left = box.xMin - 42, right = box.xMin + wallet.margin.x + wallet.preferredWidth;
+                var middle = wallet.rectTransform$1.TransformPoint$1(new pc.Vec3( (left + right) * 0.5, box.center.y, 0 ));
+                var center = UnityEngine.Vector2.FromVector3(area.InverseTransformPoint(middle));
+                var radius = (right - left) * 0.5 + this.padding;
+                var focus = 1 - Math.max(0, Math.min(1, age / V01QuestIntro.FocusTime));
+                var drawn = radius * (1 + 0.03 * Math.sin(age * 5)) + size.y * focus * focus * focus;
+                this.material.SetFloat$1("_Aspect", size.x / size.y);
+                this.material.SetVector$1("_Hole", new pc.Vec4( center.x / size.y, center.y / size.y, drawn / size.y, 0 ));
+                var pop = Math.max(0, Math.min(1, age / 0.35)) - 1;
+                this.title.localScale = new pc.Vec3( 1, 1, 1 ).clone().scale( UnityEngine.Mathf.Max(0, 1 + 2.7 * pop * pop * pop + 1.7 * pop * pop) );
+                this.tap.alpha = age < V01QuestIntro.FocusTime ? 0 : 0.45 + 0.55 * Math.abs(Math.cos((age - V01QuestIntro.FocusTime) * 2.5));
+            },
+            /*V01QuestIntro.Draw end.*/
+
+            /*V01QuestIntro.OnDestroy start.*/
+            OnDestroy: function () {
+if ( TRACE ) { TRACE( "V01QuestIntro#OnDestroy", this ); }
+
+                if (this.material != null) {
+                    UnityEngine.Object.Destroy(this.material);
+                }
+            },
+            /*V01QuestIntro.OnDestroy end.*/
+
+
+        }
+    });
+    /*V01QuestIntro end.*/
+
+    /*V01Sprunki start.*/
+    Bridge.define("V01Sprunki", {
+        $kind: 6,
+        statics: {
+            fields: {
+                Sprunki: 0,
+                Oren: 1,
+                Raddy: 2,
+                Clukr: 3,
+                FunBot: 4,
+                Vineria: 5,
+                Gray: 6,
+                Brud: 7,
+                Garnold: 8,
+                Lime: 9,
+                Sky: 10,
+                MrSun: 11,
+                Durple: 12,
+                MrTree: 13,
+                Simon: 14,
+                Tunner: 15,
+                MrFunComputer: 16,
+                Wenda: 17,
+                Pinki: 18,
+                Jevin: 19,
+                Black: 20
+            }
+        }
+    });
+    /*V01Sprunki end.*/
+
     /*V01Tutorial start.*/
     Bridge.define("V01Tutorial", {
         $kind: 6,
@@ -5189,10 +6078,9 @@ if ( TRACE ) { TRACE( "V01LunaController#Install", this ); }
             fields: {
                 RotateCamera: 0,
                 Move: 1,
-                Jump: 2,
-                Skin: 3,
-                Collect: 4,
-                Complete: 5
+                Skin: 2,
+                Collect: 3,
+                Complete: 4
             }
         }
     });
@@ -5242,20 +6130,44 @@ if ( TRACE ) { TRACE( "V01LunaController#Install", this ); }
     $m("LayoutController", function () { return {"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"GetPopupScale","t":8,"pi":[{"n":"panel","pt":$n[1].RectTransform,"ps":0}],"sn":"GetPopupScale","rt":$n[0].Single,"p":[$n[1].RectTransform],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"a":1,"n":"height","t":4,"rt":$n[0].Int32,"sn":"height","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"popups","t":4,"rt":System.Array.type(UnityEngine.RectTransform),"sn":"popups"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"scaler","t":4,"rt":$n[3].CanvasScaler,"sn":"scaler"},{"a":1,"n":"width","t":4,"rt":$n[0].Int32,"sn":"width","box":function ($v) { return Bridge.box($v, System.Int32);}}]}; }, $n);
     /*LayoutController end.*/
 
+    /*V01Sprunki start.*/
+    $m("V01Sprunki", function () { return {"att":257,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"Black","is":true,"t":4,"rt":V01Sprunki,"sn":"Black","box":function ($v) { return Bridge.box($v, V01Sprunki, System.Enum.toStringFn(V01Sprunki));}},{"a":2,"n":"Brud","is":true,"t":4,"rt":V01Sprunki,"sn":"Brud","box":function ($v) { return Bridge.box($v, V01Sprunki, System.Enum.toStringFn(V01Sprunki));}},{"a":2,"n":"Clukr","is":true,"t":4,"rt":V01Sprunki,"sn":"Clukr","box":function ($v) { return Bridge.box($v, V01Sprunki, System.Enum.toStringFn(V01Sprunki));}},{"a":2,"n":"Durple","is":true,"t":4,"rt":V01Sprunki,"sn":"Durple","box":function ($v) { return Bridge.box($v, V01Sprunki, System.Enum.toStringFn(V01Sprunki));}},{"a":2,"n":"FunBot","is":true,"t":4,"rt":V01Sprunki,"sn":"FunBot","box":function ($v) { return Bridge.box($v, V01Sprunki, System.Enum.toStringFn(V01Sprunki));}},{"a":2,"n":"Garnold","is":true,"t":4,"rt":V01Sprunki,"sn":"Garnold","box":function ($v) { return Bridge.box($v, V01Sprunki, System.Enum.toStringFn(V01Sprunki));}},{"a":2,"n":"Gray","is":true,"t":4,"rt":V01Sprunki,"sn":"Gray","box":function ($v) { return Bridge.box($v, V01Sprunki, System.Enum.toStringFn(V01Sprunki));}},{"a":2,"n":"Jevin","is":true,"t":4,"rt":V01Sprunki,"sn":"Jevin","box":function ($v) { return Bridge.box($v, V01Sprunki, System.Enum.toStringFn(V01Sprunki));}},{"a":2,"n":"Lime","is":true,"t":4,"rt":V01Sprunki,"sn":"Lime","box":function ($v) { return Bridge.box($v, V01Sprunki, System.Enum.toStringFn(V01Sprunki));}},{"a":2,"n":"MrFunComputer","is":true,"t":4,"rt":V01Sprunki,"sn":"MrFunComputer","box":function ($v) { return Bridge.box($v, V01Sprunki, System.Enum.toStringFn(V01Sprunki));}},{"a":2,"n":"MrSun","is":true,"t":4,"rt":V01Sprunki,"sn":"MrSun","box":function ($v) { return Bridge.box($v, V01Sprunki, System.Enum.toStringFn(V01Sprunki));}},{"a":2,"n":"MrTree","is":true,"t":4,"rt":V01Sprunki,"sn":"MrTree","box":function ($v) { return Bridge.box($v, V01Sprunki, System.Enum.toStringFn(V01Sprunki));}},{"a":2,"n":"Oren","is":true,"t":4,"rt":V01Sprunki,"sn":"Oren","box":function ($v) { return Bridge.box($v, V01Sprunki, System.Enum.toStringFn(V01Sprunki));}},{"a":2,"n":"Pinki","is":true,"t":4,"rt":V01Sprunki,"sn":"Pinki","box":function ($v) { return Bridge.box($v, V01Sprunki, System.Enum.toStringFn(V01Sprunki));}},{"a":2,"n":"Raddy","is":true,"t":4,"rt":V01Sprunki,"sn":"Raddy","box":function ($v) { return Bridge.box($v, V01Sprunki, System.Enum.toStringFn(V01Sprunki));}},{"a":2,"n":"Simon","is":true,"t":4,"rt":V01Sprunki,"sn":"Simon","box":function ($v) { return Bridge.box($v, V01Sprunki, System.Enum.toStringFn(V01Sprunki));}},{"a":2,"n":"Sky","is":true,"t":4,"rt":V01Sprunki,"sn":"Sky","box":function ($v) { return Bridge.box($v, V01Sprunki, System.Enum.toStringFn(V01Sprunki));}},{"a":2,"n":"Sprunki","is":true,"t":4,"rt":V01Sprunki,"sn":"Sprunki","box":function ($v) { return Bridge.box($v, V01Sprunki, System.Enum.toStringFn(V01Sprunki));}},{"a":2,"n":"Tunner","is":true,"t":4,"rt":V01Sprunki,"sn":"Tunner","box":function ($v) { return Bridge.box($v, V01Sprunki, System.Enum.toStringFn(V01Sprunki));}},{"a":2,"n":"Vineria","is":true,"t":4,"rt":V01Sprunki,"sn":"Vineria","box":function ($v) { return Bridge.box($v, V01Sprunki, System.Enum.toStringFn(V01Sprunki));}},{"a":2,"n":"Wenda","is":true,"t":4,"rt":V01Sprunki,"sn":"Wenda","box":function ($v) { return Bridge.box($v, V01Sprunki, System.Enum.toStringFn(V01Sprunki));}}]}; }, $n);
+    /*V01Sprunki end.*/
+
+    /*V01CardStats start.*/
+    $m("V01CardStats", function () { return {"att":1048841,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"coin","t":4,"rt":$n[0].Single,"sn":"coin","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"id","t":4,"rt":$n[0].Int32,"sn":"id","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"label","t":4,"rt":$n[0].String,"sn":"label"},{"a":2,"n":"price","t":4,"rt":$n[0].Int32,"sn":"price","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"speed","t":4,"rt":$n[0].Single,"sn":"speed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}}]}; }, $n);
+    /*V01CardStats end.*/
+
+    /*V01CardPopup start.*/
+    $m("V01CardPopup", function () { return {"nested":[V01CardPopup.Card],"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"Arrange","t":8,"pi":[{"n":"landscape","pt":$n[0].Boolean,"ps":0}],"sn":"Arrange","rt":$n[0].Void,"p":[$n[0].Boolean]},{"a":2,"n":"Bind","t":8,"pi":[{"n":"owner","pt":V01GameController,"ps":0}],"sn":"Bind","rt":$n[0].Void,"p":[V01GameController]},{"a":1,"n":"EnlargeTall","t":8,"pi":[{"n":"icon","pt":$n[3].Image,"ps":0},{"n":"tall","pt":$n[0].Boolean,"ps":1}],"sn":"EnlargeTall","rt":$n[0].Void,"p":[$n[3].Image,$n[0].Boolean]},{"a":1,"n":"Pick","t":8,"pi":[{"n":"index","pt":$n[0].Int32,"ps":0}],"sn":"Pick","rt":$n[0].Void,"p":[$n[0].Int32]},{"a":1,"n":"ShakeDenied","t":8,"sn":"ShakeDenied","rt":$n[0].Void},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"a":1,"n":"ClickTime","is":true,"t":4,"rt":$n[0].Single,"sn":"ClickTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"DenyTime","is":true,"t":4,"rt":$n[0].Single,"sn":"DenyTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"affordable","t":4,"rt":$n[0].Array.type(System.Boolean),"sn":"affordable"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"cards","t":4,"rt":System.Array.type(V01CardPopup.Card),"sn":"cards"},{"a":1,"n":"chosen","t":4,"rt":$n[0].Int32,"sn":"chosen","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"clicked","t":4,"rt":$n[0].Single,"sn":"clicked","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"denied","t":4,"rt":$n[0].Int32,"sn":"denied","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"deniedAt","t":4,"rt":$n[0].Single,"sn":"deniedAt","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"effect","t":4,"rt":V01HuntUIEffect,"sn":"effect"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"expensive","t":4,"rt":$n[1].Color,"sn":"expensive"},{"a":1,"n":"game","t":4,"rt":V01GameController,"sn":"game"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"landscapeSize","t":4,"rt":$n[1].Vector2,"sn":"landscapeSize"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"landscapeStep","t":4,"rt":$n[0].Single,"sn":"landscapeStep","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"portraitSize","t":4,"rt":$n[1].Vector2,"sn":"portraitSize"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"portraitStep","t":4,"rt":$n[1].Vector2,"sn":"portraitStep"},{"a":1,"n":"stats","t":4,"rt":System.Array.type(V01CardStats),"sn":"stats"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"tallScale","t":4,"rt":$n[0].Single,"sn":"tallScale","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"title","t":4,"rt":$n[1].RectTransform,"sn":"title"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"titleHeight","t":4,"rt":$n[0].Single,"sn":"titleHeight","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}}]}; }, $n);
+    /*V01CardPopup end.*/
+
+    /*V01CardPopup+Card start.*/
+    $m("V01CardPopup.Card", function () { return {"td":V01CardPopup,"att":1056770,"a":2,"at":[new System.SerializableAttribute()],"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"button","t":4,"rt":$n[3].Button,"sn":"button"},{"a":2,"n":"coin","t":4,"rt":$n[4].TMP_Text,"sn":"coin"},{"a":2,"n":"flash","t":4,"rt":$n[3].Image,"sn":"flash"},{"a":2,"n":"icon","t":4,"rt":$n[3].Image,"sn":"icon"},{"a":2,"n":"price","t":4,"rt":$n[4].TMP_Text,"sn":"price"},{"a":2,"n":"root","t":4,"rt":$n[1].RectTransform,"sn":"root"},{"a":2,"n":"speed","t":4,"rt":$n[4].TMP_Text,"sn":"speed"},{"a":2,"n":"title","t":4,"rt":$n[4].TMP_Text,"sn":"title"}]}; }, $n);
+    /*V01CardPopup+Card end.*/
+
+    /*V01Confetti start.*/
+    $m("V01Confetti", function () { return {"nested":[V01Confetti.Piece],"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"Build","t":8,"sn":"Build","rt":$n[0].Void},{"a":2,"n":"Fire","t":8,"sn":"Fire","rt":$n[0].Void},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"a":1,"n":"Drag","is":true,"t":4,"rt":$n[0].Single,"sn":"Drag","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"colors","t":4,"rt":System.Array.type(UnityEngine.Color),"sn":"colors"},{"a":1,"n":"next","t":4,"rt":$n[0].Int32,"sn":"next","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"pieces","t":4,"rt":System.Array.type(V01Confetti.Piece),"sn":"pieces"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"piecesPerShot","t":4,"rt":$n[0].Int32,"sn":"piecesPerShot","box":function ($v) { return Bridge.box($v, System.Int32);}}]}; }, $n);
+    /*V01Confetti end.*/
+
+    /*V01Confetti+Piece start.*/
+    $m("V01Confetti.Piece", function () { return {"td":V01Confetti,"att":1048579,"a":1,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"body","t":4,"rt":$n[1].RectTransform,"sn":"body"},{"a":2,"n":"flip","t":4,"rt":$n[0].Single,"sn":"flip","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"from","t":4,"rt":$n[1].Vector2,"sn":"from"},{"a":2,"n":"image","t":4,"rt":$n[3].Image,"sn":"image"},{"a":2,"n":"life","t":4,"rt":$n[0].Single,"sn":"life","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"reach","t":4,"rt":$n[1].Vector2,"sn":"reach"},{"a":2,"n":"spin","t":4,"rt":$n[0].Single,"sn":"spin","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"start","t":4,"rt":$n[0].Single,"sn":"start","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"sway","t":4,"rt":$n[0].Single,"sn":"sway","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}}]}; }, $n);
+    /*V01Confetti+Piece end.*/
+
     /*V01Tutorial start.*/
-    $m("V01Tutorial", function () { return {"att":257,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"Collect","is":true,"t":4,"rt":V01Tutorial,"sn":"Collect","box":function ($v) { return Bridge.box($v, V01Tutorial, System.Enum.toStringFn(V01Tutorial));}},{"a":2,"n":"Complete","is":true,"t":4,"rt":V01Tutorial,"sn":"Complete","box":function ($v) { return Bridge.box($v, V01Tutorial, System.Enum.toStringFn(V01Tutorial));}},{"a":2,"n":"Jump","is":true,"t":4,"rt":V01Tutorial,"sn":"Jump","box":function ($v) { return Bridge.box($v, V01Tutorial, System.Enum.toStringFn(V01Tutorial));}},{"a":2,"n":"Move","is":true,"t":4,"rt":V01Tutorial,"sn":"Move","box":function ($v) { return Bridge.box($v, V01Tutorial, System.Enum.toStringFn(V01Tutorial));}},{"a":2,"n":"RotateCamera","is":true,"t":4,"rt":V01Tutorial,"sn":"RotateCamera","box":function ($v) { return Bridge.box($v, V01Tutorial, System.Enum.toStringFn(V01Tutorial));}},{"a":2,"n":"Skin","is":true,"t":4,"rt":V01Tutorial,"sn":"Skin","box":function ($v) { return Bridge.box($v, V01Tutorial, System.Enum.toStringFn(V01Tutorial));}}]}; }, $n);
+    $m("V01Tutorial", function () { return {"att":257,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"Collect","is":true,"t":4,"rt":V01Tutorial,"sn":"Collect","box":function ($v) { return Bridge.box($v, V01Tutorial, System.Enum.toStringFn(V01Tutorial));}},{"a":2,"n":"Complete","is":true,"t":4,"rt":V01Tutorial,"sn":"Complete","box":function ($v) { return Bridge.box($v, V01Tutorial, System.Enum.toStringFn(V01Tutorial));}},{"a":2,"n":"Move","is":true,"t":4,"rt":V01Tutorial,"sn":"Move","box":function ($v) { return Bridge.box($v, V01Tutorial, System.Enum.toStringFn(V01Tutorial));}},{"a":2,"n":"RotateCamera","is":true,"t":4,"rt":V01Tutorial,"sn":"RotateCamera","box":function ($v) { return Bridge.box($v, V01Tutorial, System.Enum.toStringFn(V01Tutorial));}},{"a":2,"n":"Skin","is":true,"t":4,"rt":V01Tutorial,"sn":"Skin","box":function ($v) { return Bridge.box($v, V01Tutorial, System.Enum.toStringFn(V01Tutorial));}}]}; }, $n);
     /*V01Tutorial end.*/
 
     /*V01GameController start.*/
-    $m("V01GameController", function () { return {"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"ApplySong","t":8,"pi":[{"n":"on","pt":$n[0].Boolean,"ps":0}],"sn":"ApplySong","rt":$n[0].Void,"p":[$n[0].Boolean]},{"a":1,"n":"BlockingNormal","t":8,"pi":[{"n":"pos","pt":$n[1].Vector3,"ps":0},{"n":"delta","pt":$n[1].Vector3,"ps":1}],"sn":"BlockingNormal","rt":$n[1].Vector3,"p":[$n[1].Vector3,$n[1].Vector3]},{"a":2,"n":"Buy","t":8,"pi":[{"n":"id","pt":$n[0].Int32,"ps":0}],"sn":"Buy","rt":$n[0].Void,"p":[$n[0].Int32]},{"a":2,"n":"Caught","t":8,"sn":"Caught","rt":$n[0].Void},{"a":1,"n":"CheckPad","t":8,"sn":"CheckPad","rt":$n[0].Void},{"a":2,"n":"Credit","t":8,"pi":[{"n":"add","pt":$n[0].Int64,"ps":0}],"sn":"Credit","rt":$n[0].Void,"p":[$n[0].Int64]},{"a":2,"n":"Earn","t":8,"pi":[{"n":"value","pt":$n[0].Int32,"ps":0}],"sn":"Earn","rt":$n[0].Void,"p":[$n[0].Int32]},{"a":1,"n":"EndDeath","t":8,"sn":"EndDeath","rt":$n[0].Void},{"a":1,"n":"Equip","t":8,"pi":[{"n":"id","pt":$n[0].Int32,"ps":0}],"sn":"Equip","rt":$n[0].Void,"p":[$n[0].Int32]},{"a":1,"n":"Integrate","t":8,"pi":[{"n":"dt","pt":$n[0].Single,"ps":0}],"sn":"Integrate","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"IntegrateVertical","t":8,"pi":[{"n":"pos","pt":$n[1].Vector3,"ps":0},{"n":"dt","pt":$n[0].Single,"ps":1}],"sn":"IntegrateVertical","rt":$n[1].Vector3,"p":[$n[1].Vector3,$n[0].Single]},{"a":2,"n":"Jump","t":8,"sn":"Jump","rt":$n[0].Void},{"a":1,"n":"KeepOutside","t":8,"pi":[{"n":"from","pt":$n[1].Vector3,"ps":0},{"n":"to","pt":$n[1].Vector3,"ps":1},{"n":"edge","pt":$n[1].Bounds,"ps":2}],"sn":"KeepOutside","rt":$n[1].Vector3,"p":[$n[1].Vector3,$n[1].Vector3,$n[1].Bounds]},{"a":1,"n":"LateUpdate","t":8,"sn":"LateUpdate","rt":$n[0].Void},{"a":1,"n":"Move","t":8,"pi":[{"n":"dt","pt":$n[0].Single,"ps":0}],"sn":"Move","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"MoveHome","t":8,"sn":"MoveHome","rt":$n[0].Void},{"a":1,"n":"OnDisable","t":8,"sn":"OnDisable","rt":$n[0].Void},{"a":2,"n":"Orbit","t":8,"pi":[{"n":"delta","pt":$n[1].Vector2,"ps":0}],"sn":"Orbit","rt":$n[0].Void,"p":[$n[1].Vector2]},{"a":2,"n":"Play","t":8,"pi":[{"n":"clip","pt":$n[1].AudioClip,"ps":0}],"sn":"Play","rt":$n[0].Void,"p":[$n[1].AudioClip]},{"a":2,"n":"PlayBurst","is":true,"t":8,"pi":[{"n":"burst","pt":$n[1].ParticleSystem,"ps":0},{"n":"position","pt":$n[1].Vector3,"ps":1}],"sn":"PlayBurst","rt":$n[0].Void,"p":[$n[1].ParticleSystem,$n[1].Vector3]},{"a":1,"n":"PlayBurstAtFeet","t":8,"sn":"PlayBurstAtFeet","rt":$n[0].Void},{"a":2,"n":"PlayEvent","t":8,"pi":[{"n":"clip","pt":$n[1].AudioClip,"ps":0}],"sn":"PlayEvent","rt":$n[0].Void,"p":[$n[1].AudioClip]},{"a":1,"n":"PlayOn","t":8,"pi":[{"n":"source","pt":$n[1].AudioSource,"ps":0},{"n":"clip","pt":$n[1].AudioClip,"ps":1},{"n":"gain","pt":$n[0].Single,"ps":2}],"sn":"PlayOn","rt":$n[0].Void,"p":[$n[1].AudioSource,$n[1].AudioClip,$n[0].Single]},{"a":1,"n":"PoseDeathArms","t":8,"sn":"PoseDeathArms","rt":$n[0].Void},{"a":2,"n":"RecoverFromFall","t":8,"sn":"RecoverFromFall","rt":$n[0].Void},{"a":1,"n":"ReleaseDeathFrame","t":8,"sn":"ReleaseDeathFrame","rt":$n[0].Void},{"a":1,"n":"ResetRespawnZoom","t":8,"sn":"ResetRespawnZoom","rt":$n[0].Void},{"a":2,"n":"Respawn","t":8,"pi":[{"n":"position","pt":$n[1].Vector3,"ps":0}],"sn":"Respawn","rt":$n[0].Void,"p":[$n[1].Vector3]},{"a":2,"n":"Retry","t":8,"sn":"Retry","rt":$n[0].Void},{"a":2,"n":"ReturnHome","t":8,"sn":"ReturnHome","rt":$n[0].Void},{"a":2,"n":"RewardFor","t":8,"pi":[{"n":"value","pt":$n[0].Int32,"ps":0}],"sn":"RewardFor","rt":$n[0].Int64,"p":[$n[0].Int32]},{"a":2,"n":"SetMusic","t":8,"pi":[{"n":"on","pt":$n[0].Boolean,"ps":0}],"sn":"SetMusic","rt":$n[0].Void,"p":[$n[0].Boolean]},{"a":2,"n":"SetStage","t":8,"pi":[{"n":"active","pt":$n[0].Boolean,"ps":0}],"sn":"SetStage","rt":$n[0].Void,"p":[$n[0].Boolean]},{"a":1,"n":"ShowDeath","t":8,"pi":[{"n":"elapsed","pt":$n[0].Single,"ps":0}],"sn":"ShowDeath","rt":$n[0].Void,"p":[$n[0].Single]},{"a":2,"n":"Skin","t":8,"pi":[{"n":"id","pt":$n[0].Int32,"ps":0}],"sn":"Skin","rt":$n[2].SprunkiStoreConfig,"p":[$n[0].Int32]},{"a":1,"n":"Start","t":8,"sn":"Start","rt":$n[0].Void},{"a":1,"n":"TickDeath","t":8,"sn":"TickDeath","rt":$n[0].Void},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"a":1,"n":"UpdateCamera","t":8,"sn":"UpdateCamera","rt":$n[0].Void},{"a":1,"n":"UpdateGuide","t":8,"sn":"UpdateGuide","rt":$n[0].Void},{"a":2,"n":"Area","t":16,"rt":$n[0].Int32,"g":{"a":2,"n":"get_Area","t":8,"rt":$n[0].Int32,"fg":"Area","box":function ($v) { return Bridge.box($v, System.Int32);}},"fn":"Area"},{"a":2,"n":"Bonus","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_Bonus","t":8,"rt":$n[0].Single,"fg":"Bonus","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"Bonus"},{"a":2,"n":"Dying","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_Dying","t":8,"rt":$n[0].Boolean,"fg":"Dying","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"s":{"a":1,"n":"set_Dying","t":8,"p":[$n[0].Boolean],"rt":$n[0].Void,"fs":"Dying"},"fn":"Dying"},{"a":2,"n":"Goal","t":16,"rt":$n[0].Int64,"g":{"a":2,"n":"get_Goal","t":8,"rt":$n[0].Int64,"fg":"Goal"},"fn":"Goal"},{"a":2,"n":"MusicEnabled","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_MusicEnabled","t":8,"rt":$n[0].Boolean,"fg":"MusicEnabled","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"MusicEnabled"},{"a":2,"n":"Next","t":16,"rt":$n[0].Int32,"g":{"a":2,"n":"get_Next","t":8,"rt":$n[0].Int32,"fg":"Next","box":function ($v) { return Bridge.box($v, System.Int32);}},"fn":"Next"},{"a":2,"n":"TutorialStep","t":16,"rt":V01Tutorial,"g":{"a":2,"n":"get_TutorialStep","t":8,"rt":V01Tutorial,"fg":"TutorialStep","box":function ($v) { return Bridge.box($v, V01Tutorial, System.Enum.toStringFn(V01Tutorial));}},"s":{"a":1,"n":"set_TutorialStep","t":8,"p":[V01Tutorial],"rt":$n[0].Void,"fs":"TutorialStep"},"fn":"TutorialStep"},{"a":2,"n":"WaitingForRetry","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_WaitingForRetry","t":8,"rt":$n[0].Boolean,"fg":"WaitingForRetry","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"s":{"a":1,"n":"set_WaitingForRetry","t":8,"p":[$n[0].Boolean],"rt":$n[0].Void,"fs":"WaitingForRetry"},"fn":"WaitingForRetry"},{"a":2,"n":"coins","t":16,"rt":$n[0].Int64,"g":{"a":2,"n":"get_coins","t":8,"rt":$n[0].Int64,"fg":"coins"},"s":{"a":1,"n":"set_coins","t":8,"p":[$n[0].Int64],"rt":$n[0].Void,"fs":"coins"},"fn":"coins"},{"a":2,"n":"equipped","t":16,"rt":$n[0].Int32,"g":{"a":2,"n":"get_equipped","t":8,"rt":$n[0].Int32,"fg":"equipped","box":function ($v) { return Bridge.box($v, System.Int32);}},"s":{"a":1,"n":"set_equipped","t":8,"p":[$n[0].Int32],"rt":$n[0].Void,"fs":"equipped"},"fn":"equipped"},{"a":2,"n":"guideTarget","t":16,"rt":$n[1].Transform,"g":{"a":2,"n":"get_guideTarget","t":8,"rt":$n[1].Transform,"fg":"guideTarget"},"s":{"a":1,"n":"set_guideTarget","t":8,"p":[$n[1].Transform],"rt":$n[0].Void,"fs":"guideTarget"},"fn":"guideTarget"},{"a":2,"n":"prestige","t":16,"rt":$n[0].Int32,"g":{"a":2,"n":"get_prestige","t":8,"rt":$n[0].Int32,"fg":"prestige","box":function ($v) { return Bridge.box($v, System.Int32);}},"s":{"a":1,"n":"set_prestige","t":8,"p":[$n[0].Int32],"rt":$n[0].Void,"fs":"prestige"},"fn":"prestige"},{"a":2,"n":"unlocked","t":16,"rt":$n[0].Int32,"g":{"a":2,"n":"get_unlocked","t":8,"rt":$n[0].Int32,"fg":"unlocked","box":function ($v) { return Bridge.box($v, System.Int32);}},"s":{"a":1,"n":"set_unlocked","t":8,"p":[$n[0].Int32],"rt":$n[0].Void,"fs":"unlocked"},"fn":"unlocked"},{"a":1,"n":"FunBotPad","is":true,"t":4,"rt":$n[0].Int32,"sn":"FunBotPad","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"GroundMask","is":true,"t":4,"rt":$n[0].Int32,"sn":"GroundMask","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"OrenPad","is":true,"t":4,"rt":$n[0].Int32,"sn":"OrenPad","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"Radius","is":true,"t":4,"rt":$n[0].Single,"sn":"Radius","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"SolidMask","is":true,"t":4,"rt":$n[0].Int32,"sn":"SolidMask","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"TutorialOrbitDegrees","is":true,"t":4,"rt":$n[0].Single,"sn":"TutorialOrbitDegrees","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"animator","t":4,"rt":$n[1].Animator,"sn":"animator"},{"a":1,"n":"atMic","t":4,"rt":$n[0].Boolean,"sn":"atMic","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"cameraLength","t":4,"rt":$n[0].Single,"sn":"cameraLength","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"cameraRig","t":4,"rt":$n[1].Transform,"sn":"cameraRig"},{"a":1,"n":"caughtAirborne","t":4,"rt":$n[0].Boolean,"sn":"caughtAirborne","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"checkpointSmoke","t":4,"rt":$n[1].ParticleSystem,"sn":"checkpointSmoke"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"costs","t":4,"rt":$n[0].Array.type(System.Int32),"sn":"costs"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"death","t":4,"rt":$n[1].AudioClip,"sn":"death"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"deathDisplayCamera","t":4,"rt":$n[1].Camera,"sn":"deathDisplayCamera"},{"a":1,"n":"deathDrop","t":4,"rt":$n[0].Single,"sn":"deathDrop","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"deathFrame","t":4,"rt":$n[1].RenderTexture,"sn":"deathFrame"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"deathPoints","t":4,"rt":System.Array.type(UnityEngine.Transform),"sn":"deathPoints"},{"a":1,"n":"deathStart","t":4,"rt":$n[0].Single,"sn":"deathStart","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"deathView","t":4,"rt":$n[3].RawImage,"sn":"deathView"},{"a":1,"n":"distance","t":4,"rt":$n[0].Single,"sn":"distance","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"downloadPad","t":4,"rt":$n[1].BoxCollider,"sn":"downloadPad"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"dust","t":4,"rt":$n[1].ParticleSystem,"sn":"dust"},{"a":1,"n":"east","t":4,"rt":$n[0].Single,"sn":"east","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"eastWall","t":4,"rt":$n[1].BoxCollider,"sn":"eastWall"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"eventSource","t":4,"rt":$n[1].AudioSource,"sn":"eventSource"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"fail","t":4,"rt":$n[1].AudioClip,"sn":"fail"},{"a":1,"n":"fallDelay","t":4,"rt":$n[0].Single,"sn":"fallDelay","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"follow","t":4,"rt":$n[1].Transform,"sn":"follow"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"gates","t":4,"rt":System.Array.type(UnityEngine.Transform),"sn":"gates"},{"a":1,"n":"groundTime","t":4,"rt":$n[0].Single,"sn":"groundTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"grounded","t":4,"rt":$n[0].Boolean,"sn":"grounded","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"guide","t":4,"rt":$n[1].LineRenderer,"sn":"guide"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"home","t":4,"rt":$n[1].AudioClip,"sn":"home"},{"a":1,"n":"homeDistance","t":4,"rt":$n[0].Single,"sn":"homeDistance","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"homePitch","t":4,"rt":$n[0].Single,"sn":"homePitch","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"homePlayerRotation","t":4,"rt":$n[1].Quaternion,"sn":"homePlayerRotation"},{"a":1,"n":"homeYaw","t":4,"rt":$n[0].Single,"sn":"homeYaw","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"hud","t":4,"rt":V01HuntHUD,"sn":"hud"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"human","t":4,"rt":$n[1].Transform,"sn":"human"},{"a":1,"n":"insideDownloadPad","t":4,"rt":$n[0].Boolean,"sn":"insideDownloadPad","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"jump","t":4,"rt":$n[1].AudioClip,"sn":"jump"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"jumpSource","t":4,"rt":$n[1].AudioSource,"sn":"jumpSource"},{"a":1,"n":"jumpTime","t":4,"rt":$n[0].Single,"sn":"jumpTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"lastPad","t":4,"rt":$n[0].Int32,"sn":"lastPad","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"leftArm","t":4,"rt":$n[1].Transform,"sn":"leftArm"},{"a":1,"n":"leftElbowRest","t":4,"rt":$n[1].Quaternion,"sn":"leftElbowRest"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"leftForearm","t":4,"rt":$n[1].Transform,"sn":"leftForearm"},{"a":1,"n":"leftRest","t":4,"rt":$n[1].Quaternion,"sn":"leftRest"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"luna","t":4,"rt":V01LunaController,"sn":"luna"},{"a":1,"n":"manualSong","t":4,"rt":$n[0].Boolean,"sn":"manualSong","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"model","t":4,"rt":$n[1].GameObject,"sn":"model"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"morph","t":4,"rt":$n[1].AudioClip,"sn":"morph"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"morphDust","t":4,"rt":$n[1].ParticleSystem,"sn":"morphDust"},{"a":2,"n":"muteOthers","t":4,"rt":$n[0].Boolean,"sn":"muteOthers","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"muted","t":4,"rt":$n[0].Boolean,"sn":"muted","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"nickname","t":4,"rt":$n[1].GameObject,"sn":"nickname"},{"a":1,"n":"north","t":4,"rt":$n[0].Single,"sn":"north","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"northWall","t":4,"rt":$n[1].BoxCollider,"sn":"northWall"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"open","t":4,"rt":$n[1].AudioClip,"sn":"open"},{"a":2,"n":"owned","t":4,"rt":$n[0].Array.type(System.Boolean),"sn":"owned"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"pads","t":4,"rt":System.Array.type(UnityEngine.Transform),"sn":"pads"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"parkourDownloadPad","t":4,"rt":$n[1].BoxCollider,"sn":"parkourDownloadPad"},{"a":1,"n":"parkourEdge","t":4,"rt":$n[1].Bounds,"sn":"parkourEdge"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"pickup","t":4,"rt":$n[1].AudioClip,"sn":"pickup"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"pickupSource","t":4,"rt":$n[1].AudioSource,"sn":"pickupSource"},{"a":1,"n":"pitch","t":4,"rt":$n[0].Single,"sn":"pitch","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"player","t":4,"rt":$n[1].Transform,"sn":"player"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"playerName","t":4,"rt":$n[4].TMP_Text,"sn":"playerName"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"poof","t":4,"rt":$n[1].ParticleSystem,"sn":"poof"},{"a":1,"n":"posingArms","t":4,"rt":$n[0].Boolean,"sn":"posingArms","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"rebirth","t":4,"rt":$n[1].AudioClip,"sn":"rebirth"},{"a":1,"n":"respawnZoomStart","t":4,"rt":$n[0].Single,"sn":"respawnZoomStart","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"rightArm","t":4,"rt":$n[1].Transform,"sn":"rightArm"},{"a":1,"n":"rightElbowRest","t":4,"rt":$n[1].Quaternion,"sn":"rightElbowRest"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"rightForearm","t":4,"rt":$n[1].Transform,"sn":"rightForearm"},{"a":1,"n":"rightRest","t":4,"rt":$n[1].Quaternion,"sn":"rightRest"},{"a":1,"n":"safePosition","t":4,"rt":$n[1].Vector3,"sn":"safePosition"},{"a":1,"n":"safety","t":4,"rt":$n[0].Single,"sn":"safety","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"shopEdge","t":4,"rt":$n[1].Bounds,"sn":"shopEdge"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"shopWall","t":4,"rt":$n[1].BoxCollider,"sn":"shopWall"},{"a":2,"n":"singing","t":4,"rt":$n[0].Boolean,"sn":"singing","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"song","t":4,"rt":$n[1].ParticleSystem,"sn":"song"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"sound","t":4,"rt":$n[1].AudioSource,"sn":"sound"},{"a":1,"n":"standingPosition","t":4,"rt":$n[1].Vector3,"sn":"standingPosition"},{"a":1,"n":"start","t":4,"rt":$n[1].Vector3,"sn":"start"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"steps","t":4,"rt":$n[1].AudioSource,"sn":"steps"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"stick","t":4,"rt":V01GameplayPointer,"sn":"stick"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"store","t":4,"rt":$n[2].SprunkiStoreConfigs,"sn":"store"},{"a":1,"n":"tutorialOrbit","t":4,"rt":$n[1].Vector2,"sn":"tutorialOrbit"},{"a":1,"n":"upright","t":4,"rt":$n[1].Quaternion,"sn":"upright"},{"a":1,"n":"velocity","t":4,"rt":$n[1].Vector3,"sn":"velocity"},{"a":1,"n":"vertical","t":4,"rt":$n[0].Single,"sn":"vertical","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"voice","t":4,"rt":V01HuntVoice,"sn":"voice"},{"a":1,"n":"west","t":4,"rt":$n[0].Single,"sn":"west","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"westWall","t":4,"rt":$n[1].BoxCollider,"sn":"westWall"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"win","t":4,"rt":$n[1].AudioClip,"sn":"win"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"world","t":4,"rt":V01HuntWorld,"sn":"world"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"worldCamera","t":4,"rt":$n[1].Camera,"sn":"worldCamera"},{"a":1,"n":"yaw","t":4,"rt":$n[0].Single,"sn":"yaw","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"zoneEdge","t":4,"rt":$n[1].Bounds,"sn":"zoneEdge"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"zoneWall","t":4,"rt":$n[1].BoxCollider,"sn":"zoneWall"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"zones","t":4,"rt":$n[0].Array.type(System.String),"sn":"zones"},{"a":1,"backing":true,"n":"<Dying>k__BackingField","t":4,"rt":$n[0].Boolean,"sn":"Dying","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"backing":true,"n":"<TutorialStep>k__BackingField","t":4,"rt":V01Tutorial,"sn":"TutorialStep","box":function ($v) { return Bridge.box($v, V01Tutorial, System.Enum.toStringFn(V01Tutorial));}},{"a":1,"backing":true,"n":"<WaitingForRetry>k__BackingField","t":4,"rt":$n[0].Boolean,"sn":"WaitingForRetry","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"backing":true,"n":"<coins>k__BackingField","t":4,"rt":$n[0].Int64,"sn":"coins"},{"a":1,"backing":true,"n":"<equipped>k__BackingField","t":4,"rt":$n[0].Int32,"sn":"equipped","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"backing":true,"n":"<guideTarget>k__BackingField","t":4,"rt":$n[1].Transform,"sn":"guideTarget"},{"a":1,"backing":true,"n":"<prestige>k__BackingField","t":4,"rt":$n[0].Int32,"sn":"prestige","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"backing":true,"n":"<unlocked>k__BackingField","t":4,"rt":$n[0].Int32,"sn":"unlocked","box":function ($v) { return Bridge.box($v, System.Int32);}}]}; }, $n);
+    $m("V01GameController", function () { return {"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"ApplySong","t":8,"pi":[{"n":"on","pt":$n[0].Boolean,"ps":0}],"sn":"ApplySong","rt":$n[0].Void,"p":[$n[0].Boolean]},{"a":1,"n":"BlockingNormal","t":8,"pi":[{"n":"pos","pt":$n[1].Vector3,"ps":0},{"n":"delta","pt":$n[1].Vector3,"ps":1}],"sn":"BlockingNormal","rt":$n[1].Vector3,"p":[$n[1].Vector3,$n[1].Vector3]},{"a":2,"n":"Caught","t":8,"sn":"Caught","rt":$n[0].Void},{"a":1,"n":"CheckPad","t":8,"sn":"CheckPad","rt":$n[0].Void},{"a":1,"n":"CheckWin","t":8,"sn":"CheckWin","rt":$n[0].Void},{"a":2,"n":"ChooseCard","t":8,"pi":[{"n":"stats","pt":V01CardStats,"ps":0}],"sn":"ChooseCard","rt":$n[0].Void,"p":[V01CardStats]},{"a":2,"n":"Credit","t":8,"pi":[{"n":"add","pt":$n[0].Int64,"ps":0}],"sn":"Credit","rt":$n[0].Void,"p":[$n[0].Int64]},{"a":2,"n":"Earn","t":8,"pi":[{"n":"value","pt":$n[0].Int32,"ps":0}],"sn":"Earn","rt":$n[0].Void,"p":[$n[0].Int32]},{"a":1,"n":"EndDeath","t":8,"sn":"EndDeath","rt":$n[0].Void},{"a":1,"n":"Equip","t":8,"pi":[{"n":"id","pt":$n[0].Int32,"ps":0}],"sn":"Equip","rt":$n[0].Void,"p":[$n[0].Int32]},{"a":1,"n":"Integrate","t":8,"pi":[{"n":"dt","pt":$n[0].Single,"ps":0}],"sn":"Integrate","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"IntegrateVertical","t":8,"pi":[{"n":"pos","pt":$n[1].Vector3,"ps":0},{"n":"dt","pt":$n[0].Single,"ps":1}],"sn":"IntegrateVertical","rt":$n[1].Vector3,"p":[$n[1].Vector3,$n[0].Single]},{"a":2,"n":"Jump","t":8,"sn":"Jump","rt":$n[0].Void},{"a":1,"n":"KeepOutside","t":8,"pi":[{"n":"from","pt":$n[1].Vector3,"ps":0},{"n":"to","pt":$n[1].Vector3,"ps":1},{"n":"edge","pt":$n[1].Bounds,"ps":2}],"sn":"KeepOutside","rt":$n[1].Vector3,"p":[$n[1].Vector3,$n[1].Vector3,$n[1].Bounds]},{"a":1,"n":"LateUpdate","t":8,"sn":"LateUpdate","rt":$n[0].Void},{"a":1,"n":"Move","t":8,"pi":[{"n":"dt","pt":$n[0].Single,"ps":0}],"sn":"Move","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"MoveHome","t":8,"sn":"MoveHome","rt":$n[0].Void},{"a":2,"n":"MultiplierOf","t":8,"pi":[{"n":"id","pt":$n[0].Int32,"ps":0}],"sn":"MultiplierOf","rt":$n[0].Single,"p":[$n[0].Int32],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"OnDisable","t":8,"sn":"OnDisable","rt":$n[0].Void},{"a":2,"n":"Orbit","t":8,"pi":[{"n":"delta","pt":$n[1].Vector2,"ps":0}],"sn":"Orbit","rt":$n[0].Void,"p":[$n[1].Vector2]},{"a":2,"n":"Pay","t":8,"pi":[{"n":"price","pt":$n[0].Int32,"ps":0}],"sn":"Pay","rt":$n[0].Void,"p":[$n[0].Int32]},{"a":2,"n":"Play","t":8,"pi":[{"n":"clip","pt":$n[1].AudioClip,"ps":0}],"sn":"Play","rt":$n[0].Void,"p":[$n[1].AudioClip]},{"a":2,"n":"PlayBurst","is":true,"t":8,"pi":[{"n":"burst","pt":$n[1].ParticleSystem,"ps":0},{"n":"position","pt":$n[1].Vector3,"ps":1}],"sn":"PlayBurst","rt":$n[0].Void,"p":[$n[1].ParticleSystem,$n[1].Vector3]},{"a":1,"n":"PlayBurstAtFeet","t":8,"sn":"PlayBurstAtFeet","rt":$n[0].Void},{"a":2,"n":"PlayEvent","t":8,"pi":[{"n":"clip","pt":$n[1].AudioClip,"ps":0}],"sn":"PlayEvent","rt":$n[0].Void,"p":[$n[1].AudioClip]},{"a":1,"n":"PlayOn","t":8,"pi":[{"n":"source","pt":$n[1].AudioSource,"ps":0},{"n":"clip","pt":$n[1].AudioClip,"ps":1},{"n":"gain","pt":$n[0].Single,"ps":2}],"sn":"PlayOn","rt":$n[0].Void,"p":[$n[1].AudioSource,$n[1].AudioClip,$n[0].Single]},{"a":1,"n":"PoseDeathArms","t":8,"sn":"PoseDeathArms","rt":$n[0].Void},{"a":2,"n":"RecoverFromFall","t":8,"sn":"RecoverFromFall","rt":$n[0].Void},{"a":1,"n":"ReleaseDeathFrame","t":8,"sn":"ReleaseDeathFrame","rt":$n[0].Void},{"a":1,"n":"ResetRespawnZoom","t":8,"sn":"ResetRespawnZoom","rt":$n[0].Void},{"a":2,"n":"Respawn","t":8,"pi":[{"n":"position","pt":$n[1].Vector3,"ps":0}],"sn":"Respawn","rt":$n[0].Void,"p":[$n[1].Vector3]},{"a":2,"n":"Retry","t":8,"sn":"Retry","rt":$n[0].Void},{"a":2,"n":"ReturnHome","t":8,"sn":"ReturnHome","rt":$n[0].Void},{"a":2,"n":"RewardFor","t":8,"pi":[{"n":"value","pt":$n[0].Int32,"ps":0}],"sn":"RewardFor","rt":$n[0].Int64,"p":[$n[0].Int32]},{"a":2,"n":"SetMusic","t":8,"pi":[{"n":"on","pt":$n[0].Boolean,"ps":0}],"sn":"SetMusic","rt":$n[0].Void,"p":[$n[0].Boolean]},{"a":2,"n":"SetStage","t":8,"pi":[{"n":"active","pt":$n[0].Boolean,"ps":0}],"sn":"SetStage","rt":$n[0].Void,"p":[$n[0].Boolean]},{"a":1,"n":"ShowDeath","t":8,"pi":[{"n":"elapsed","pt":$n[0].Single,"ps":0}],"sn":"ShowDeath","rt":$n[0].Void,"p":[$n[0].Single]},{"a":2,"n":"Skin","t":8,"pi":[{"n":"id","pt":$n[0].Int32,"ps":0}],"sn":"Skin","rt":$n[2].SprunkiStoreConfig,"p":[$n[0].Int32]},{"a":2,"n":"SpeedOf","t":8,"pi":[{"n":"id","pt":$n[0].Int32,"ps":0}],"sn":"SpeedOf","rt":$n[0].Single,"p":[$n[0].Int32],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"Start","t":8,"sn":"Start","rt":$n[0].Void},{"a":2,"n":"StartQuest","t":8,"sn":"StartQuest","rt":$n[0].Void},{"a":1,"n":"TickDeath","t":8,"sn":"TickDeath","rt":$n[0].Void},{"a":1,"n":"TickMorph","t":8,"sn":"TickMorph","rt":$n[0].Void},{"a":1,"n":"TickWin","t":8,"sn":"TickWin","rt":$n[0].Void},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"a":1,"n":"UpdateCamera","t":8,"sn":"UpdateCamera","rt":$n[0].Void},{"a":1,"n":"UpdateGuide","t":8,"sn":"UpdateGuide","rt":$n[0].Void},{"a":2,"n":"UsePad","t":8,"pi":[{"n":"id","pt":$n[0].Int32,"ps":0}],"sn":"UsePad","rt":$n[0].Void,"p":[$n[0].Int32]},{"a":2,"n":"Area","t":16,"rt":$n[0].Int32,"g":{"a":2,"n":"get_Area","t":8,"rt":$n[0].Int32,"fg":"Area","box":function ($v) { return Bridge.box($v, System.Int32);}},"fn":"Area"},{"a":2,"n":"Bonus","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_Bonus","t":8,"rt":$n[0].Single,"fg":"Bonus","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"Bonus"},{"a":2,"n":"CanCollectCoins","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_CanCollectCoins","t":8,"rt":$n[0].Boolean,"fg":"CanCollectCoins","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"CanCollectCoins"},{"a":2,"n":"Choosing","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_Choosing","t":8,"rt":$n[0].Boolean,"fg":"Choosing","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"s":{"a":1,"n":"set_Choosing","t":8,"p":[$n[0].Boolean],"rt":$n[0].Void,"fs":"Choosing"},"fn":"Choosing"},{"a":2,"n":"Dying","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_Dying","t":8,"rt":$n[0].Boolean,"fg":"Dying","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"s":{"a":1,"n":"set_Dying","t":8,"p":[$n[0].Boolean],"rt":$n[0].Void,"fs":"Dying"},"fn":"Dying"},{"a":2,"n":"Goal","t":16,"rt":$n[0].Int64,"g":{"a":2,"n":"get_Goal","t":8,"rt":$n[0].Int64,"fg":"Goal"},"fn":"Goal"},{"a":2,"n":"Locked","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_Locked","t":8,"rt":$n[0].Boolean,"fg":"Locked","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"Locked"},{"a":2,"n":"MusicEnabled","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_MusicEnabled","t":8,"rt":$n[0].Boolean,"fg":"MusicEnabled","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"MusicEnabled"},{"a":2,"n":"QuestShown","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_QuestShown","t":8,"rt":$n[0].Boolean,"fg":"QuestShown","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"s":{"a":1,"n":"set_QuestShown","t":8,"p":[$n[0].Boolean],"rt":$n[0].Void,"fs":"QuestShown"},"fn":"QuestShown"},{"a":2,"n":"TutorialStep","t":16,"rt":V01Tutorial,"g":{"a":2,"n":"get_TutorialStep","t":8,"rt":V01Tutorial,"fg":"TutorialStep","box":function ($v) { return Bridge.box($v, V01Tutorial, System.Enum.toStringFn(V01Tutorial));}},"s":{"a":1,"n":"set_TutorialStep","t":8,"p":[V01Tutorial],"rt":$n[0].Void,"fs":"TutorialStep"},"fn":"TutorialStep"},{"a":2,"n":"WaitingForRetry","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_WaitingForRetry","t":8,"rt":$n[0].Boolean,"fg":"WaitingForRetry","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"s":{"a":1,"n":"set_WaitingForRetry","t":8,"p":[$n[0].Boolean],"rt":$n[0].Void,"fs":"WaitingForRetry"},"fn":"WaitingForRetry"},{"a":2,"n":"Won","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_Won","t":8,"rt":$n[0].Boolean,"fg":"Won","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"s":{"a":1,"n":"set_Won","t":8,"p":[$n[0].Boolean],"rt":$n[0].Void,"fs":"Won"},"fn":"Won"},{"a":2,"n":"coins","t":16,"rt":$n[0].Int64,"g":{"a":2,"n":"get_coins","t":8,"rt":$n[0].Int64,"fg":"coins"},"s":{"a":1,"n":"set_coins","t":8,"p":[$n[0].Int64],"rt":$n[0].Void,"fs":"coins"},"fn":"coins"},{"a":2,"n":"equipped","t":16,"rt":$n[0].Int32,"g":{"a":2,"n":"get_equipped","t":8,"rt":$n[0].Int32,"fg":"equipped","box":function ($v) { return Bridge.box($v, System.Int32);}},"s":{"a":1,"n":"set_equipped","t":8,"p":[$n[0].Int32],"rt":$n[0].Void,"fs":"equipped"},"fn":"equipped"},{"a":2,"n":"guideTarget","t":16,"rt":$n[1].Transform,"g":{"a":2,"n":"get_guideTarget","t":8,"rt":$n[1].Transform,"fg":"guideTarget"},"s":{"a":1,"n":"set_guideTarget","t":8,"p":[$n[1].Transform],"rt":$n[0].Void,"fs":"guideTarget"},"fn":"guideTarget"},{"a":2,"n":"prestige","t":16,"rt":$n[0].Int32,"g":{"a":2,"n":"get_prestige","t":8,"rt":$n[0].Int32,"fg":"prestige","box":function ($v) { return Bridge.box($v, System.Int32);}},"s":{"a":1,"n":"set_prestige","t":8,"p":[$n[0].Int32],"rt":$n[0].Void,"fs":"prestige"},"fn":"prestige"},{"a":2,"n":"unlocked","t":16,"rt":$n[0].Int32,"g":{"a":2,"n":"get_unlocked","t":8,"rt":$n[0].Int32,"fg":"unlocked","box":function ($v) { return Bridge.box($v, System.Int32);}},"s":{"a":1,"n":"set_unlocked","t":8,"p":[$n[0].Int32],"rt":$n[0].Void,"fs":"unlocked"},"fn":"unlocked"},{"a":1,"n":"GroundMask","is":true,"t":4,"rt":$n[0].Int32,"sn":"GroundMask","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"MorphIn","is":true,"t":4,"rt":$n[0].Single,"sn":"MorphIn","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"MorphOut","is":true,"t":4,"rt":$n[0].Single,"sn":"MorphOut","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"OrenPad","is":true,"t":4,"rt":$n[0].Int32,"sn":"OrenPad","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"Radius","is":true,"t":4,"rt":$n[0].Single,"sn":"Radius","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"SolidMask","is":true,"t":4,"rt":$n[0].Int32,"sn":"SolidMask","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"TutorialOrbitDegrees","is":true,"t":4,"rt":$n[0].Single,"sn":"TutorialOrbitDegrees","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"WinDelay","is":true,"t":4,"rt":$n[0].Single,"sn":"WinDelay","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"animator","t":4,"rt":$n[1].Animator,"sn":"animator"},{"a":1,"n":"atMic","t":4,"rt":$n[0].Boolean,"sn":"atMic","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"cameraLength","t":4,"rt":$n[0].Single,"sn":"cameraLength","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"cameraRig","t":4,"rt":$n[1].Transform,"sn":"cameraRig"},{"a":1,"n":"card","t":4,"rt":V01CardStats,"sn":"card"},{"a":1,"n":"cardChosen","t":4,"rt":$n[0].Boolean,"sn":"cardChosen","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"caughtAirborne","t":4,"rt":$n[0].Boolean,"sn":"caughtAirborne","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"checkpointSmoke","t":4,"rt":$n[1].ParticleSystem,"sn":"checkpointSmoke"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"costs","t":4,"rt":$n[0].Array.type(System.Int32),"sn":"costs"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"death","t":4,"rt":$n[1].AudioClip,"sn":"death"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"deathDisplayCamera","t":4,"rt":$n[1].Camera,"sn":"deathDisplayCamera"},{"a":1,"n":"deathDrop","t":4,"rt":$n[0].Single,"sn":"deathDrop","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"deathFrame","t":4,"rt":$n[1].RenderTexture,"sn":"deathFrame"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"deathPoints","t":4,"rt":System.Array.type(UnityEngine.Transform),"sn":"deathPoints"},{"a":1,"n":"deathStart","t":4,"rt":$n[0].Single,"sn":"deathStart","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"deathView","t":4,"rt":$n[3].RawImage,"sn":"deathView"},{"a":1,"n":"distance","t":4,"rt":$n[0].Single,"sn":"distance","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"downloadPad","t":4,"rt":$n[1].BoxCollider,"sn":"downloadPad"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"dust","t":4,"rt":$n[1].ParticleSystem,"sn":"dust"},{"a":1,"n":"east","t":4,"rt":$n[0].Single,"sn":"east","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"eastWall","t":4,"rt":$n[1].BoxCollider,"sn":"eastWall"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"eventSource","t":4,"rt":$n[1].AudioSource,"sn":"eventSource"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"fail","t":4,"rt":$n[1].AudioClip,"sn":"fail"},{"a":1,"n":"fallDelay","t":4,"rt":$n[0].Single,"sn":"fallDelay","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"follow","t":4,"rt":$n[1].Transform,"sn":"follow"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"gates","t":4,"rt":System.Array.type(UnityEngine.Transform),"sn":"gates"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"groundHeight","t":4,"rt":$n[0].Single,"sn":"groundHeight","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"groundTime","t":4,"rt":$n[0].Single,"sn":"groundTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"grounded","t":4,"rt":$n[0].Boolean,"sn":"grounded","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"guide","t":4,"rt":$n[1].LineRenderer,"sn":"guide"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"home","t":4,"rt":$n[1].AudioClip,"sn":"home"},{"a":1,"n":"homeDistance","t":4,"rt":$n[0].Single,"sn":"homeDistance","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"homePitch","t":4,"rt":$n[0].Single,"sn":"homePitch","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"homePlayerRotation","t":4,"rt":$n[1].Quaternion,"sn":"homePlayerRotation"},{"a":1,"n":"homeYaw","t":4,"rt":$n[0].Single,"sn":"homeYaw","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"hud","t":4,"rt":V01HuntHUD,"sn":"hud"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"human","t":4,"rt":$n[1].Transform,"sn":"human"},{"a":1,"n":"insideDownloadPad","t":4,"rt":$n[0].Boolean,"sn":"insideDownloadPad","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"jump","t":4,"rt":$n[1].AudioClip,"sn":"jump"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"jumpSource","t":4,"rt":$n[1].AudioSource,"sn":"jumpSource"},{"a":1,"n":"jumpTime","t":4,"rt":$n[0].Single,"sn":"jumpTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"lastPad","t":4,"rt":$n[0].Int32,"sn":"lastPad","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"leftArm","t":4,"rt":$n[1].Transform,"sn":"leftArm"},{"a":1,"n":"leftElbowRest","t":4,"rt":$n[1].Quaternion,"sn":"leftElbowRest"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"leftForearm","t":4,"rt":$n[1].Transform,"sn":"leftForearm"},{"a":1,"n":"leftRest","t":4,"rt":$n[1].Quaternion,"sn":"leftRest"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"luna","t":4,"rt":V01LunaController,"sn":"luna"},{"a":1,"n":"manualSong","t":4,"rt":$n[0].Boolean,"sn":"manualSong","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"model","t":4,"rt":$n[1].GameObject,"sn":"model"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"morph","t":4,"rt":$n[1].AudioClip,"sn":"morph"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"morphDust","t":4,"rt":$n[1].ParticleSystem,"sn":"morphDust"},{"a":1,"n":"morphRotation","t":4,"rt":$n[1].Quaternion,"sn":"morphRotation"},{"a":1,"n":"morphScale","t":4,"rt":$n[1].Vector3,"sn":"morphScale"},{"a":1,"n":"morphStart","t":4,"rt":$n[0].Single,"sn":"morphStart","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"morphSwapped","t":4,"rt":$n[0].Boolean,"sn":"morphSwapped","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"muteOthers","t":4,"rt":$n[0].Boolean,"sn":"muteOthers","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"muted","t":4,"rt":$n[0].Boolean,"sn":"muted","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"nickname","t":4,"rt":$n[1].GameObject,"sn":"nickname"},{"a":1,"n":"north","t":4,"rt":$n[0].Single,"sn":"north","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"northWall","t":4,"rt":$n[1].BoxCollider,"sn":"northWall"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"open","t":4,"rt":$n[1].AudioClip,"sn":"open"},{"a":2,"n":"owned","t":4,"rt":$n[0].Array.type(System.Boolean),"sn":"owned"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"pads","t":4,"rt":System.Array.type(UnityEngine.Transform),"sn":"pads"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"parkourDownloadPad","t":4,"rt":$n[1].BoxCollider,"sn":"parkourDownloadPad"},{"a":1,"n":"parkourEdge","t":4,"rt":$n[1].Bounds,"sn":"parkourEdge"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"pickup","t":4,"rt":$n[1].AudioClip,"sn":"pickup"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"pickupSource","t":4,"rt":$n[1].AudioSource,"sn":"pickupSource"},{"a":1,"n":"pitch","t":4,"rt":$n[0].Single,"sn":"pitch","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"player","t":4,"rt":$n[1].Transform,"sn":"player"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"playerName","t":4,"rt":$n[4].TMP_Text,"sn":"playerName"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"poof","t":4,"rt":$n[1].ParticleSystem,"sn":"poof"},{"a":1,"n":"posingArms","t":4,"rt":$n[0].Boolean,"sn":"posingArms","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"questOpen","t":4,"rt":$n[0].Boolean,"sn":"questOpen","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"rebirth","t":4,"rt":$n[1].AudioClip,"sn":"rebirth"},{"a":1,"n":"respawnZoomStart","t":4,"rt":$n[0].Single,"sn":"respawnZoomStart","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"rightArm","t":4,"rt":$n[1].Transform,"sn":"rightArm"},{"a":1,"n":"rightElbowRest","t":4,"rt":$n[1].Quaternion,"sn":"rightElbowRest"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"rightForearm","t":4,"rt":$n[1].Transform,"sn":"rightForearm"},{"a":1,"n":"rightRest","t":4,"rt":$n[1].Quaternion,"sn":"rightRest"},{"a":1,"n":"safePosition","t":4,"rt":$n[1].Vector3,"sn":"safePosition"},{"a":1,"n":"safety","t":4,"rt":$n[0].Single,"sn":"safety","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"shopEdge","t":4,"rt":$n[1].Bounds,"sn":"shopEdge"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"shopWall","t":4,"rt":$n[1].BoxCollider,"sn":"shopWall"},{"a":2,"n":"singing","t":4,"rt":$n[0].Boolean,"sn":"singing","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"song","t":4,"rt":$n[1].ParticleSystem,"sn":"song"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"sound","t":4,"rt":$n[1].AudioSource,"sn":"sound"},{"a":1,"n":"standingPosition","t":4,"rt":$n[1].Vector3,"sn":"standingPosition"},{"a":1,"n":"start","t":4,"rt":$n[1].Vector3,"sn":"start"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"steps","t":4,"rt":$n[1].AudioSource,"sn":"steps"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"stick","t":4,"rt":V01GameplayPointer,"sn":"stick"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"store","t":4,"rt":$n[2].SprunkiStoreConfigs,"sn":"store"},{"a":1,"n":"tutorialOrbit","t":4,"rt":$n[1].Vector2,"sn":"tutorialOrbit"},{"a":1,"n":"upright","t":4,"rt":$n[1].Quaternion,"sn":"upright"},{"a":1,"n":"velocity","t":4,"rt":$n[1].Vector3,"sn":"velocity"},{"a":1,"n":"vertical","t":4,"rt":$n[0].Single,"sn":"vertical","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"voice","t":4,"rt":V01HuntVoice,"sn":"voice"},{"a":1,"n":"west","t":4,"rt":$n[0].Single,"sn":"west","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"westWall","t":4,"rt":$n[1].BoxCollider,"sn":"westWall"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"win","t":4,"rt":$n[1].AudioClip,"sn":"win"},{"a":1,"n":"winAt","t":4,"rt":$n[0].Single,"sn":"winAt","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"world","t":4,"rt":V01HuntWorld,"sn":"world"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"worldCamera","t":4,"rt":$n[1].Camera,"sn":"worldCamera"},{"a":1,"n":"yaw","t":4,"rt":$n[0].Single,"sn":"yaw","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"zoneEdge","t":4,"rt":$n[1].Bounds,"sn":"zoneEdge"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"zoneWall","t":4,"rt":$n[1].BoxCollider,"sn":"zoneWall"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"zones","t":4,"rt":$n[0].Array.type(System.String),"sn":"zones"},{"a":1,"backing":true,"n":"<Choosing>k__BackingField","t":4,"rt":$n[0].Boolean,"sn":"Choosing","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"backing":true,"n":"<Dying>k__BackingField","t":4,"rt":$n[0].Boolean,"sn":"Dying","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"backing":true,"n":"<QuestShown>k__BackingField","t":4,"rt":$n[0].Boolean,"sn":"QuestShown","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"backing":true,"n":"<TutorialStep>k__BackingField","t":4,"rt":V01Tutorial,"sn":"TutorialStep","box":function ($v) { return Bridge.box($v, V01Tutorial, System.Enum.toStringFn(V01Tutorial));}},{"a":1,"backing":true,"n":"<WaitingForRetry>k__BackingField","t":4,"rt":$n[0].Boolean,"sn":"WaitingForRetry","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"backing":true,"n":"<Won>k__BackingField","t":4,"rt":$n[0].Boolean,"sn":"Won","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"backing":true,"n":"<coins>k__BackingField","t":4,"rt":$n[0].Int64,"sn":"coins"},{"a":1,"backing":true,"n":"<equipped>k__BackingField","t":4,"rt":$n[0].Int32,"sn":"equipped","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"backing":true,"n":"<guideTarget>k__BackingField","t":4,"rt":$n[1].Transform,"sn":"guideTarget"},{"a":1,"backing":true,"n":"<prestige>k__BackingField","t":4,"rt":$n[0].Int32,"sn":"prestige","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"backing":true,"n":"<unlocked>k__BackingField","t":4,"rt":$n[0].Int32,"sn":"unlocked","box":function ($v) { return Bridge.box($v, System.Int32);}}]}; }, $n);
     /*V01GameController end.*/
 
     /*V01GameplayPointer start.*/
-    $m("V01GameplayPointer", function () { return {"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"OnDisable","t":8,"sn":"OnDisable","rt":$n[0].Void},{"a":2,"n":"OnDrag","t":8,"pi":[{"n":"e","pt":$n[5].PointerEventData,"ps":0}],"sn":"OnDrag","rt":$n[0].Void,"p":[$n[5].PointerEventData]},{"a":2,"n":"OnPointerDown","t":8,"pi":[{"n":"e","pt":$n[5].PointerEventData,"ps":0}],"sn":"OnPointerDown","rt":$n[0].Void,"p":[$n[5].PointerEventData]},{"a":2,"n":"OnPointerUp","t":8,"pi":[{"n":"e","pt":$n[5].PointerEventData,"ps":0}],"sn":"OnPointerUp","rt":$n[0].Void,"p":[$n[5].PointerEventData]},{"a":1,"n":"Release","t":8,"sn":"Release","rt":$n[0].Void},{"a":1,"n":"UpdateStick","t":8,"pi":[{"n":"e","pt":$n[5].PointerEventData,"ps":0}],"sn":"UpdateStick","rt":$n[0].Void,"p":[$n[5].PointerEventData]},{"a":2,"n":"Move","t":16,"rt":$n[1].Vector2,"g":{"a":2,"n":"get_Move","t":8,"rt":$n[1].Vector2,"fg":"Move"},"s":{"a":1,"n":"set_Move","t":8,"p":[$n[1].Vector2],"rt":$n[0].Void,"fs":"Move"},"fn":"Move"},{"a":1,"n":"finger","t":4,"rt":$n[0].Int32,"sn":"finger","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"game","t":4,"rt":V01GameController,"sn":"game"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"jump","t":4,"rt":$n[0].Boolean,"sn":"jump","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"pad","t":4,"rt":$n[1].RectTransform,"sn":"pad"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"thumb","t":4,"rt":$n[1].RectTransform,"sn":"thumb"},{"a":1,"backing":true,"n":"<Move>k__BackingField","t":4,"rt":$n[1].Vector2,"sn":"Move"}]}; }, $n);
+    $m("V01GameplayPointer", function () { return {"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"OnDisable","t":8,"sn":"OnDisable","rt":$n[0].Void},{"a":2,"n":"OnDrag","t":8,"pi":[{"n":"e","pt":$n[5].PointerEventData,"ps":0}],"sn":"OnDrag","rt":$n[0].Void,"p":[$n[5].PointerEventData]},{"a":2,"n":"OnPointerDown","t":8,"pi":[{"n":"e","pt":$n[5].PointerEventData,"ps":0}],"sn":"OnPointerDown","rt":$n[0].Void,"p":[$n[5].PointerEventData]},{"a":2,"n":"OnPointerUp","t":8,"pi":[{"n":"e","pt":$n[5].PointerEventData,"ps":0}],"sn":"OnPointerUp","rt":$n[0].Void,"p":[$n[5].PointerEventData]},{"a":1,"n":"Release","t":8,"sn":"Release","rt":$n[0].Void},{"a":1,"n":"UpdateStick","t":8,"pi":[{"n":"e","pt":$n[5].PointerEventData,"ps":0}],"sn":"UpdateStick","rt":$n[0].Void,"p":[$n[5].PointerEventData]},{"a":2,"n":"HasMoved","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_HasMoved","t":8,"rt":$n[0].Boolean,"fg":"HasMoved","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"s":{"a":1,"n":"set_HasMoved","t":8,"p":[$n[0].Boolean],"rt":$n[0].Void,"fs":"HasMoved"},"fn":"HasMoved"},{"a":2,"n":"Move","t":16,"rt":$n[1].Vector2,"g":{"a":2,"n":"get_Move","t":8,"rt":$n[1].Vector2,"fg":"Move"},"s":{"a":1,"n":"set_Move","t":8,"p":[$n[1].Vector2],"rt":$n[0].Void,"fs":"Move"},"fn":"Move"},{"a":1,"n":"finger","t":4,"rt":$n[0].Int32,"sn":"finger","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"game","t":4,"rt":V01GameController,"sn":"game"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"jump","t":4,"rt":$n[0].Boolean,"sn":"jump","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"pad","t":4,"rt":$n[1].RectTransform,"sn":"pad"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"thumb","t":4,"rt":$n[1].RectTransform,"sn":"thumb"},{"a":1,"backing":true,"n":"<HasMoved>k__BackingField","t":4,"rt":$n[0].Boolean,"sn":"HasMoved","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"backing":true,"n":"<Move>k__BackingField","t":4,"rt":$n[1].Vector2,"sn":"Move"}]}; }, $n);
     /*V01GameplayPointer end.*/
 
     /*V01HuntHUD start.*/
-    $m("V01HuntHUD", function () { return {"nested":[V01HuntHUD.CrystalPopup],"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"Amount","is":true,"t":8,"pi":[{"n":"n","pt":$n[0].Int64,"ps":0}],"sn":"Amount","rt":$n[0].String,"p":[$n[0].Int64]},{"a":1,"n":"Animate","t":8,"pi":[{"n":"label","pt":$n[4].TMP_Text,"ps":0},{"n":"end","pt":$n[0].Single,"ps":1},{"n":"duration","pt":$n[0].Single,"ps":2}],"sn":"Animate","rt":$n[0].Void,"p":[$n[4].TMP_Text,$n[0].Single,$n[0].Single]},{"a":1,"n":"AnimateRays","t":8,"sn":"AnimateRays","rt":$n[0].Void},{"a":2,"n":"Bind","t":8,"pi":[{"n":"owner","pt":V01GameController,"ps":0}],"sn":"Bind","rt":$n[0].Void,"p":[V01GameController]},{"a":2,"n":"ClearShortage","t":8,"sn":"ClearShortage","rt":$n[0].Void},{"a":2,"n":"Clock","is":true,"t":8,"pi":[{"n":"time","pt":$n[0].Single,"ps":0}],"sn":"Clock","rt":$n[0].String,"p":[$n[0].Single]},{"a":1,"n":"ClosePanel","t":8,"pi":[{"n":"panel","pt":$n[1].GameObject,"ps":0}],"sn":"ClosePanel","rt":$n[0].Void,"p":[$n[1].GameObject]},{"a":1,"n":"DrawPickup","t":8,"pi":[{"n":"item","pt":V01HuntHUD.CrystalPopup,"ps":0},{"n":"age","pt":$n[0].Single,"ps":1}],"sn":"DrawPickup","rt":$n[0].Void,"p":[V01HuntHUD.CrystalPopup,$n[0].Single]},{"a":2,"n":"Gain","t":8,"pi":[{"n":"n","pt":$n[0].Int64,"ps":0}],"sn":"Gain","rt":$n[0].Void,"p":[$n[0].Int64]},{"a":2,"n":"HideLoss","t":8,"sn":"HideLoss","rt":$n[0].Void},{"a":2,"n":"HideMusicHint","t":8,"sn":"HideMusicHint","rt":$n[0].Void},{"a":2,"n":"NotEnough","t":8,"sn":"NotEnough","rt":$n[0].Void},{"a":2,"n":"Notice","t":8,"pi":[{"n":"text","pt":$n[0].String,"ps":0}],"sn":"Notice","rt":$n[0].Void,"p":[$n[0].String]},{"a":2,"n":"OnMorph","t":8,"sn":"OnMorph","rt":$n[0].Void},{"a":1,"n":"OpenDownload","t":8,"sn":"OpenDownload","rt":$n[0].Void},{"a":2,"n":"Refresh","t":8,"sn":"Refresh","rt":$n[0].Void},{"a":2,"n":"Reward","t":8,"pi":[{"n":"text","pt":$n[0].String,"ps":0}],"sn":"Reward","rt":$n[0].Void,"p":[$n[0].String]},{"a":1,"n":"Show","t":8,"pi":[{"n":"label","pt":$n[4].TMP_Text,"ps":0},{"n":"text","pt":$n[0].String,"ps":1}],"sn":"Show","rt":$n[0].Void,"p":[$n[4].TMP_Text,$n[0].String]},{"a":2,"n":"ShowLoss","t":8,"sn":"ShowLoss","rt":$n[0].Void},{"a":2,"n":"ShowMusicHint","t":8,"sn":"ShowMusicHint","rt":$n[0].Void},{"a":1,"n":"ShowPanel","t":8,"pi":[{"n":"panel","pt":$n[1].GameObject,"ps":0}],"sn":"ShowPanel","rt":$n[0].Void,"p":[$n[1].GameObject]},{"a":2,"n":"ShowSong","t":8,"pi":[{"n":"on","pt":$n[0].Boolean,"ps":0}],"sn":"ShowSong","rt":$n[0].Void,"p":[$n[0].Boolean]},{"a":1,"n":"Toggle","t":8,"pi":[{"n":"i","pt":$n[0].Int32,"ps":0},{"n":"flag","pt":$n[0].Boolean,"ps":1}],"sn":"Toggle","rt":$n[0].Void,"p":[$n[0].Int32,$n[0].Boolean]},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"a":2,"n":"UpdateHints","t":8,"sn":"UpdateHints","rt":$n[0].Void},{"a":1,"n":"UpdatePickups","t":8,"sn":"UpdatePickups","rt":$n[0].Void},{"a":1,"n":"PickupFade","is":true,"t":4,"rt":$n[0].Single,"sn":"PickupFade","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"PickupHold","is":true,"t":4,"rt":$n[0].Single,"sn":"PickupHold","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"canvasRect","t":4,"rt":$n[1].RectTransform,"sn":"canvasRect"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"closeFrames","t":4,"rt":System.Array.type(UnityEngine.Vector2),"sn":"closeFrames"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"closeSound","t":4,"rt":$n[1].AudioClip,"sn":"closeSound"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"closeSpin","t":4,"rt":$n[3].Button,"sn":"closeSpin"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"crystalRange","t":4,"rt":$n[0].Single,"sn":"crystalRange","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"game","t":4,"rt":V01GameController,"sn":"game"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"gray","t":4,"rt":System.Array.type(UnityEngine.GameObject),"sn":"gray"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"hand","t":4,"rt":$n[1].RectTransform,"sn":"hand"},{"a":1,"n":"hintBase","t":4,"rt":$n[1].Vector2,"sn":"hintBase"},{"a":1,"n":"hintSeen","t":4,"rt":$n[0].Boolean,"sn":"hintSeen","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"hintStart","t":4,"rt":$n[0].Single,"sn":"hintStart","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"hints","t":4,"rt":$n[0].Array.type(System.String),"sn":"hints"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"home","t":4,"rt":$n[3].Button,"sn":"home"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"icons","t":4,"rt":System.Array.type(UnityEngine.GameObject),"sn":"icons"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"instruction","t":4,"rt":$n[4].TMP_Text,"sn":"instruction"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"joystick","t":4,"rt":$n[1].RectTransform,"sn":"joystick"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"jumpControl","t":4,"rt":$n[1].RectTransform,"sn":"jumpControl"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"layout","t":4,"rt":V01LayoutController,"sn":"layout"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"lossPanel","t":4,"rt":$n[1].GameObject,"sn":"lossPanel"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"message","t":4,"rt":$n[4].TMP_Text,"sn":"message"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"music","t":4,"rt":$n[3].Button,"sn":"music"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"musicHint","t":4,"rt":$n[1].RectTransform,"sn":"musicHint"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"mute","t":4,"rt":$n[3].Button,"sn":"mute"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"nextCost","t":4,"rt":$n[4].TMP_Text,"sn":"nextCost"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"nextName","t":4,"rt":$n[4].TMP_Text,"sn":"nextName"},{"a":1,"n":"nextPickup","t":4,"rt":$n[0].Int32,"sn":"nextPickup","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"offIcons","t":4,"rt":System.Array.type(UnityEngine.GameObject),"sn":"offIcons"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"onIcons","t":4,"rt":System.Array.type(UnityEngine.GameObject),"sn":"onIcons"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"openFrames","t":4,"rt":System.Array.type(UnityEngine.Vector2),"sn":"openFrames"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"others","t":4,"rt":$n[3].Button,"sn":"others"},{"a":1,"n":"pendingRewards","t":4,"rt":$n[6].Queue$1(System.String),"sn":"pendingRewards","ro":true},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"pickups","t":4,"rt":System.Array.type(V01HuntHUD.CrystalPopup),"sn":"pickups"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"popupSound","t":4,"rt":$n[1].AudioClip,"sn":"popupSound"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"pressFrames","t":4,"rt":System.Array.type(UnityEngine.Vector2),"sn":"pressFrames"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"prices","t":4,"rt":System.Array.type(TMPro.TMP_Text),"sn":"prices"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"progress","t":4,"rt":$n[3].Image,"sn":"progress"},{"a":1,"n":"progressColor","t":4,"rt":$n[1].Color,"sn":"progressColor"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"rayLayer","t":4,"rt":$n[1].RectTransform,"sn":"rayLayer"},{"a":1,"n":"raysStarted","t":4,"rt":$n[0].Single,"sn":"raysStarted","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"readyColor","t":4,"rt":$n[1].Color,"sn":"readyColor"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"red","t":4,"rt":System.Array.type(UnityEngine.GameObject),"sn":"red"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"reset","t":4,"rt":$n[3].Button,"sn":"reset"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"reward","t":4,"rt":$n[4].TMP_Text,"sn":"reward"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"rewardRays","t":4,"rt":System.Array.type(UnityEngine.UI.RawImage),"sn":"rewardRays"},{"a":1,"n":"rewardUntil","t":4,"rt":$n[0].Single,"sn":"rewardUntil","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"shortage","t":4,"rt":$n[4].TMP_Text,"sn":"shortage"},{"a":1,"n":"shortageEnd","t":4,"rt":$n[0].Single,"sn":"shortageEnd","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"sparkle","t":4,"rt":$n[0].Boolean,"sn":"sparkle","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"spin","t":4,"rt":$n[3].Button,"sn":"spin"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"spinReady","t":4,"rt":$n[1].GameObject,"sn":"spinReady"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"spinTime","t":4,"rt":$n[4].TMP_Text,"sn":"spinTime"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"spinnerIcon","t":4,"rt":$n[1].RectTransform,"sn":"spinnerIcon"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"tutorialCaption","t":4,"rt":$n[1].RectTransform,"sn":"tutorialCaption"},{"a":1,"n":"until","t":4,"rt":$n[0].Single,"sn":"until","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"view","t":4,"rt":$n[1].Camera,"sn":"view"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"wallOffer","t":4,"rt":$n[1].RectTransform,"sn":"wallOffer"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"wallet","t":4,"rt":$n[4].TMP_Text,"sn":"wallet"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"wheelWindow","t":4,"rt":$n[1].GameObject,"sn":"wheelWindow"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"yellow","t":4,"rt":System.Array.type(UnityEngine.GameObject),"sn":"yellow"}]}; }, $n);
+    $m("V01HuntHUD", function () { return {"nested":[V01HuntHUD.CrystalPopup],"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"Amount","is":true,"t":8,"pi":[{"n":"n","pt":$n[0].Int64,"ps":0}],"sn":"Amount","rt":$n[0].String,"p":[$n[0].Int64]},{"a":1,"n":"Animate","t":8,"pi":[{"n":"label","pt":$n[4].TMP_Text,"ps":0},{"n":"end","pt":$n[0].Single,"ps":1},{"n":"duration","pt":$n[0].Single,"ps":2}],"sn":"Animate","rt":$n[0].Void,"p":[$n[4].TMP_Text,$n[0].Single,$n[0].Single]},{"a":2,"n":"Bind","t":8,"pi":[{"n":"owner","pt":V01GameController,"ps":0}],"sn":"Bind","rt":$n[0].Void,"p":[V01GameController]},{"a":2,"n":"ClearShortage","t":8,"sn":"ClearShortage","rt":$n[0].Void},{"a":2,"n":"Clock","is":true,"t":8,"pi":[{"n":"time","pt":$n[0].Single,"ps":0}],"sn":"Clock","rt":$n[0].String,"p":[$n[0].Single]},{"a":1,"n":"ClosePanel","t":8,"pi":[{"n":"panel","pt":$n[1].GameObject,"ps":0}],"sn":"ClosePanel","rt":$n[0].Void,"p":[$n[1].GameObject]},{"a":2,"n":"CountDown","t":8,"pi":[{"n":"from","pt":$n[0].Int64,"ps":0}],"sn":"CountDown","rt":$n[0].Void,"p":[$n[0].Int64]},{"a":1,"n":"DrawPickup","t":8,"pi":[{"n":"item","pt":V01HuntHUD.CrystalPopup,"ps":0},{"n":"age","pt":$n[0].Single,"ps":1}],"sn":"DrawPickup","rt":$n[0].Void,"p":[V01HuntHUD.CrystalPopup,$n[0].Single]},{"a":2,"n":"Gain","t":8,"pi":[{"n":"n","pt":$n[0].Int64,"ps":0}],"sn":"Gain","rt":$n[0].Void,"p":[$n[0].Int64]},{"a":2,"n":"HideLoss","t":8,"sn":"HideLoss","rt":$n[0].Void},{"a":2,"n":"HideMusicHint","t":8,"sn":"HideMusicHint","rt":$n[0].Void},{"a":2,"n":"HideQuest","t":8,"sn":"HideQuest","rt":$n[0].Void},{"a":2,"n":"Notice","t":8,"pi":[{"n":"text","pt":$n[0].String,"ps":0}],"sn":"Notice","rt":$n[0].Void,"p":[$n[0].String]},{"a":2,"n":"OnMorph","t":8,"sn":"OnMorph","rt":$n[0].Void},{"a":1,"n":"OpenDownload","t":8,"sn":"OpenDownload","rt":$n[0].Void},{"a":2,"n":"Refresh","t":8,"sn":"Refresh","rt":$n[0].Void},{"a":2,"n":"Reward","t":8,"pi":[{"n":"text","pt":$n[0].String,"ps":0}],"sn":"Reward","rt":$n[0].Void,"p":[$n[0].String]},{"a":1,"n":"Show","t":8,"pi":[{"n":"label","pt":$n[4].TMP_Text,"ps":0},{"n":"text","pt":$n[0].String,"ps":1}],"sn":"Show","rt":$n[0].Void,"p":[$n[4].TMP_Text,$n[0].String]},{"a":2,"n":"ShowCards","t":8,"sn":"ShowCards","rt":$n[0].Void},{"a":2,"n":"ShowLocked","t":8,"sn":"ShowLocked","rt":$n[0].Void},{"a":2,"n":"ShowLoss","t":8,"sn":"ShowLoss","rt":$n[0].Void},{"a":2,"n":"ShowMusicHint","t":8,"sn":"ShowMusicHint","rt":$n[0].Void},{"a":1,"n":"ShowPanel","t":8,"pi":[{"n":"panel","pt":$n[1].GameObject,"ps":0}],"sn":"ShowPanel","rt":$n[0].Void,"p":[$n[1].GameObject]},{"a":2,"n":"ShowQuest","t":8,"sn":"ShowQuest","rt":$n[0].Void},{"a":1,"n":"ShowSideButtons","t":8,"pi":[{"n":"visible","pt":$n[0].Boolean,"ps":0}],"sn":"ShowSideButtons","rt":$n[0].Void,"p":[$n[0].Boolean]},{"a":2,"n":"ShowSong","t":8,"pi":[{"n":"on","pt":$n[0].Boolean,"ps":0}],"sn":"ShowSong","rt":$n[0].Void,"p":[$n[0].Boolean]},{"a":1,"n":"ShowWallet","t":8,"pi":[{"n":"value","pt":$n[0].Int64,"ps":0}],"sn":"ShowWallet","rt":$n[0].Void,"p":[$n[0].Int64]},{"a":2,"n":"ShowWin","t":8,"sn":"ShowWin","rt":$n[0].Void},{"a":1,"n":"Toggle","t":8,"pi":[{"n":"i","pt":$n[0].Int32,"ps":0},{"n":"flag","pt":$n[0].Boolean,"ps":1}],"sn":"Toggle","rt":$n[0].Void,"p":[$n[0].Int32,$n[0].Boolean]},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"a":2,"n":"UpdateHints","t":8,"sn":"UpdateHints","rt":$n[0].Void},{"a":1,"n":"UpdatePickups","t":8,"sn":"UpdatePickups","rt":$n[0].Void},{"a":1,"n":"UpdateWallet","t":8,"sn":"UpdateWallet","rt":$n[0].Void},{"a":1,"n":"CountTime","is":true,"t":4,"rt":$n[0].Single,"sn":"CountTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"PickupFade","is":true,"t":4,"rt":$n[0].Single,"sn":"PickupFade","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"PickupHold","is":true,"t":4,"rt":$n[0].Single,"sn":"PickupHold","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"canvasRect","t":4,"rt":$n[1].RectTransform,"sn":"canvasRect"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"cardPopup","t":4,"rt":V01CardPopup,"sn":"cardPopup"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"closeFrames","t":4,"rt":System.Array.type(UnityEngine.Vector2),"sn":"closeFrames"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"closeSound","t":4,"rt":$n[1].AudioClip,"sn":"closeSound"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"closeSpin","t":4,"rt":$n[3].Button,"sn":"closeSpin"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"confetti","t":4,"rt":V01Confetti,"sn":"confetti"},{"a":1,"n":"countFrom","t":4,"rt":$n[0].Int64,"sn":"countFrom"},{"a":1,"n":"countStart","t":4,"rt":$n[0].Single,"sn":"countStart","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"crystalRange","t":4,"rt":$n[0].Single,"sn":"crystalRange","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"game","t":4,"rt":V01GameController,"sn":"game"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"gray","t":4,"rt":System.Array.type(UnityEngine.GameObject),"sn":"gray"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"hand","t":4,"rt":$n[1].RectTransform,"sn":"hand"},{"a":1,"n":"hintBase","t":4,"rt":$n[1].Vector2,"sn":"hintBase"},{"a":1,"n":"hintSeen","t":4,"rt":$n[0].Boolean,"sn":"hintSeen","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"hintStart","t":4,"rt":$n[0].Single,"sn":"hintStart","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"hints","t":4,"rt":$n[0].Array.type(System.String),"sn":"hints"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"home","t":4,"rt":$n[3].Button,"sn":"home"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"icons","t":4,"rt":System.Array.type(UnityEngine.GameObject),"sn":"icons"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"instruction","t":4,"rt":$n[4].TMP_Text,"sn":"instruction"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"joystick","t":4,"rt":$n[1].RectTransform,"sn":"joystick"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"layout","t":4,"rt":V01LayoutController,"sn":"layout"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"lossPanel","t":4,"rt":$n[1].GameObject,"sn":"lossPanel"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"message","t":4,"rt":$n[4].TMP_Text,"sn":"message"},{"a":1,"n":"multipliers","t":4,"rt":System.Array.type(TMPro.TMP_Text),"sn":"multipliers"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"music","t":4,"rt":$n[3].Button,"sn":"music"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"musicHint","t":4,"rt":$n[1].RectTransform,"sn":"musicHint"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"mute","t":4,"rt":$n[3].Button,"sn":"mute"},{"a":1,"n":"nextPickup","t":4,"rt":$n[0].Int32,"sn":"nextPickup","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"offIcons","t":4,"rt":System.Array.type(UnityEngine.GameObject),"sn":"offIcons"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"onIcons","t":4,"rt":System.Array.type(UnityEngine.GameObject),"sn":"onIcons"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"openFrames","t":4,"rt":System.Array.type(UnityEngine.Vector2),"sn":"openFrames"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"others","t":4,"rt":$n[3].Button,"sn":"others"},{"a":1,"n":"pendingRewards","t":4,"rt":$n[6].Queue$1(System.String),"sn":"pendingRewards","ro":true},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"pickups","t":4,"rt":System.Array.type(V01HuntHUD.CrystalPopup),"sn":"pickups"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"popupSound","t":4,"rt":$n[1].AudioClip,"sn":"popupSound"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"pressFrames","t":4,"rt":System.Array.type(UnityEngine.Vector2),"sn":"pressFrames"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"prices","t":4,"rt":System.Array.type(TMPro.TMP_Text),"sn":"prices"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"progress","t":4,"rt":$n[3].Image,"sn":"progress"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"quest","t":4,"rt":V01QuestIntro,"sn":"quest"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"red","t":4,"rt":System.Array.type(UnityEngine.GameObject),"sn":"red"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"reset","t":4,"rt":$n[3].Button,"sn":"reset"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"reward","t":4,"rt":$n[4].TMP_Text,"sn":"reward"},{"a":1,"n":"rewardUntil","t":4,"rt":$n[0].Single,"sn":"rewardUntil","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"shortage","t":4,"rt":$n[4].TMP_Text,"sn":"shortage"},{"a":1,"n":"shortageEnd","t":4,"rt":$n[0].Single,"sn":"shortageEnd","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"speeds","t":4,"rt":System.Array.type(TMPro.TMP_Text),"sn":"speeds"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"spin","t":4,"rt":$n[3].Button,"sn":"spin"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"spinReady","t":4,"rt":$n[1].GameObject,"sn":"spinReady"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"spinTime","t":4,"rt":$n[4].TMP_Text,"sn":"spinTime"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"spinnerIcon","t":4,"rt":$n[1].RectTransform,"sn":"spinnerIcon"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"tutorialCaption","t":4,"rt":$n[1].RectTransform,"sn":"tutorialCaption"},{"a":1,"n":"until","t":4,"rt":$n[0].Single,"sn":"until","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"view","t":4,"rt":$n[1].Camera,"sn":"view"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"wallOffer","t":4,"rt":$n[1].RectTransform,"sn":"wallOffer"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"wallet","t":4,"rt":$n[4].TMP_Text,"sn":"wallet"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"wheelWindow","t":4,"rt":$n[1].GameObject,"sn":"wheelWindow"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"winPanel","t":4,"rt":$n[1].GameObject,"sn":"winPanel"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"yellow","t":4,"rt":System.Array.type(UnityEngine.GameObject),"sn":"yellow"}]}; }, $n);
     /*V01HuntHUD end.*/
 
     /*V01HuntHUD+CrystalPopup start.*/
@@ -5263,7 +6175,7 @@ if ( TRACE ) { TRACE( "V01LunaController#Install", this ); }
     /*V01HuntHUD+CrystalPopup end.*/
 
     /*V01HuntUIEffect start.*/
-    $m("V01HuntUIEffect", function () { return {"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"Begin","t":8,"pi":[{"n":"samples","pt":System.Array.type(UnityEngine.Vector2),"ps":0}],"sn":"Begin","rt":$n[0].Void,"p":[System.Array.type(UnityEngine.Vector2)]},{"a":2,"n":"Close","t":8,"sn":"Close","rt":$n[0].Void},{"a":1,"n":"LateUpdate","t":8,"sn":"LateUpdate","rt":$n[0].Void},{"a":1,"n":"OnDisable","t":8,"sn":"OnDisable","rt":$n[0].Void},{"a":2,"n":"OnPointerDown","t":8,"pi":[{"n":"data","pt":$n[5].PointerEventData,"ps":0}],"sn":"OnPointerDown","rt":$n[0].Void,"p":[$n[5].PointerEventData]},{"a":2,"n":"Open","t":8,"sn":"Open","rt":$n[0].Void},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"baseScale","t":4,"rt":$n[1].Vector3,"sn":"baseScale"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"button","t":4,"rt":$n[3].Button,"sn":"button"},{"a":1,"n":"closing","t":4,"rt":$n[0].Boolean,"sn":"closing","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"frames","t":4,"rt":System.Array.type(UnityEngine.Vector2),"sn":"frames"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"hud","t":4,"rt":V01HuntHUD,"sn":"hud"},{"a":1,"n":"started","t":4,"rt":$n[0].Single,"sn":"started","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}}]}; }, $n);
+    $m("V01HuntUIEffect", function () { return {"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"Begin","t":8,"pi":[{"n":"samples","pt":System.Array.type(UnityEngine.Vector2),"ps":0}],"sn":"Begin","rt":$n[0].Void,"p":[System.Array.type(UnityEngine.Vector2)]},{"a":2,"n":"Close","t":8,"sn":"Close","rt":$n[0].Void},{"a":1,"n":"LateUpdate","t":8,"sn":"LateUpdate","rt":$n[0].Void},{"a":1,"n":"OnDisable","t":8,"sn":"OnDisable","rt":$n[0].Void},{"a":2,"n":"OnPointerDown","t":8,"pi":[{"n":"data","pt":$n[5].PointerEventData,"ps":0}],"sn":"OnPointerDown","rt":$n[0].Void,"p":[$n[5].PointerEventData]},{"a":2,"n":"Open","t":8,"sn":"Open","rt":$n[0].Void},{"a":2,"n":"ShowBackdrop","t":8,"pi":[{"n":"visible","pt":$n[0].Boolean,"ps":0}],"sn":"ShowBackdrop","rt":$n[0].Void,"p":[$n[0].Boolean]},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"baseScale","t":4,"rt":$n[1].Vector3,"sn":"baseScale"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"button","t":4,"rt":$n[3].Button,"sn":"button"},{"a":1,"n":"closing","t":4,"rt":$n[0].Boolean,"sn":"closing","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"frames","t":4,"rt":System.Array.type(UnityEngine.Vector2),"sn":"frames"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"hud","t":4,"rt":V01HuntHUD,"sn":"hud"},{"a":1,"n":"started","t":4,"rt":$n[0].Single,"sn":"started","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}}]}; }, $n);
     /*V01HuntUIEffect end.*/
 
     /*V01HuntVoice start.*/
@@ -5283,12 +6195,16 @@ if ( TRACE ) { TRACE( "V01LunaController#Install", this ); }
     /*V01HuntWorld+Bot end.*/
 
     /*V01LayoutController start.*/
-    $m("V01LayoutController", function () { return {"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"GetPopupScale","t":8,"pi":[{"n":"panel","pt":$n[1].RectTransform,"ps":0}],"sn":"GetPopupScale","rt":$n[0].Single,"p":[$n[1].RectTransform],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"a":1,"n":"height","t":4,"rt":$n[0].Int32,"sn":"height","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"popups","t":4,"rt":System.Array.type(UnityEngine.RectTransform),"sn":"popups"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"scaler","t":4,"rt":$n[3].CanvasScaler,"sn":"scaler"},{"a":1,"n":"width","t":4,"rt":$n[0].Int32,"sn":"width","box":function ($v) { return Bridge.box($v, System.Int32);}}]}; }, $n);
+    $m("V01LayoutController", function () { return {"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"GetPopupScale","t":8,"pi":[{"n":"panel","pt":$n[1].RectTransform,"ps":0}],"sn":"GetPopupScale","rt":$n[0].Single,"p":[$n[1].RectTransform],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"cardPopup","t":4,"rt":V01CardPopup,"sn":"cardPopup"},{"a":1,"n":"height","t":4,"rt":$n[0].Int32,"sn":"height","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"popups","t":4,"rt":System.Array.type(UnityEngine.RectTransform),"sn":"popups"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"scaler","t":4,"rt":$n[3].CanvasScaler,"sn":"scaler"},{"a":1,"n":"width","t":4,"rt":$n[0].Int32,"sn":"width","box":function ($v) { return Bridge.box($v, System.Int32);}}]}; }, $n);
     /*V01LayoutController end.*/
 
     /*V01LunaController start.*/
-    $m("V01LunaController", function () { return {"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"Awake","t":8,"sn":"Awake","rt":$n[0].Void},{"a":2,"n":"CoinCollected","t":8,"sn":"CoinCollected","rt":$n[0].Void},{"a":2,"n":"EnterDownloadPad","t":8,"sn":"EnterDownloadPad","rt":$n[0].Void},{"a":1,"n":"Install","t":8,"sn":"Install","rt":$n[0].Void},{"a":1,"n":"OnRetry","t":8,"sn":"OnRetry","rt":$n[0].Void},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"CTA","t":4,"rt":System.Array.type(UnityEngine.UI.Button),"sn":"CTA"},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Limit Coin", -1, null, false, null)],"a":2,"n":"LimitCoin","t":4,"rt":$n[0].Int32,"sn":"LimitCoin","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Limit Time Play", -1, null, false, null)],"a":2,"n":"LimitTimePlay","t":4,"rt":$n[0].Boolean,"sn":"LimitTimePlay","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Limit Try Again", -1, null, false, null)],"a":2,"n":"LimitTryAgain","t":4,"rt":$n[0].Int32,"sn":"LimitTryAgain","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Time Play", -1, null, false, null)],"a":2,"n":"TimePlay","t":4,"rt":$n[0].Single,"sn":"TimePlay","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"collected","t":4,"rt":$n[0].Int64,"sn":"collected"},{"a":1,"n":"elapsed","t":4,"rt":$n[0].Single,"sn":"elapsed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"endCard","t":4,"rt":$n[1].GameObject,"sn":"endCard"},{"a":1,"n":"expired","t":4,"rt":$n[0].Boolean,"sn":"expired","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"game","t":4,"rt":V01GameController,"sn":"game"},{"a":1,"n":"retries","t":4,"rt":$n[0].Int32,"sn":"retries","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"tryAgain","t":4,"rt":$n[3].Button,"sn":"tryAgain"}]}; }, $n);
+    $m("V01LunaController", function () { return {"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"Awake","t":8,"sn":"Awake","rt":$n[0].Void},{"a":2,"n":"CardStats","t":8,"pi":[{"n":"card","pt":$n[0].Int32,"ps":0}],"sn":"CardStats","rt":V01CardStats,"p":[$n[0].Int32]},{"a":2,"n":"CoinCollected","t":8,"sn":"CoinCollected","rt":$n[0].Void},{"a":2,"n":"EndGame","t":8,"sn":"EndGame","rt":$n[0].Void},{"a":2,"n":"EnterDownloadPad","t":8,"sn":"EnterDownloadPad","rt":$n[0].Void},{"a":1,"n":"Install","t":8,"sn":"Install","rt":$n[0].Void},{"a":1,"n":"OnRetry","t":8,"sn":"OnRetry","rt":$n[0].Void},{"a":1,"n":"Stats","t":8,"pi":[{"n":"sprunki","pt":V01Sprunki,"ps":0},{"n":"coin","pt":$n[0].Single,"ps":1},{"n":"speed","pt":$n[0].Single,"ps":2},{"n":"price","pt":$n[0].Int32,"ps":3}],"sn":"Stats","rt":V01CardStats,"p":[V01Sprunki,$n[0].Single,$n[0].Single,$n[0].Int32]},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"CTA","t":4,"rt":System.Array.type(UnityEngine.UI.Button),"sn":"CTA"},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Card 1 Coin Buff (0 = auto)", 12, "Card 1", false, null)],"a":2,"n":"Card1Coin","t":4,"rt":$n[0].Single,"sn":"Card1Coin","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Card 1 Price (-1 = auto, 0 = FREE)", 14, "Card 1", false, null)],"a":2,"n":"Card1Price","t":4,"rt":$n[0].Int32,"sn":"Card1Price","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Card 1 Speed Buff (-1 = auto)", 13, "Card 1", false, null)],"a":2,"n":"Card1Speed","t":4,"rt":$n[0].Single,"sn":"Card1Speed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.HeaderAttribute("Cards: auto values come from V01Store"),new UnityEngine.LunaPlaygroundFieldAttribute("Card 1 Sprunki", 10, "Card 1", false, null)],"a":2,"n":"Card1Sprunki","t":4,"rt":V01Sprunki,"sn":"Card1Sprunki","box":function ($v) { return Bridge.box($v, V01Sprunki, System.Enum.toStringFn(V01Sprunki));}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Card 2 Coin Buff (0 = auto)", 22, "Card 2", false, null)],"a":2,"n":"Card2Coin","t":4,"rt":$n[0].Single,"sn":"Card2Coin","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Card 2 Price (-1 = auto, 0 = FREE)", 24, "Card 2", false, null)],"a":2,"n":"Card2Price","t":4,"rt":$n[0].Int32,"sn":"Card2Price","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Card 2 Speed Buff (-1 = auto)", 23, "Card 2", false, null)],"a":2,"n":"Card2Speed","t":4,"rt":$n[0].Single,"sn":"Card2Speed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Card 2 Sprunki", 20, "Card 2", false, null)],"a":2,"n":"Card2Sprunki","t":4,"rt":V01Sprunki,"sn":"Card2Sprunki","box":function ($v) { return Bridge.box($v, V01Sprunki, System.Enum.toStringFn(V01Sprunki));}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Card 3 Coin Buff (0 = auto)", 32, "Card 3", false, null)],"a":2,"n":"Card3Coin","t":4,"rt":$n[0].Single,"sn":"Card3Coin","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Card 3 Price (-1 = auto, 0 = FREE)", 34, "Card 3", false, null)],"a":2,"n":"Card3Price","t":4,"rt":$n[0].Int32,"sn":"Card3Price","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Card 3 Speed Buff (-1 = auto)", 33, "Card 3", false, null)],"a":2,"n":"Card3Speed","t":4,"rt":$n[0].Single,"sn":"Card3Speed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Card 3 Sprunki", 30, "Card 3", false, null)],"a":2,"n":"Card3Sprunki","t":4,"rt":V01Sprunki,"sn":"Card3Sprunki","box":function ($v) { return Bridge.box($v, V01Sprunki, System.Enum.toStringFn(V01Sprunki));}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Card 4 Coin Buff (0 = auto)", 42, "Card 4", false, null)],"a":2,"n":"Card4Coin","t":4,"rt":$n[0].Single,"sn":"Card4Coin","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Card 4 Price (-1 = auto, 0 = FREE)", 44, "Card 4", false, null)],"a":2,"n":"Card4Price","t":4,"rt":$n[0].Int32,"sn":"Card4Price","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Card 4 Speed Buff (-1 = auto)", 43, "Card 4", false, null)],"a":2,"n":"Card4Speed","t":4,"rt":$n[0].Single,"sn":"Card4Speed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Card 4 Sprunki", 40, "Card 4", false, null)],"a":2,"n":"Card4Sprunki","t":4,"rt":V01Sprunki,"sn":"Card4Sprunki","box":function ($v) { return Bridge.box($v, V01Sprunki, System.Enum.toStringFn(V01Sprunki));}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Fake Click", -1, null, false, null)],"a":2,"n":"FakeClick","t":4,"rt":$n[0].Boolean,"sn":"FakeClick","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Limit Coin", -1, null, false, null)],"a":2,"n":"LimitCoin","t":4,"rt":$n[0].Int32,"sn":"LimitCoin","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Limit Time Play", -1, null, false, null)],"a":2,"n":"LimitTimePlay","t":4,"rt":$n[0].Boolean,"sn":"LimitTimePlay","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Limit Try Again", -1, null, false, null)],"a":2,"n":"LimitTryAgain","t":4,"rt":$n[0].Int32,"sn":"LimitTryAgain","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Start Coin", -1, null, false, null)],"a":2,"n":"StartCoin","t":4,"rt":$n[0].Int32,"sn":"StartCoin","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Target Coin", -1, null, false, null)],"a":2,"n":"TargetCoin","t":4,"rt":$n[0].Int32,"sn":"TargetCoin","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Time Play", -1, null, false, null)],"a":2,"n":"TimePlay","t":4,"rt":$n[0].Single,"sn":"TimePlay","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"collected","t":4,"rt":$n[0].Int64,"sn":"collected"},{"a":1,"n":"elapsed","t":4,"rt":$n[0].Single,"sn":"elapsed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"endCard","t":4,"rt":$n[1].GameObject,"sn":"endCard"},{"a":1,"n":"ended","t":4,"rt":$n[0].Boolean,"sn":"ended","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"expired","t":4,"rt":$n[0].Boolean,"sn":"expired","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"game","t":4,"rt":V01GameController,"sn":"game"},{"a":1,"n":"retries","t":4,"rt":$n[0].Int32,"sn":"retries","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"tryAgain","t":4,"rt":$n[3].Button,"sn":"tryAgain"}]}; }, $n);
     /*V01LunaController end.*/
+
+    /*V01QuestIntro start.*/
+    $m("V01QuestIntro", function () { return {"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"Continue","t":8,"sn":"Continue","rt":$n[0].Void},{"a":1,"n":"Draw","t":8,"sn":"Draw","rt":$n[0].Void},{"a":1,"n":"LateUpdate","t":8,"sn":"LateUpdate","rt":$n[0].Void},{"a":1,"n":"OnDestroy","t":8,"sn":"OnDestroy","rt":$n[0].Void},{"a":2,"n":"Open","t":8,"pi":[{"n":"owner","pt":V01GameController,"ps":0}],"sn":"Open","rt":$n[0].Void,"p":[V01GameController]},{"a":1,"n":"FocusTime","is":true,"t":4,"rt":$n[0].Single,"sn":"FocusTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"button","t":4,"rt":$n[3].Button,"sn":"button"},{"a":1,"n":"game","t":4,"rt":V01GameController,"sn":"game"},{"a":1,"n":"material","t":4,"rt":$n[1].Material,"sn":"material"},{"a":1,"n":"opened","t":4,"rt":$n[0].Single,"sn":"opened","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"padding","t":4,"rt":$n[0].Single,"sn":"padding","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"shade","t":4,"rt":$n[3].RawImage,"sn":"shade"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"tap","t":4,"rt":$n[4].TMP_Text,"sn":"tap"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":2,"n":"title","t":4,"rt":$n[1].RectTransform,"sn":"title"}]}; }, $n);
+    /*V01QuestIntro end.*/
 
     /*IAmAnEmptyScriptJustToMakeCodelessProjectsCompileProperty start.*/
     $m("IAmAnEmptyScriptJustToMakeCodelessProjectsCompileProperty", function () { return {"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"}]}; }, $n);

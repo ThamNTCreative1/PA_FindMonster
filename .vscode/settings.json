@@ -67,6 +67,6 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "MCGH_V02.slnx",
+    "dotnet.defaultSolution": "MCGH_V04.slnx",
     "dotnet.enableWorkspaceBasedDevelopment": false
 }

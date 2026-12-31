@@ -2,7 +2,7 @@
     "version": "7.2.0",
     "projectId": "33a5ed90beb471d43ba63e8b9845cbd0",
     "applicationID": 45126,
-    "creativeName": "C1_2612_TamNTM_MCGH_V02_NgocNDL",
+    "creativeName": "C1_2612_TamNTM_MCGH_V04_NgocNDL",
     "pgServer": "EU",
     "window": {
         "‐⁘": true
@@ -366,12 +366,12 @@
             ],
             "includes": [
                 "Assets/Resources/DOTweenSettings.asset",
-                "Assets/V02/Resources/TMP Settings.asset",
+                "Assets/V04/Resources/TMP Settings.asset",
                 "Assets/01 RESOURCES/Resources/TMP Settings.asset"
             ]
         },
         "scenes": [
-            "Assets/Scenes/V02.unity"
+            "Assets/Scenes/V04.unity"
         ],
         "disabledScenes": [
             "Assets/Scenes/SampleScene.unity"
@@ -8289,6 +8289,18 @@
             {
                 "name": "TMPro.HorizontalAlignmentOptions",
                 "excluded": false
+            },
+            {
+                "name": "V01CardPopup.Card",
+                "excluded": false
+            },
+            {
+                "name": "V01Sprunki",
+                "excluded": false
+            },
+            {
+                "name": "V01Tutorial",
+                "excluded": false
             }
         ],
         "unusedMethods": [
@@ -15302,7 +15314,7 @@
                     },
                     {
                         "name": "center#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "center#set",
@@ -15386,7 +15398,7 @@
                     },
                     {
                         "name": "xMin#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "xMin#set",
@@ -17092,7 +17104,7 @@
                     },
                     {
                         "name": "localScale#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "localScale#set",
@@ -17240,7 +17252,7 @@
                     },
                     {
                         "name": "TransformPoint$1",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "TransformPoint",
@@ -17320,7 +17332,7 @@
                     },
                     {
                         "name": "SetAsLastSibling",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "GetSiblingIndex",
@@ -17340,7 +17352,7 @@
                     },
                     {
                         "name": "Find",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "FindChild",
@@ -19896,7 +19908,7 @@
                     },
                     {
                         "name": "material#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "raycastTarget#get",
@@ -20168,7 +20180,7 @@
                     },
                     {
                         "name": "sprite#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "overrideSprite#get",
@@ -20248,11 +20260,11 @@
                     },
                     {
                         "name": "enabled#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "enabled#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "pixelsPerUnitMultiplier#get",
@@ -21388,7 +21400,7 @@
                     },
                     {
                         "name": "margin#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "margin#set",
@@ -21476,7 +21488,7 @@
                     },
                     {
                         "name": "preferredWidth#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "preferredHeight#get",
@@ -21792,7 +21804,7 @@
                     },
                     {
                         "name": "GetPreferredWidth",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "GetPreferredWidth$1",
@@ -21832,7 +21844,7 @@
                     },
                     {
                         "name": "CalculatePreferredValues",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "GetCompoundBounds",
@@ -25520,7 +25532,7 @@
                     },
                     {
                         "name": "$ctor1",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "$ctor2",
@@ -25580,7 +25592,7 @@
                     },
                     {
                         "name": "SetVector$1",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "SetVector",
@@ -26280,7 +26292,7 @@
                     },
                     {
                         "name": "rect#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "border#get",
@@ -29810,7 +29822,7 @@
                     },
                     {
                         "name": "scale#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "scale#set",
@@ -33401,10 +33413,6 @@
                         "excluded": false
                     },
                     {
-                        "name": "Next#get",
-                        "excluded": false
-                    },
-                    {
                         "name": "Area#get",
                         "excluded": false
                     },
@@ -33545,10 +33553,6 @@
                         "excluded": false
                     },
                     {
-                        "name": "Buy",
-                        "excluded": false
-                    },
-                    {
                         "name": "PlayBurstAtFeet",
                         "excluded": false
                     },
@@ -33569,7 +33573,47 @@
                         "excluded": false
                     },
                     {
-                        "name": "ResolveStartingSkin",
+                        "name": "CanCollectCoins#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Locked#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SpeedOf",
+                        "excluded": false
+                    },
+                    {
+                        "name": "MultiplierOf",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ChooseCard",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TickMorph",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CheckWin",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TickWin",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UsePad",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Pay",
+                        "excluded": false
+                    },
+                    {
+                        "name": "StartQuest",
                         "excluded": false
                     }
                 ]
@@ -33661,10 +33705,6 @@
                         "excluded": false
                     },
                     {
-                        "name": "NotEnough",
-                        "excluded": false
-                    },
-                    {
                         "name": "ShowPanel",
                         "excluded": false
                     },
@@ -33705,15 +33745,51 @@
                         "excluded": false
                     },
                     {
-                        "name": "AnimateRays",
-                        "excluded": false
-                    },
-                    {
                         "name": "Refresh",
                         "excluded": false
                     },
                     {
                         "name": "Update",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ShowCards",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ShowWin",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ShowMusicHint",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ShowLocked",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ShowQuest",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HideQuest",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ShowSideButtons",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ShowWallet",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CountDown",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateWallet",
                         "excluded": false
                     }
                 ]
@@ -33758,6 +33834,10 @@
                     },
                     {
                         "name": "OnDisable",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ShowBackdrop",
                         "excluded": false
                     }
                 ]
@@ -33881,10 +33961,6 @@
                         "excluded": false
                     },
                     {
-                        "name": "Collected",
-                        "excluded": false
-                    },
-                    {
                         "name": "Update",
                         "excluded": false
                     },
@@ -33894,6 +33970,140 @@
                     },
                     {
                         "name": "Install",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CoinCollected",
+                        "excluded": false
+                    },
+                    {
+                        "name": "EndGame",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CardStats",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Stats",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "V01CardPopup",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Bind",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Arrange",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Pick",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ShakeDenied",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "V01CardStats",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "getDefaultValue",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "getHashCode",
+                        "excluded": true
+                    },
+                    {
+                        "name": "equals",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$clone",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "V01QuestIntro",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Open",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Continue",
+                        "excluded": false
+                    },
+                    {
+                        "name": "LateUpdate",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Draw",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDestroy",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "V01Confetti",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Fire",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Build",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "V01Confetti.Piece",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
                         "excluded": false
                     }
                 ]
